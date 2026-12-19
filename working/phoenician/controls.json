@@ -1,0 +1,18 @@
+{
+ "positive": {
+  "distance_to_self": 0.0,
+  "rank": 1,
+  "note": "shadow 7 used as a glyph; must match orientation 7 at distance 0"
+ },
+ "negative_random_curves": {
+  "n": 22,
+  "top1": 0.45454545454545453,
+  "ink_target": 0.10873690518465909,
+  "ink_actual": 0.11680464311079546
+ },
+ "label_shuffle": {
+  "top1_real": 0.13636363636363635,
+  "shuffle_mean": 0.13636363636363633,
+  "shuffle_p95": 0.13636363636363635
+ }
+}
