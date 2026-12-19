@@ -32,3 +32,25 @@ The pool is thinner than intended, mean ink 0.151 against the 0.28 of the hand-b
 object, because the parameter jitter and the wider orientation grid include thin views. That
 has to be fixed before the sweep, since a pool of thin ribbons reproduces the family problem
 the fixed object was meant to solve.
+
+## The pool-draw null, as specified, and why it cannot fail yet
+
+Assigned shadow against a uniformly random other member of the same 400-member pool, which
+cancels every distributional property of the pool exactly:
+
+- assigned mean distance 3.24, pool mean 5.83
+- mean z +1.96
+- 86 per cent of letters closer to their assigned member than to the pool mean
+- 22 distinct pool members used, no collapse
+
+That passes, and it cannot fail, because the one-to-one assignment is free over 400 members
+and will always choose a near one. The number is real and it is not evidence: a test that
+cannot fail is not a test. Making it fail-able needs the correspondence fixed in advance,
+which is the published letter-to-orientation table the paper says it never recovered, or a
+held-out form of the question: is a letter closer to its own assigned shadow than to the
+shadows assigned to the other letters. That second form can be run without the table and is
+the next thing to run.
+
+Pool ink distribution: mean 0.151, tenth percentile 0.133, ninetieth 0.163, against 0.28 for
+the hand-built object. The pool is one family, but a thinner one than the object, so the
+jitter is dragging in views that are not lobes and has to be tightened before the sweep.
