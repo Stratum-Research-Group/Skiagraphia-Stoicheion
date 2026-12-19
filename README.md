@@ -32,8 +32,8 @@ interval 0.052 to 0.109. A glyph whose outline contains a straight or gently cur
 enough to be covered by one shadow segment matches about 39 per cent more often than one that
 does not.
 
-The real assignment beats a scrambled one everywhere: 0.183 against 0.240, winning on 70.9
-per cent of individual glyphs.
+The real pairing beats a shuffled one on 70.9 per cent of individual glyphs, with means of
+0.183 against 0.240.
 
 Corner count, the first proxy tried, correlates -0.120 with the matched indicator and its
 three-band split is flat at 0.21, 0.21 and 0.22. It is the wrong measure and is reported as
