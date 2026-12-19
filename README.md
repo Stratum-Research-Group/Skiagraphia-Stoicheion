@@ -1,6 +1,20 @@
-# Skiagraphia-Stoicheion
+<p align="center">
+  <img src="assets/skiagraphia_stoicheion_logo.jpg" alt="Skiagraphia Stoicheion — Stratum Research Group" width="700" />
+</p>
 
-A computational test of a projection claim about letterforms.
+# Skiagraphia Stoicheion
+
+**A Computational Test of a Projection Claim About Letterforms**  
+*Developed and maintained by **Stratum Research Group**.*
+
+[![Corpus](https://img.shields.io/badge/Corpus-3%2C783%20Glyphs%20%7C%20145%20Scripts-2ea44f.svg)](paper.md)
+[![Claims](https://img.shields.io/badge/Claims-Falsifiable%20Audit-00599C.svg)](claims.md)
+[![License](https://img.shields.io/badge/License-See%20LICENSE-blue.svg)](LICENSE)
+[![Organization](https://img.shields.io/badge/Owner-Stratum%20Research%20Group-black.svg)](https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion)
+
+---
+
+## Overview
 
 The claim under test is that a single three-dimensional object, viewed from many positions
 between a light and a screen, casts the two-dimensional shadows that are the letters of an
