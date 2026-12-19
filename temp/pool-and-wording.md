@@ -75,3 +75,29 @@ fat lobe; in my reconstruction the ink ranges from 0.06 to 0.33 across orientati
 silhouette collapses toward edge-on. The paper's object is fat from every direction, and mine
 is not, which is another way of saying it is not the paper's object and the missing
 parameters are the core curve's harmonics.
+
+## Correction: the pool is one family, and my "0.28 against 0.15" was two normalisations
+
+Measured under the evaluation normalisation, boundary re-centring and unit RMS on the
+boundary, which is what every score uses:
+
+- the fixed object's own 27 views: ink min 0.131, tenth percentile 0.133, mean 0.152
+- the pool before filtering, 800 views: mean 0.151
+- the pool after filtering: 721 kept, mean 0.154, p10 0.140, p90 0.164
+
+So the pool and the object are the same family. My earlier statement that the object averages
+0.28 and the pool 0.15 compared a non-renormalised render of the object against a
+renormalised pool, which is the same apples-to-oranges error as the fit-versus-evaluation
+mismatch, and it is withdrawn. The claim that my object collapses edge-on where the paper's
+does not was built on that error and is withdrawn with it.
+
+## The filter, as a stated choice
+
+Threshold: the tenth percentile of the object's own 27-view ink distribution, 0.133. Applied
+to a pool of 80 orientations by 10 samples, 800 views. Kept 721, rejected 79. The rejected
+views are concentrated at orientation indices 31 to 46, the band where the loop is seen close
+to edge-on, and 78 of the 80 orientation indices survive somewhere in the pool.
+
+721 views is enough for any inventory in the corpus, so the threshold does not need lowering
+for the large sets. If a set larger than 721 signs appears, the pool is raised by adding
+orientations, not by lowering the threshold.
