@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Skiagraphia-Stoicheion: linear readouts of three-dimensional letterforms, and what they lose"
+abstract: >-
+  A bench that projects a three-dimensional object onto a screen at 27 fixed orientations
+  and scores each shadow against a bank of letterforms by symmetric outline Chamfer
+  distance under a one-to-one assignment. The main result is a boundary: the metric
+  recovers stroke geometry and nothing else, with glyphs whose outlines carry a coverable
+  straight run matching at 0.261 against 0.182 for the rest (difference 0.079, permutation
+  p below 1e-5). Above that boundary the object beats a matched null of its own family at
+  p = 0.046 one-sided by 0.78 of the null standard deviation, an effect that is real and
+  small.
+type: software
+authors:
+  - family-names: "Mynhardt"
+    given-names: "N. C."
+    alias: "akarta"
+    affiliation: "Stratum Research Group"
+repository-code: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion"
+url: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion"
+license: Apache-2.0
+date-released: "2026-12-19"
+keywords:
+  - letterforms
+  - geometric projection
+  - chamfer distance
+  - shape matching
+  - writing systems
