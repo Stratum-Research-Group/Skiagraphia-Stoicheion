@@ -54,3 +54,24 @@ the next thing to run.
 Pool ink distribution: mean 0.151, tenth percentile 0.133, ninetieth 0.163, against 0.28 for
 the hand-built object. The pool is one family, but a thinner one than the object, so the
 jitter is dragging in views that are not lobes and has to be tightened before the sweep.
+
+## The jitter is not what thins the pool
+
+Tested directly, 40 orientations by 10 samples:
+
+| parameter jitter | ink mean | p10 | p90 |
+|---|---|---|---|
+| 0.00 | 0.152 | 0.135 | 0.163 |
+| 0.03 | 0.151 | 0.133 | 0.164 |
+| 0.06 | 0.151 | 0.133 | 0.164 |
+
+Identical. The jitter does nothing to the ink, so my earlier reading, that the jitter was
+dragging in non-lobe views, was wrong and is corrected here. The thinness comes from the
+orientation grid: at 40 orientations the pool averages 0.152, where the same object at the
+paper's 27 orientations averages 0.28.
+
+That is itself evidence about the object. In figure 1 every one of the paper's 27 views is a
+fat lobe; in my reconstruction the ink ranges from 0.06 to 0.33 across orientations, so the
+silhouette collapses toward edge-on. The paper's object is fat from every direction, and mine
+is not, which is another way of saying it is not the paper's object and the missing
+parameters are the core curve's harmonics.
