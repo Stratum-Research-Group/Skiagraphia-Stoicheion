@@ -62,6 +62,13 @@ as a shared form, and the score offers no way to tell the two apart.
 Any argument that a set of scripts descends from a common source cannot rest on this metric
 alone.
 
+And before any of the above: the bench fails its own null-calibration gate. An arbitrary
+object scores 0.292 against the random-curve set where chance is 0.037, and 0.347 against
+Phoenician. A bench on which an arbitrary tube identifies held-out glyphs at eight times
+chance is not measuring letterforms, it is measuring a shape statistic that letters share
+with random closed curves. That failure is why the boundary result, and not any
+identification score, is the finding here.
+
 The split above was chosen after seeing the panels, so it is a hypothesis that held rather than
 a pre-registered test. The effect is present in 88 of the 145 scripts, a majority but not a
 clean one, which says it belongs to glyph shapes rather than to scripts.
