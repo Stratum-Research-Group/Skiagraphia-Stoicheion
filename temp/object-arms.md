@@ -34,3 +34,32 @@ and not the letters, and it belongs in the write-up as a finding about the metho
 
 No set beats the squiggle baseline in either arm so far. Until one does, no per-set top-1
 is interpretable, and the block-versus-curve question stays unasked.
+
+## The family null, replacing the squiggle as the gate
+
+A squiggle is a thin curve and a letter is a thin stroke, so a lobe-family object can never
+beat that baseline. The null is now 200 random objects from the same parameter space, their
+27 shadows each, boundary normalisation on both sides, and the question is whether a letter's
+assigned shadow from the object in hand is closer than a shadow from a random object.
+
+Mean z-score of the assigned shadow against that null, per letter:
+
+| object | top-1 | mean z vs family null | letters closer than the null mean |
+|---|---|---|---|
+| thin object, fitted under the old metric | 0.136 | -5.01 | 0.09 |
+| fixed lobe object, hand-built from the figure | 0.136 | -3.49 | 0.32 |
+| lobe object refitted under the evaluation metric | 0.273 | -0.84 | 0.41 |
+
+The refit used the same boundary normalisation as the evaluation, radius free up to 0.8 and
+it took the bound. That is the prediction confirmed: most of the gap between the thin object
+and a random object was the fit optimising a different metric from the one being evaluated,
+and refitting under the evaluation metric moves z from -5.01 to -0.84.
+
+It is still negative. Random objects of the same family fit these letters at least as well as
+the object does, and slightly better on average. On this construction the shadow hypothesis
+is not supported: the object is not closer to the letters than its own family's random
+members, and no per-letter match can be read as evidence for it.
+
+The squiggle baseline is kept as a secondary row, labelled family-mismatched: letters sit
+nearer thin random curves than to fat lobes, which is a statement about stroke thickness
+rather than about the object.
