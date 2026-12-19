@@ -68,4 +68,6 @@ clean one, which says it belongs to glyph shapes rather than to scripts.
 
 ## Status
 
-The paper is being finalised; its sections and figures follow in this repository.
+The paper is in `paper.md` with its figures under `figures/`, and every number in it is
+carried in `claims.md` with its status. There is no code or run output in this repository;
+the results were produced by a separate pipeline and are reported, not shipped.
