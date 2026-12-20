@@ -1,0 +1,3396 @@
+{
+ "attributes": [
+  "cp"
+ ],
+ "builder": {
+  "inputs": "data/glyphs/inputs.json",
+  "path": "data/build_glyphs.py",
+  "sha256": "9437cbb4a22cbf3066ddf03e9818b02c89e6f25680ed13ebfacff8c125cf1114"
+ },
+ "environment": {
+  "numpy": "2.2.6",
+  "pillow": "12.3.0",
+  "python": "3.10.12"
+ },
+ "fields": {
+  "cp": "Unicode codepoint, -1 where the script has none",
+  "gid": "stable glyph id, unique within the script, from the source image stem",
+  "r": "uint8 packed bits, shape (n, 2048), bitorder big",
+  "res": "storage resolution, 128",
+  "role": "'primary' (the field fit.py and fit_object.py filter on)",
+  "schema": 2,
+  "script": "script key, repeated per row"
+ },
+ "keys": [
+  "script",
+  "gid"
+ ],
+ "order": "rows sorted by gid, ascending; ids never renumbered",
+ "schema": 2,
+ "scripts": {
+  "Nabataean": {
+   "arrays_sha256": {
+    "cp": "375efba188ad7e34b852b39d9d21db4e9c00aaf96745881cd3c64099ff587a00",
+    "gid": "e35b304dc18a805b0127ec017b8fea8576e5ee7994380485a69664781eb74d50",
+    "r": "cdcc31122210c046ea660c91cd77377fe20c9482e55734bfaaef9fec13992a85",
+    "role": "25d9a36768bd5009036e5650dc07b3956c85df8cd0483873cbb5f3cfbda94312",
+    "script": "297ff0db59000d278d55eb806cd0ba4bd226ace7aa7ad677e998e7037aa8106d"
+   },
+   "crosscheck_agrees": 27,
+   "crosschecked": 27,
+   "dtypes": {
+    "cp": "int64",
+    "gid": "<U64",
+    "r": "uint8",
+    "role": "<U7",
+    "script": "<U64"
+   },
+   "gids": [
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67712,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 233,
+      "source": "temp/nabataean/letters/10880_advanced.png"
+     },
+     "gid": "10880",
+     "ink_pixels": 1569,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.312,
+     "source": "temp/nabataean/letters/10880_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67713,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 143,
+      "source": "temp/nabataean/letters/10881_advanced.png"
+     },
+     "gid": "10881",
+     "ink_pixels": 1845,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/nabataean/letters/10881_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67714,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 104,
+      "source": "temp/nabataean/letters/10882_advanced.png"
+     },
+     "gid": "10882",
+     "ink_pixels": 1180,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "temp/nabataean/letters/10882_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67715,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 54,
+      "source": "temp/nabataean/letters/10883_advanced.png"
+     },
+     "gid": "10883",
+     "ink_pixels": 1103,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 32.062,
+     "source": "temp/nabataean/letters/10883_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67716,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 197,
+      "source": "temp/nabataean/letters/10884_advanced.png"
+     },
+     "gid": "10884",
+     "ink_pixels": 1468,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 40.0,
+     "source": "temp/nabataean/letters/10884_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67717,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 105,
+      "source": "temp/nabataean/letters/10885_advanced.png"
+     },
+     "gid": "10885",
+     "ink_pixels": 1213,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.062,
+     "source": "temp/nabataean/letters/10885_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67718,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 100,
+      "source": "temp/nabataean/letters/10886_advanced.png"
+     },
+     "gid": "10886",
+     "ink_pixels": 1851,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.0,
+     "source": "temp/nabataean/letters/10886_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67719,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 61,
+      "source": "temp/nabataean/letters/10887_advanced.png"
+     },
+     "gid": "10887",
+     "ink_pixels": 1723,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/nabataean/letters/10887_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67720,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 114,
+      "source": "temp/nabataean/letters/10888_advanced.png"
+     },
+     "gid": "10888",
+     "ink_pixels": 1567,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.063,
+     "source": "temp/nabataean/letters/10888_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67721,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 399,
+      "source": "temp/nabataean/letters/10889_advanced.png"
+     },
+     "gid": "10889",
+     "ink_pixels": 1103,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 25.125,
+     "source": "temp/nabataean/letters/10889_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67722,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 303,
+      "source": "temp/nabataean/letters/1088A_advanced.png"
+     },
+     "gid": "1088A",
+     "ink_pixels": 1659,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 42.0,
+     "source": "temp/nabataean/letters/1088A_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67723,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 231,
+      "source": "temp/nabataean/letters/1088B_advanced.png"
+     },
+     "gid": "1088B",
+     "ink_pixels": 1819,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/nabataean/letters/1088B_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67724,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 157,
+      "source": "temp/nabataean/letters/1088C_advanced.png"
+     },
+     "gid": "1088C",
+     "ink_pixels": 1300,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/nabataean/letters/1088C_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67725,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 123,
+      "source": "temp/nabataean/letters/1088D_advanced.png"
+     },
+     "gid": "1088D",
+     "ink_pixels": 1176,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 30.0,
+     "source": "temp/nabataean/letters/1088D_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67726,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 41,
+      "source": "temp/nabataean/letters/1088E_advanced.png"
+     },
+     "gid": "1088E",
+     "ink_pixels": 987,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.0,
+     "source": "temp/nabataean/letters/1088E_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67727,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 197,
+      "source": "temp/nabataean/letters/1088F_advanced.png"
+     },
+     "gid": "1088F",
+     "ink_pixels": 1232,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.031,
+     "source": "temp/nabataean/letters/1088F_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67728,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 130,
+      "source": "temp/nabataean/letters/10890_advanced.png"
+     },
+     "gid": "10890",
+     "ink_pixels": 1799,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 41.0,
+     "source": "temp/nabataean/letters/10890_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67729,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 339,
+      "source": "temp/nabataean/letters/10891_advanced.png"
+     },
+     "gid": "10891",
+     "ink_pixels": 1086,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 27.872,
+     "source": "temp/nabataean/letters/10891_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67730,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 159,
+      "source": "temp/nabataean/letters/10892_advanced.png"
+     },
+     "gid": "10892",
+     "ink_pixels": 1929,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "temp/nabataean/letters/10892_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67731,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 115,
+      "source": "temp/nabataean/letters/10893_advanced.png"
+     },
+     "gid": "10893",
+     "ink_pixels": 1591,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/nabataean/letters/10893_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67732,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 40,
+      "source": "temp/nabataean/letters/10894_advanced.png"
+     },
+     "gid": "10894",
+     "ink_pixels": 998,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 23.062,
+     "source": "temp/nabataean/letters/10894_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67733,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 252,
+      "source": "temp/nabataean/letters/10895_advanced.png"
+     },
+     "gid": "10895",
+     "ink_pixels": 1148,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.062,
+     "source": "temp/nabataean/letters/10895_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67734,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 210,
+      "source": "temp/nabataean/letters/10896_advanced.png"
+     },
+     "gid": "10896",
+     "ink_pixels": 1987,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.062,
+     "source": "temp/nabataean/letters/10896_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67735,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 235,
+      "source": "temp/nabataean/letters/10897_advanced.png"
+     },
+     "gid": "10897",
+     "ink_pixels": 1553,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/nabataean/letters/10897_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67736,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 186,
+      "source": "temp/nabataean/letters/10898_advanced.png"
+     },
+     "gid": "10898",
+     "ink_pixels": 1736,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 29.0,
+     "source": "temp/nabataean/letters/10898_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67737,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 97,
+      "source": "temp/nabataean/letters/10899_advanced.png"
+     },
+     "gid": "10899",
+     "ink_pixels": 1533,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.031,
+     "source": "temp/nabataean/letters/10899_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67738,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 80,
+      "source": "temp/nabataean/letters/1089A_advanced.png"
+     },
+     "gid": "1089A",
+     "ink_pixels": 1388,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/nabataean/letters/1089A_basic.png"
+    }
+   ],
+   "letters_dir": "temp/nabataean/letters",
+   "n_glyphs": 27,
+   "npz": "data/glyphs/Nabataean.npz",
+   "panel_warnings": 0,
+   "settings": {
+    "codepoint": "hex",
+    "mode": "auto",
+    "script": null
+   },
+   "sha256": "c0295f4ed2941622eaa6c954e1f3951b7ec0d6663cfb9d832a5c6e31aa087b01",
+   "shapes": {
+    "cp": [
+     27
+    ],
+    "gid": [
+     27
+    ],
+    "r": [
+     27,
+     2048
+    ],
+    "role": [
+     27
+    ],
+    "script": [
+     27
+    ]
+   }
+  },
+  "Palmyrene": {
+   "arrays_sha256": {
+    "cp": "e670728841c30d2e25798794a7b9010acbf3dcf57f91df8974d179ecefda757a",
+    "gid": "94ada05d76fc1845eed358b80a3cb530172747630c6c6ce447fd3eb468da2f36",
+    "r": "779e205ea676404fee7b418d1114171da69a93b524075e53a8244486c3638a81",
+    "role": "1a612d13048c026c8913182cfe26b7af46c76faeb30c0683745d3a415c307cfa",
+    "script": "62672c08b182f3bd8663f026a7b8a5d73dad7d847250d181f0d83fd6d4bb3b1c"
+   },
+   "crosscheck_agrees": 23,
+   "crosschecked": 23,
+   "dtypes": {
+    "cp": "int64",
+    "gid": "<U64",
+    "r": "uint8",
+    "role": "<U7",
+    "script": "<U64"
+   },
+   "gids": [
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67680,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 289,
+      "source": "temp/palmyrene/letters/10860_advanced.png"
+     },
+     "gid": "10860",
+     "ink_pixels": 1835,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/palmyrene/letters/10860_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67681,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 135,
+      "source": "temp/palmyrene/letters/10861_advanced.png"
+     },
+     "gid": "10861",
+     "ink_pixels": 1201,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "temp/palmyrene/letters/10861_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67682,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 163,
+      "source": "temp/palmyrene/letters/10862_advanced.png"
+     },
+     "gid": "10862",
+     "ink_pixels": 1403,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 30.592,
+     "source": "temp/palmyrene/letters/10862_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67683,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 116,
+      "source": "temp/palmyrene/letters/10863_advanced.png"
+     },
+     "gid": "10863",
+     "ink_pixels": 1285,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/palmyrene/letters/10863_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67684,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 187,
+      "source": "temp/palmyrene/letters/10864_advanced.png"
+     },
+     "gid": "10864",
+     "ink_pixels": 1719,
+     "mode": "panel",
+     "model_mismatch": 2,
+     "model_mismatch_fraction": 5e-05,
+     "model_worst": 42.0,
+     "source": "temp/palmyrene/letters/10864_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67685,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 105,
+      "source": "temp/palmyrene/letters/10865_advanced.png"
+     },
+     "gid": "10865",
+     "ink_pixels": 1174,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/palmyrene/letters/10865_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67686,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 136,
+      "source": "temp/palmyrene/letters/10866_advanced.png"
+     },
+     "gid": "10866",
+     "ink_pixels": 1121,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 28.125,
+     "source": "temp/palmyrene/letters/10866_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67687,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 173,
+      "source": "temp/palmyrene/letters/10867_advanced.png"
+     },
+     "gid": "10867",
+     "ink_pixels": 1661,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/palmyrene/letters/10867_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67688,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 167,
+      "source": "temp/palmyrene/letters/10868_advanced.png"
+     },
+     "gid": "10868",
+     "ink_pixels": 1893,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 42.0,
+     "source": "temp/palmyrene/letters/10868_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67689,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 124,
+      "source": "temp/palmyrene/letters/10869_advanced.png"
+     },
+     "gid": "10869",
+     "ink_pixels": 1363,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/palmyrene/letters/10869_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67690,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 117,
+      "source": "temp/palmyrene/letters/1086A_advanced.png"
+     },
+     "gid": "1086A",
+     "ink_pixels": 1437,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 30.094,
+     "source": "temp/palmyrene/letters/1086A_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67691,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 115,
+      "source": "temp/palmyrene/letters/1086B_advanced.png"
+     },
+     "gid": "1086B",
+     "ink_pixels": 1214,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/palmyrene/letters/1086B_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67692,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 221,
+      "source": "temp/palmyrene/letters/1086C_advanced.png"
+     },
+     "gid": "1086C",
+     "ink_pixels": 1688,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/palmyrene/letters/1086C_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67693,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 292,
+      "source": "temp/palmyrene/letters/1086D_advanced.png"
+     },
+     "gid": "1086D",
+     "ink_pixels": 1098,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.062,
+     "source": "temp/palmyrene/letters/1086D_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67694,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 141,
+      "source": "temp/palmyrene/letters/1086E_advanced.png"
+     },
+     "gid": "1086E",
+     "ink_pixels": 1174,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.0,
+     "source": "temp/palmyrene/letters/1086E_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67695,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 221,
+      "source": "temp/palmyrene/letters/1086F_advanced.png"
+     },
+     "gid": "1086F",
+     "ink_pixels": 1520,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/palmyrene/letters/1086F_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67696,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 196,
+      "source": "temp/palmyrene/letters/10870_advanced.png"
+     },
+     "gid": "10870",
+     "ink_pixels": 1382,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.0,
+     "source": "temp/palmyrene/letters/10870_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67697,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 311,
+      "source": "temp/palmyrene/letters/10871_advanced.png"
+     },
+     "gid": "10871",
+     "ink_pixels": 1413,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 32.0,
+     "source": "temp/palmyrene/letters/10871_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67698,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 82,
+      "source": "temp/palmyrene/letters/10872_advanced.png"
+     },
+     "gid": "10872",
+     "ink_pixels": 1596,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 32.062,
+     "source": "temp/palmyrene/letters/10872_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67699,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 183,
+      "source": "temp/palmyrene/letters/10873_advanced.png"
+     },
+     "gid": "10873",
+     "ink_pixels": 1422,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 29.062,
+     "source": "temp/palmyrene/letters/10873_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67700,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 114,
+      "source": "temp/palmyrene/letters/10874_advanced.png"
+     },
+     "gid": "10874",
+     "ink_pixels": 1364,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/palmyrene/letters/10874_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67701,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 161,
+      "source": "temp/palmyrene/letters/10875_advanced.png"
+     },
+     "gid": "10875",
+     "ink_pixels": 1614,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/palmyrene/letters/10875_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67702,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 195,
+      "source": "temp/palmyrene/letters/10876_advanced.png"
+     },
+     "gid": "10876",
+     "ink_pixels": 1587,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 41.0,
+     "source": "temp/palmyrene/letters/10876_basic.png"
+    }
+   ],
+   "letters_dir": "temp/palmyrene/letters",
+   "n_glyphs": 23,
+   "npz": "data/glyphs/Palmyrene.npz",
+   "panel_warnings": 0,
+   "settings": {
+    "codepoint": "hex",
+    "mode": "auto",
+    "script": null
+   },
+   "sha256": "975d500e26ce57fc7d8752216f74ffe3e04faadad6b52b384067036e8b5fa410",
+   "shapes": {
+    "cp": [
+     23
+    ],
+    "gid": [
+     23
+    ],
+    "r": [
+     23,
+     2048
+    ],
+    "role": [
+     23
+    ],
+    "script": [
+     23
+    ]
+   }
+  },
+  "Phoenician": {
+   "arrays_sha256": {
+    "cp": "eb3d5937c150dcbf9b247edbcaae6ae36c4522603903548d3b072c97810d3d73",
+    "gid": "6f3e095681ff26d1feb6afb23a6150073fecbb22e0cc07fefda16301ac902453",
+    "r": "048cdec798d28f26e1cbf3ecbb6d9c7101f76535bae4c8619407a2c917cce29c",
+    "role": "0ef2173d9ee3528b04fe0f644cd0c565f16943950781e37281174c44985e48ec",
+    "script": "e49b4102f3a3d6439ca1c0f329543f0dd36bbe5c5d3d971c52049473ddb99a62"
+   },
+   "crosscheck_agrees": 0,
+   "crosschecked": 0,
+   "dtypes": {
+    "cp": "int64",
+    "gid": "<U64",
+    "r": "uint8",
+    "role": "<U7",
+    "script": "<U64"
+   },
+   "gids": [
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67840,
+     "gid": "10900",
+     "ink_pixels": 2036,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "working/phoenician/letters/10900.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67841,
+     "gid": "10901",
+     "ink_pixels": 1992,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.0,
+     "source": "working/phoenician/letters/10901.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67842,
+     "gid": "10902",
+     "ink_pixels": 1386,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.312,
+     "source": "working/phoenician/letters/10902.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67843,
+     "gid": "10903",
+     "ink_pixels": 2038,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "working/phoenician/letters/10903.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67844,
+     "gid": "10904",
+     "ink_pixels": 1873,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.0,
+     "source": "working/phoenician/letters/10904.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67845,
+     "gid": "10905",
+     "ink_pixels": 1411,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "working/phoenician/letters/10905.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67846,
+     "gid": "10906",
+     "ink_pixels": 1152,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "working/phoenician/letters/10906.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67847,
+     "gid": "10907",
+     "ink_pixels": 2333,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 40.0,
+     "source": "working/phoenician/letters/10907.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67848,
+     "gid": "10908",
+     "ink_pixels": 2437,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.312,
+     "source": "working/phoenician/letters/10908.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67849,
+     "gid": "10909",
+     "ink_pixels": 1837,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.0,
+     "source": "working/phoenician/letters/10909.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67850,
+     "gid": "1090A",
+     "ink_pixels": 1708,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "working/phoenician/letters/1090A.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67851,
+     "gid": "1090B",
+     "ink_pixels": 1299,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "working/phoenician/letters/1090B.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67852,
+     "gid": "1090C",
+     "ink_pixels": 1563,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "working/phoenician/letters/1090C.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67853,
+     "gid": "1090D",
+     "ink_pixels": 1620,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.031,
+     "source": "working/phoenician/letters/1090D.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67854,
+     "gid": "1090E",
+     "ink_pixels": 2174,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.063,
+     "source": "working/phoenician/letters/1090E.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67855,
+     "gid": "1090F",
+     "ink_pixels": 1861,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.094,
+     "source": "working/phoenician/letters/1090F.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67856,
+     "gid": "10910",
+     "ink_pixels": 1230,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 32.0,
+     "source": "working/phoenician/letters/10910.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67857,
+     "gid": "10911",
+     "ink_pixels": 1503,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.0,
+     "source": "working/phoenician/letters/10911.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67858,
+     "gid": "10912",
+     "ink_pixels": 2396,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.592,
+     "source": "working/phoenician/letters/10912.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67859,
+     "gid": "10913",
+     "ink_pixels": 1419,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.0,
+     "source": "working/phoenician/letters/10913.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67860,
+     "gid": "10914",
+     "ink_pixels": 2156,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.031,
+     "source": "working/phoenician/letters/10914.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 67861,
+     "gid": "10915",
+     "ink_pixels": 1770,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 42.0,
+     "source": "working/phoenician/letters/10915.png"
+    }
+   ],
+   "letters_dir": "working/phoenician/letters",
+   "n_glyphs": 22,
+   "npz": "data/glyphs/Phoenician.npz",
+   "panel_warnings": 0,
+   "settings": {
+    "codepoint": "hex",
+    "mode": "auto",
+    "script": null
+   },
+   "sha256": "fac15988103ddff1218a56cccf42a2b168f739e73b82182a22a432a454a2c5e2",
+   "shapes": {
+    "cp": [
+     22
+    ],
+    "gid": [
+     22
+    ],
+    "r": [
+     22,
+     2048
+    ],
+    "role": [
+     22
+    ],
+    "script": [
+     22
+    ]
+   }
+  },
+  "Runic": {
+   "arrays_sha256": {
+    "cp": "5fc45f56d797d79a0643fa9a8b3bada209192f329e3f65ad306f87c889954dbd",
+    "gid": "762bf0083a5aa1ce007c89f758c342391a3cffec4555fcc3baf607508d63887d",
+    "r": "12076a962a5d248fbb075294b3e8efaba1155ef2a5bcb57adb60fabd769203f5",
+    "role": "25d9a36768bd5009036e5650dc07b3956c85df8cd0483873cbb5f3cfbda94312",
+    "script": "8201e465ffcab3225a0b6685012928bab64ab0be01e146182be97e8bfc3c9419"
+   },
+   "crosscheck_agrees": 27,
+   "crosschecked": 27,
+   "dtypes": {
+    "cp": "int64",
+    "gid": "<U64",
+    "r": "uint8",
+    "role": "<U7",
+    "script": "<U64"
+   },
+   "gids": [
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5792,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 228,
+      "source": "temp/runic/letters/16A0_advanced.png"
+     },
+     "gid": "16A0",
+     "ink_pixels": 1804,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "temp/runic/letters/16A0_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5793,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 149,
+      "source": "temp/runic/letters/16A1_advanced.png"
+     },
+     "gid": "16A1",
+     "ink_pixels": 1869,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.0,
+     "source": "temp/runic/letters/16A1_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5794,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 60,
+      "source": "temp/runic/letters/16A2_advanced.png"
+     },
+     "gid": "16A2",
+     "ink_pixels": 1436,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/runic/letters/16A2_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5795,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 255,
+      "source": "temp/runic/letters/16A3_advanced.png"
+     },
+     "gid": "16A3",
+     "ink_pixels": 1834,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.031,
+     "source": "temp/runic/letters/16A3_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5796,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 146,
+      "source": "temp/runic/letters/16A4_advanced.png"
+     },
+     "gid": "16A4",
+     "ink_pixels": 1659,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.062,
+     "source": "temp/runic/letters/16A4_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5797,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 207,
+      "source": "temp/runic/letters/16A5_advanced.png"
+     },
+     "gid": "16A5",
+     "ink_pixels": 2041,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.031,
+     "source": "temp/runic/letters/16A5_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5798,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 143,
+      "source": "temp/runic/letters/16A6_advanced.png"
+     },
+     "gid": "16A6",
+     "ink_pixels": 1863,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 28.0,
+     "source": "temp/runic/letters/16A6_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5799,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 172,
+      "source": "temp/runic/letters/16A7_advanced.png"
+     },
+     "gid": "16A7",
+     "ink_pixels": 2254,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/runic/letters/16A7_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5800,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 68,
+      "source": "temp/runic/letters/16A8_advanced.png"
+     },
+     "gid": "16A8",
+     "ink_pixels": 1483,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.031,
+     "source": "temp/runic/letters/16A8_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5801,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 212,
+      "source": "temp/runic/letters/16A9_advanced.png"
+     },
+     "gid": "16A9",
+     "ink_pixels": 1732,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 40.0,
+     "source": "temp/runic/letters/16A9_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5802,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 284,
+      "source": "temp/runic/letters/16AA_advanced.png"
+     },
+     "gid": "16AA",
+     "ink_pixels": 1549,
+     "mode": "panel",
+     "model_mismatch": 1,
+     "model_mismatch_fraction": 2e-05,
+     "model_worst": 42.0,
+     "source": "temp/runic/letters/16AA_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5803,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 109,
+      "source": "temp/runic/letters/16AB_advanced.png"
+     },
+     "gid": "16AB",
+     "ink_pixels": 1758,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "temp/runic/letters/16AB_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5804,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 429,
+      "source": "temp/runic/letters/16AC_advanced.png"
+     },
+     "gid": "16AC",
+     "ink_pixels": 1999,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "temp/runic/letters/16AC_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5805,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 64,
+      "source": "temp/runic/letters/16AD_advanced.png"
+     },
+     "gid": "16AD",
+     "ink_pixels": 1569,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/runic/letters/16AD_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5806,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 54,
+      "source": "temp/runic/letters/16AE_advanced.png"
+     },
+     "gid": "16AE",
+     "ink_pixels": 1600,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 31.312,
+     "source": "temp/runic/letters/16AE_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5807,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 457,
+      "source": "temp/runic/letters/16AF_advanced.png"
+     },
+     "gid": "16AF",
+     "ink_pixels": 2019,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/runic/letters/16AF_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5808,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 89,
+      "source": "temp/runic/letters/16B0_advanced.png"
+     },
+     "gid": "16B0",
+     "ink_pixels": 1668,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.0,
+     "source": "temp/runic/letters/16B0_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5809,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 258,
+      "source": "temp/runic/letters/16B1_advanced.png"
+     },
+     "gid": "16B1",
+     "ink_pixels": 1920,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/runic/letters/16B1_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5810,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 86,
+      "source": "temp/runic/letters/16B2_advanced.png"
+     },
+     "gid": "16B2",
+     "ink_pixels": 1634,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 40.0,
+     "source": "temp/runic/letters/16B2_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5811,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 61,
+      "source": "temp/runic/letters/16B3_advanced.png"
+     },
+     "gid": "16B3",
+     "ink_pixels": 1248,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.0,
+     "source": "temp/runic/letters/16B3_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5812,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 107,
+      "source": "temp/runic/letters/16B4_advanced.png"
+     },
+     "gid": "16B4",
+     "ink_pixels": 1401,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/runic/letters/16B4_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5813,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 91,
+      "source": "temp/runic/letters/16B5_advanced.png"
+     },
+     "gid": "16B5",
+     "ink_pixels": 1578,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/runic/letters/16B5_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5814,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 203,
+      "source": "temp/runic/letters/16B6_advanced.png"
+     },
+     "gid": "16B6",
+     "ink_pixels": 1501,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.0,
+     "source": "temp/runic/letters/16B6_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5815,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 167,
+      "source": "temp/runic/letters/16B7_advanced.png"
+     },
+     "gid": "16B7",
+     "ink_pixels": 1317,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.0,
+     "source": "temp/runic/letters/16B7_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5816,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 215,
+      "source": "temp/runic/letters/16B8_advanced.png"
+     },
+     "gid": "16B8",
+     "ink_pixels": 2000,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.0,
+     "source": "temp/runic/letters/16B8_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5817,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 82,
+      "source": "temp/runic/letters/16B9_advanced.png"
+     },
+     "gid": "16B9",
+     "ink_pixels": 1704,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/runic/letters/16B9_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 5818,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 63,
+      "source": "temp/runic/letters/16BA_advanced.png"
+     },
+     "gid": "16BA",
+     "ink_pixels": 1565,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/runic/letters/16BA_basic.png"
+    }
+   ],
+   "letters_dir": "temp/runic/letters",
+   "n_glyphs": 27,
+   "npz": "data/glyphs/Runic.npz",
+   "panel_warnings": 0,
+   "settings": {
+    "codepoint": "hex",
+    "mode": "auto",
+    "script": null
+   },
+   "sha256": "c0b0bc1988666c6b034d575bb1f33cf275380b7ce8dc09b7ae34202a3510326b",
+   "shapes": {
+    "cp": [
+     27
+    ],
+    "gid": [
+     27
+    ],
+    "r": [
+     27,
+     2048
+    ],
+    "role": [
+     27
+    ],
+    "script": [
+     27
+    ]
+   }
+  },
+  "Samaritan": {
+   "arrays_sha256": {
+    "cp": "8ba69e51206862611f9a9f921c8bc5bac8166c4ed0423f89091f0ea8098ae5e3",
+    "gid": "2e47b803f418e2af38df3a66910560e4db072aa25cc242697a79c6fd6b222e2f",
+    "r": "d48322218e6d9355b2900bf42447d292917b0cc3b798821bf31834ff72b1e8c2",
+    "role": "0ef2173d9ee3528b04fe0f644cd0c565f16943950781e37281174c44985e48ec",
+    "script": "0890ecf65579f058f97135d7b23f8456b2d44c4776c611b968834111505d1eb2"
+   },
+   "crosscheck_agrees": 22,
+   "crosschecked": 22,
+   "dtypes": {
+    "cp": "int64",
+    "gid": "<U64",
+    "r": "uint8",
+    "role": "<U7",
+    "script": "<U64"
+   },
+   "gids": [
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2048,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 261,
+      "source": "temp/samaritan/letters/0800_advanced.png"
+     },
+     "gid": "0800",
+     "ink_pixels": 1847,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/samaritan/letters/0800_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2049,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 194,
+      "source": "temp/samaritan/letters/0801_advanced.png"
+     },
+     "gid": "0801",
+     "ink_pixels": 1839,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 32.094,
+     "source": "temp/samaritan/letters/0801_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2050,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 73,
+      "source": "temp/samaritan/letters/0802_advanced.png"
+     },
+     "gid": "0802",
+     "ink_pixels": 1175,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/samaritan/letters/0802_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2051,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 300,
+      "source": "temp/samaritan/letters/0803_advanced.png"
+     },
+     "gid": "0803",
+     "ink_pixels": 1899,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/samaritan/letters/0803_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2052,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 250,
+      "source": "temp/samaritan/letters/0804_advanced.png"
+     },
+     "gid": "0804",
+     "ink_pixels": 1843,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.0,
+     "source": "temp/samaritan/letters/0804_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2053,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 194,
+      "source": "temp/samaritan/letters/0805_advanced.png"
+     },
+     "gid": "0805",
+     "ink_pixels": 1443,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.031,
+     "source": "temp/samaritan/letters/0805_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2054,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 269,
+      "source": "temp/samaritan/letters/0806_advanced.png"
+     },
+     "gid": "0806",
+     "ink_pixels": 1985,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/samaritan/letters/0806_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2055,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 273,
+      "source": "temp/samaritan/letters/0807_advanced.png"
+     },
+     "gid": "0807",
+     "ink_pixels": 2024,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.031,
+     "source": "temp/samaritan/letters/0807_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2056,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 250,
+      "source": "temp/samaritan/letters/0808_advanced.png"
+     },
+     "gid": "0808",
+     "ink_pixels": 1770,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.031,
+     "source": "temp/samaritan/letters/0808_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2057,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 217,
+      "source": "temp/samaritan/letters/0809_advanced.png"
+     },
+     "gid": "0809",
+     "ink_pixels": 1674,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.031,
+     "source": "temp/samaritan/letters/0809_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2058,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 248,
+      "source": "temp/samaritan/letters/080A_advanced.png"
+     },
+     "gid": "080A",
+     "ink_pixels": 1440,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.094,
+     "source": "temp/samaritan/letters/080A_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2059,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 194,
+      "source": "temp/samaritan/letters/080B_advanced.png"
+     },
+     "gid": "080B",
+     "ink_pixels": 1000,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.0,
+     "source": "temp/samaritan/letters/080B_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2060,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 261,
+      "source": "temp/samaritan/letters/080C_advanced.png"
+     },
+     "gid": "080C",
+     "ink_pixels": 1652,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.031,
+     "source": "temp/samaritan/letters/080C_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2061,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 130,
+      "source": "temp/samaritan/letters/080D_advanced.png"
+     },
+     "gid": "080D",
+     "ink_pixels": 1130,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 33.031,
+     "source": "temp/samaritan/letters/080D_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2062,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 179,
+      "source": "temp/samaritan/letters/080E_advanced.png"
+     },
+     "gid": "080E",
+     "ink_pixels": 1539,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.0,
+     "source": "temp/samaritan/letters/080E_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2063,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 159,
+      "source": "temp/samaritan/letters/080F_advanced.png"
+     },
+     "gid": "080F",
+     "ink_pixels": 1708,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 39.031,
+     "source": "temp/samaritan/letters/080F_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2064,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 242,
+      "source": "temp/samaritan/letters/0810_advanced.png"
+     },
+     "gid": "0810",
+     "ink_pixels": 1316,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 29.125,
+     "source": "temp/samaritan/letters/0810_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2065,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 193,
+      "source": "temp/samaritan/letters/0811_advanced.png"
+     },
+     "gid": "0811",
+     "ink_pixels": 1664,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 36.062,
+     "source": "temp/samaritan/letters/0811_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2066,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 163,
+      "source": "temp/samaritan/letters/0812_advanced.png"
+     },
+     "gid": "0812",
+     "ink_pixels": 1794,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 35.063,
+     "source": "temp/samaritan/letters/0812_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2067,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 204,
+      "source": "temp/samaritan/letters/0813_advanced.png"
+     },
+     "gid": "0813",
+     "ink_pixels": 1729,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 37.031,
+     "source": "temp/samaritan/letters/0813_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2068,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 87,
+      "source": "temp/samaritan/letters/0814_advanced.png"
+     },
+     "gid": "0814",
+     "ink_pixels": 1575,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 34.031,
+     "source": "temp/samaritan/letters/0814_basic.png"
+    },
+    {
+     "box": [
+      23,
+      226,
+      22,
+      225
+     ],
+     "cp": 2069,
+     "crosscheck": {
+      "agrees": true,
+      "box": [
+       29,
+       317,
+       394,
+       682
+      ],
+      "differing_pixels": 0,
+      "model_mismatch": 162,
+      "source": "temp/samaritan/letters/0815_advanced.png"
+     },
+     "gid": "0815",
+     "ink_pixels": 1682,
+     "mode": "panel",
+     "model_mismatch": 0,
+     "model_mismatch_fraction": 0.0,
+     "model_worst": 38.0,
+     "source": "temp/samaritan/letters/0815_basic.png"
+    }
+   ],
+   "letters_dir": "temp/samaritan/letters",
+   "n_glyphs": 22,
+   "npz": "data/glyphs/Samaritan.npz",
+   "panel_warnings": 0,
+   "settings": {
+    "codepoint": "hex",
+    "mode": "auto",
+    "script": null
+   },
+   "sha256": "85fef7aed6ee826ef61da622ca6252fbecad7bab640bedede0b3021f67c0e5c8",
+   "shapes": {
+    "cp": [
+     22
+    ],
+    "gid": [
+     22
+    ],
+    "r": [
+     22,
+     2048
+    ],
+    "role": [
+     22
+    ],
+    "script": [
+     22
+    ]
+   }
+  }
+ }
+}
