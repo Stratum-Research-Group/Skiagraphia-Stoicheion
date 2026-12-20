@@ -1,0 +1,12 @@
+{
+ "cp": 66208,
+ "char": "\ud800\udea0",
+ "assigned": 3,
+ "distance": 3.9769320487976074,
+ "rank": 1,
+ "dist_ablated": 4.521727561950684,
+ "rank_ablated": 1,
+ "cover": 0.31640625,
+ "run_pts": 162,
+ "ink_removed": 0.2182448036951501
+}
