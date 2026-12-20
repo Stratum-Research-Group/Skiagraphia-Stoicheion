@@ -1,0 +1,16 @@
+{
+ "script": "Khojki",
+ "n": 43,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansKhojki-Regular.ttf",
+ "font_family": "Noto Sans Khojki Regular",
+ "font_version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+ "font_sha256": "535cb9a795b8bd6e2c5f899574cd6bd26c267d0431aa7b03d6d8ac25ef0c9183",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

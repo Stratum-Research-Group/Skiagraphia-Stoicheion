@@ -1,0 +1,16 @@
+{
+ "script": "Malayalam",
+ "n": 66,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansMalayalam-Regular.ttf",
+ "font_family": "Noto Sans Malayalam Regular",
+ "font_version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mlym -f none -a qsq -X \"\"",
+ "font_sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

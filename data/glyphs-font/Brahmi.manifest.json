@@ -1,0 +1,16 @@
+{
+ "script": "Brahmi",
+ "n": 51,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansBrahmi-Regular.ttf",
+ "font_family": "Noto Sans Brahmi Regular",
+ "font_version": "Version 2.001",
+ "font_sha256": "0c9e9d7ebc20b81fff7cf5bcfc4ed5552ad97b3a583c6e33baa2d38952182d05",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

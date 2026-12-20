@@ -1,0 +1,16 @@
+{
+ "script": "Armenian",
+ "n": 78,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansArmenian-Regular.ttf",
+ "font_family": "Noto Sans Armenian Regular",
+ "font_version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D armn -f none -a qsq -X \"\"",
+ "font_sha256": "9636c32c121f4fc1fc6963dfad60ea32c41889507118a46f83a818eacf40348e",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

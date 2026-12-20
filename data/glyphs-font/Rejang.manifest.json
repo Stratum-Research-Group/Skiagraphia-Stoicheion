@@ -1,0 +1,16 @@
+{
+ "script": "Rejang",
+ "n": 23,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansRejang-Regular.ttf",
+ "font_family": "Noto Sans Rejang Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "929034bf94778de56bcfda14d4099eaf094e472eb4db2b173b6e838ab35d4427",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

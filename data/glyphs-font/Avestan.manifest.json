@@ -1,0 +1,16 @@
+{
+ "script": "Avestan",
+ "n": 54,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansAvestan-Regular.ttf",
+ "font_family": "Noto Sans Avestan Regular",
+ "font_version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D avst -f none -a qsq -X \"\"",
+ "font_sha256": "7b12c0e594f8b13b9148763318238742a74dfe57032752238a0df3bd1a566331",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

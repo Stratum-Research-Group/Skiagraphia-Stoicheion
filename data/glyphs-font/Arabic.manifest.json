@@ -1,0 +1,18 @@
+{
+ "script": "Arabic",
+ "n": 310,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf",
+ "font_family": "Noto Sans Arabic Regular",
+ "font_version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+ "font_sha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": [
+  "U+061C"
+ ]
+}

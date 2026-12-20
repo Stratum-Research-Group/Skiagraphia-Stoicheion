@@ -1,0 +1,16 @@
+{
+ "script": "Ogham",
+ "n": 26,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansOgham-Regular.ttf",
+ "font_family": "Noto Sans Ogham Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "0656e8c6a1adeedba26a04cd3537072924c5e114b5743e211e1e5e52fbddcedb",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

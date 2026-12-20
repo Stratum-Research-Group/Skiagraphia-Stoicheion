@@ -1,0 +1,16 @@
+{
+ "script": "Hanunoo",
+ "n": 18,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansHanunoo-Regular.ttf",
+ "font_family": "Noto Sans Hanunoo Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "63e65378a4f2bbbdeb5f3bf1641baa4d4908a1808390450ec40abff3c94800d9",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

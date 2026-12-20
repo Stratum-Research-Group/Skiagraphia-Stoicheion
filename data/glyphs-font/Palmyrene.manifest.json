@@ -1,0 +1,16 @@
+{
+ "script": "Palmyrene",
+ "n": 23,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansPalmyrene-Regular.ttf",
+ "font_family": "Noto Sans Palmyrene Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "f8d17a44b0a90e742d4213fbba95ca61f5cc1c0b7e14127e93a8e7e86d975718",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

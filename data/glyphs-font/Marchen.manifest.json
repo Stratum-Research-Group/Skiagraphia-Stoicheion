@@ -1,0 +1,16 @@
+{
+ "script": "Marchen",
+ "n": 59,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansMarchen-Regular.ttf",
+ "font_family": "Noto Sans Marchen Regular",
+ "font_version": "Version 2.002",
+ "font_sha256": "95bc61fd3fa20fb43aa07047372334dff8db5f6cda9a5ee756784b99da7ec056",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

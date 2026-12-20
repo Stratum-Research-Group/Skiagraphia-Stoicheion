@@ -1,0 +1,16 @@
+{
+ "script": "Lao",
+ "n": 29,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansLao-Regular.ttf",
+ "font_family": "Noto Sans Lao Regular",
+ "font_version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D lao -f none -a qsq -X \"\"",
+ "font_sha256": "6c3de7db369e85cba20255d161eeeb3d934ea3c4c51e2574c2ddcce79a25025c",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

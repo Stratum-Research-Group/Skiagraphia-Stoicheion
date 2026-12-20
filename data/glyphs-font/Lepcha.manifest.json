@@ -1,0 +1,16 @@
+{
+ "script": "Lepcha",
+ "n": 41,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansLepcha-Regular.ttf",
+ "font_family": "Noto Sans Lepcha Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "168771a2b64da0214bc92d0b93c20f910685b6b4107405fb57ce7ede438fe9d9",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

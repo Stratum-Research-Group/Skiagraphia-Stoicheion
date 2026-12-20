@@ -1,0 +1,16 @@
+{
+ "script": "Mahajani",
+ "n": 35,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansMahajani-Regular.ttf",
+ "font_family": "Noto Sans Mahajani Regular",
+ "font_version": "Version 2.000; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+ "font_sha256": "14602358186a2361d57707105b9ea35ac90ff235598f2a890cfa65bef1634958",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

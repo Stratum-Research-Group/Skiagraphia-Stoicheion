@@ -1,0 +1,16 @@
+{
+ "script": "Balinese",
+ "n": 54,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansBalinese-Regular.ttf",
+ "font_family": "Noto Sans Balinese Regular",
+ "font_version": "Version 2.002",
+ "font_sha256": "97d94b44707d68adde5d0e766536c016e635b64006a4b2dcf4ed79959480f095",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

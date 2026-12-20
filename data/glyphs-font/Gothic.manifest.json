@@ -1,0 +1,16 @@
+{
+ "script": "Gothic",
+ "n": 27,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansGothic-Regular.ttf",
+ "font_family": "Noto Sans Gothic Regular",
+ "font_version": "Version 2.000; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D goth -f none -a qsq -X \"\"",
+ "font_sha256": "c85e7780c3adda90f56591914d89c3ed4dc9ea1b23d7e3a462fcd39e888ec70f",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

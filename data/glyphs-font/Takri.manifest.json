@@ -1,0 +1,16 @@
+{
+ "script": "Takri",
+ "n": 44,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansTakri-Regular.ttf",
+ "font_family": "Noto Sans Takri Regular",
+ "font_version": "Version 2.002",
+ "font_sha256": "08f770fcc0bc890a7738ebc03f8f5e51d207e27a87ded0c567cba76343c51f5c",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

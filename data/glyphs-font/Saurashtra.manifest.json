@@ -1,0 +1,16 @@
+{
+ "script": "Saurashtra",
+ "n": 50,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansSaurashtra-Regular.ttf",
+ "font_family": "Noto Sans Saurashtra Regular",
+ "font_version": "Version 2.000; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D saur -f none -a qsq -X \"\"",
+ "font_sha256": "6b5944253e7a33a9336317de9b73bb8a137e7f7795e9f9f2ef82fc13cc665f5c",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

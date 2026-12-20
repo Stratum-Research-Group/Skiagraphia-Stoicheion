@@ -1,0 +1,16 @@
+{
+ "script": "Miao",
+ "n": 89,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansMiao-Regular.ttf",
+ "font_family": "Noto Sans Miao Regular",
+ "font_version": "Version 2.001",
+ "font_sha256": "0568835387144b9d03b5b5b3694859766fedd59f7c17b3e1036fa944fc9a9298",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

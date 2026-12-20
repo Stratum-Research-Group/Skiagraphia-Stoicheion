@@ -1,0 +1,16 @@
+{
+ "script": "Tagbanwa",
+ "n": 16,
+ "source": "font",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansTagbanwa-Regular.ttf",
+ "font_family": "Noto Sans Tagbanwa Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "108c5df5e6913a3b68280963b9ed9c43cadee644b3757e2edd6a969374f95c7c",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}
