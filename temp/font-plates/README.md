@@ -1,8 +1,8 @@
 # Font-built scripts: plates and their numbers
 
-19 scripts through the whole chain, 562 glyphs, 1686 plates. The PNGs are not committed: 286 MB for these scripts and about 1.4 GB for all ninety-one is not something a repository should carry.
+22 scripts through the whole chain, 656 glyphs, 1968 plates. The PNGs are not committed: about 1.4 GB for all ninety-one is not something a repository should carry.
 
-What is committed is what makes a plate checkable: per glyph its row in `metrics.csv`, its `_meta.json` with the shadow index, distance, rank and ablation numbers, the fitted object as `_theta.npy`, and `MANIFEST.sha256` of every file written. The PNGs sit in `/downloads/skiagraphia-font-plates/<script>/` on the box that drew them.
+What is committed is what makes a plate checkable: per glyph its row in `metrics.csv`, its `_meta.json` with shadow index, distance, rank and ablation numbers, the fitted object as `_theta.npy`, and `MANIFEST.sha256` of every file written. The PNGs sit in `/downloads/skiagraphia-font-plates/<script>/` on the box that drew them.
 
 Rebuild any script with
 
@@ -26,7 +26,10 @@ Same bench as the five recovered scripts: twisted tapered tube on a closed plana
 - Lycian: 29 letters
 - Lydian: 26 letters
 - Mandaic: 25 letters
+- Mro: 31 letters
+- Nko: 33 letters
 - Ogham: 26 letters
+- Osmanya: 30 letters
 - Rejang: 23 letters
 - Sogdian: 21 letters
 - Tagalog: 17 letters
