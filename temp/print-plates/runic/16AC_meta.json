@@ -1,0 +1,15 @@
+{
+ "cp": 5804,
+ "char": "\u16ac",
+ "name": "RUNIC LETTER LONG-BRANCH-OSS O",
+ "script": "Runic",
+ "assigned_shadow": 10,
+ "distance": 7.463739395141602,
+ "rank": 17,
+ "dist_ablated": 7.556363105773926,
+ "rank_ablated": 16,
+ "bank_vs_panel1_agreement": 0.99884033203125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16AC_basic.png"
+}

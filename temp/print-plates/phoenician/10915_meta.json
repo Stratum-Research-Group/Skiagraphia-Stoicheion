@@ -1,0 +1,15 @@
+{
+ "cp": 67861,
+ "char": "\ud802\udd15",
+ "name": "PHOENICIAN LETTER TAU",
+ "script": "Phoenician",
+ "assigned_shadow": 7,
+ "distance": 3.751445770263672,
+ "rank": 11,
+ "dist_ablated": 4.250994682312012,
+ "rank_ablated": 13,
+ "bank_vs_panel1_agreement": 0.9993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10915.png"
+}

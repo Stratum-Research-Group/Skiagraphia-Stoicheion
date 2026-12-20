@@ -1,0 +1,15 @@
+{
+ "cp": 67850,
+ "char": "\ud802\udd0a",
+ "name": "PHOENICIAN LETTER KAF",
+ "script": "Phoenician",
+ "assigned_shadow": 3,
+ "distance": 3.828695297241211,
+ "rank": 9,
+ "dist_ablated": 4.0079264640808105,
+ "rank_ablated": 10,
+ "bank_vs_panel1_agreement": 0.99896240234375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/1090A.png"
+}

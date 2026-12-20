@@ -1,0 +1,15 @@
+{
+ "cp": 5811,
+ "char": "\u16b3",
+ "name": "RUNIC LETTER CEN",
+ "script": "Runic",
+ "assigned_shadow": 6,
+ "distance": 8.251934051513672,
+ "rank": 6,
+ "dist_ablated": 9.827696800231934,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.9993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B3_basic.png"
+}

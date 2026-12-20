@@ -1,0 +1,15 @@
+{
+ "cp": 2050,
+ "char": "\u0802",
+ "name": "SAMARITAN LETTER GAMAN",
+ "script": "Samaritan",
+ "assigned_shadow": 6,
+ "distance": 6.285738468170166,
+ "rank": 3,
+ "dist_ablated": 6.337745189666748,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.9998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0802.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67735,
+ "char": "\ud802\udc97",
+ "name": "NABATAEAN LETTER AYIN",
+ "script": "Nabataean",
+ "assigned_shadow": 8,
+ "distance": 6.130246639251709,
+ "rank": 7,
+ "dist_ablated": 6.076301097869873,
+ "rank_ablated": 8,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/10897_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67688,
+ "char": "\ud802\udc68",
+ "name": "PALMYRENE LETTER TETH",
+ "script": "Palmyrene",
+ "assigned_shadow": 5,
+ "distance": 4.637621879577637,
+ "rank": 7,
+ "dist_ablated": 5.100931167602539,
+ "rank_ablated": 7,
+ "bank_vs_panel1_agreement": 0.99835205078125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10868_basic.png"
+}

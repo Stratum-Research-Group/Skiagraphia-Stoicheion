@@ -1,0 +1,15 @@
+{
+ "cp": 5797,
+ "char": "\u16a5",
+ "name": "RUNIC LETTER W",
+ "script": "Runic",
+ "assigned_shadow": 2,
+ "distance": 3.8402938842773438,
+ "rank": 4,
+ "dist_ablated": 4.554451942443848,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.9979248046875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16A5_basic.png"
+}

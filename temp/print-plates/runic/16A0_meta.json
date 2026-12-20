@@ -1,0 +1,15 @@
+{
+ "cp": 5792,
+ "char": "\u16a0",
+ "name": "RUNIC LETTER FEHU FEOH FE F",
+ "script": "Runic",
+ "assigned_shadow": 14,
+ "distance": 8.027246475219727,
+ "rank": 25,
+ "dist_ablated": 7.9247846603393555,
+ "rank_ablated": 25,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16A0_basic.png"
+}

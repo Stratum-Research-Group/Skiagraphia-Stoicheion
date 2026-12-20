@@ -1,0 +1,15 @@
+{
+ "cp": 67697,
+ "char": "\ud802\udc71",
+ "name": "PALMYRENE LETTER PE",
+ "script": "Palmyrene",
+ "assigned_shadow": 4,
+ "distance": 3.744807243347168,
+ "rank": 5,
+ "dist_ablated": 4.46540641784668,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.9996337890625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10871_basic.png"
+}

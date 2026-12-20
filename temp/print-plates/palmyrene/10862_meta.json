@@ -1,0 +1,15 @@
+{
+ "cp": 67682,
+ "char": "\ud802\udc62",
+ "name": "PALMYRENE LETTER GIMEL",
+ "script": "Palmyrene",
+ "assigned_shadow": 2,
+ "distance": 6.387879371643066,
+ "rank": 4,
+ "dist_ablated": 6.298740386962891,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10862_basic.png"
+}

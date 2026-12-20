@@ -1,0 +1,15 @@
+{
+ "cp": 67680,
+ "char": "\ud802\udc60",
+ "name": "PALMYRENE LETTER ALEPH",
+ "script": "Palmyrene",
+ "assigned_shadow": 9,
+ "distance": 5.807593822479248,
+ "rank": 15,
+ "dist_ablated": 5.909416675567627,
+ "rank_ablated": 15,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10860_basic.png"
+}

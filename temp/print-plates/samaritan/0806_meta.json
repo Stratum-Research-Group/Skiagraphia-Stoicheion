@@ -1,0 +1,15 @@
+{
+ "cp": 2054,
+ "char": "\u0806",
+ "name": "SAMARITAN LETTER ZEN",
+ "script": "Samaritan",
+ "assigned_shadow": 17,
+ "distance": 4.176154613494873,
+ "rank": 6,
+ "dist_ablated": 4.175332069396973,
+ "rank_ablated": 6,
+ "bank_vs_panel1_agreement": 0.998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0806.png"
+}

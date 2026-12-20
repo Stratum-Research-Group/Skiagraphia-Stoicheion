@@ -1,0 +1,15 @@
+{
+ "cp": 67855,
+ "char": "\ud802\udd0f",
+ "name": "PHOENICIAN LETTER AIN",
+ "script": "Phoenician",
+ "assigned_shadow": 17,
+ "distance": 2.1002376079559326,
+ "rank": 5,
+ "dist_ablated": 2.376288890838623,
+ "rank_ablated": 11,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/1090F.png"
+}

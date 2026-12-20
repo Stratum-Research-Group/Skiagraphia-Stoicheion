@@ -1,0 +1,15 @@
+{
+ "cp": 67857,
+ "char": "\ud802\udd11",
+ "name": "PHOENICIAN LETTER SADE",
+ "script": "Phoenician",
+ "assigned_shadow": 23,
+ "distance": 3.30465030670166,
+ "rank": 5,
+ "dist_ablated": 3.6046090126037598,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.999755859375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10911.png"
+}

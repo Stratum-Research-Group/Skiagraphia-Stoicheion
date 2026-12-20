@@ -1,0 +1,15 @@
+{
+ "cp": 2059,
+ "char": "\u080b",
+ "name": "SAMARITAN LETTER LABAT",
+ "script": "Samaritan",
+ "assigned_shadow": 26,
+ "distance": 5.369753837585449,
+ "rank": 1,
+ "dist_ablated": 5.764158248901367,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.99871826171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/080B.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 2055,
+ "char": "\u0807",
+ "name": "SAMARITAN LETTER IT",
+ "script": "Samaritan",
+ "assigned_shadow": 2,
+ "distance": 2.512995481491089,
+ "rank": 2,
+ "dist_ablated": 2.566697835922241,
+ "rank_ablated": 2,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0807.png"
+}

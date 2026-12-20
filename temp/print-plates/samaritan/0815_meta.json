@@ -1,0 +1,15 @@
+{
+ "cp": 2069,
+ "char": "\u0815",
+ "name": "SAMARITAN LETTER TAAF",
+ "script": "Samaritan",
+ "assigned_shadow": 3,
+ "distance": 3.511364459991455,
+ "rank": 3,
+ "dist_ablated": 3.635770320892334,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0815.png"
+}

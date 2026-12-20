@@ -1,0 +1,15 @@
+{
+ "cp": 2053,
+ "char": "\u0805",
+ "name": "SAMARITAN LETTER BAA",
+ "script": "Samaritan",
+ "assigned_shadow": 10,
+ "distance": 5.577306270599365,
+ "rank": 11,
+ "dist_ablated": 5.718381881713867,
+ "rank_ablated": 10,
+ "bank_vs_panel1_agreement": 0.99969482421875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0805.png"
+}

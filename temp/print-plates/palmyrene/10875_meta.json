@@ -1,0 +1,15 @@
+{
+ "cp": 67701,
+ "char": "\ud802\udc75",
+ "name": "PALMYRENE LETTER SHIN",
+ "script": "Palmyrene",
+ "assigned_shadow": 16,
+ "distance": 5.8300933837890625,
+ "rank": 21,
+ "dist_ablated": 5.682448387145996,
+ "rank_ablated": 21,
+ "bank_vs_panel1_agreement": 0.999755859375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10875_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67699,
+ "char": "\ud802\udc73",
+ "name": "PALMYRENE LETTER QOPH",
+ "script": "Palmyrene",
+ "assigned_shadow": 18,
+ "distance": 4.925314903259277,
+ "rank": 14,
+ "dist_ablated": 5.611645698547363,
+ "rank_ablated": 16,
+ "bank_vs_panel1_agreement": 0.9996337890625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10873_basic.png"
+}

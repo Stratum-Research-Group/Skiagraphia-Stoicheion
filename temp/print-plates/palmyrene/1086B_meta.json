@@ -1,0 +1,15 @@
+{
+ "cp": 67691,
+ "char": "\ud802\udc6b",
+ "name": "PALMYRENE LETTER LAMEDH",
+ "script": "Palmyrene",
+ "assigned_shadow": 1,
+ "distance": 5.0505051612854,
+ "rank": 1,
+ "dist_ablated": 6.709996223449707,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.9996337890625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/1086B_basic.png"
+}

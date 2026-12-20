@@ -1,0 +1,15 @@
+{
+ "cp": 67856,
+ "char": "\ud802\udd10",
+ "name": "PHOENICIAN LETTER PE",
+ "script": "Phoenician",
+ "assigned_shadow": 22,
+ "distance": 4.655886173248291,
+ "rank": 5,
+ "dist_ablated": 4.760780334472656,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10910.png"
+}

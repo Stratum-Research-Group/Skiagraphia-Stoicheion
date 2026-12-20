@@ -1,0 +1,15 @@
+{
+ "cp": 2061,
+ "char": "\u080d",
+ "name": "SAMARITAN LETTER NUN",
+ "script": "Samaritan",
+ "assigned_shadow": 1,
+ "distance": 3.281970977783203,
+ "rank": 1,
+ "dist_ablated": 3.5153121948242188,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/080D.png"
+}

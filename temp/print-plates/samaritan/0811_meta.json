@@ -1,0 +1,15 @@
+{
+ "cp": 2065,
+ "char": "\u0811",
+ "name": "SAMARITAN LETTER TSAADIY",
+ "script": "Samaritan",
+ "assigned_shadow": 19,
+ "distance": 2.9812710285186768,
+ "rank": 5,
+ "dist_ablated": 3.1175224781036377,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.9993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0811.png"
+}

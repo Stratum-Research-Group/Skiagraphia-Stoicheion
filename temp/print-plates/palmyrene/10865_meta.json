@@ -1,0 +1,15 @@
+{
+ "cp": 67685,
+ "char": "\ud802\udc65",
+ "name": "PALMYRENE LETTER WAW",
+ "script": "Palmyrene",
+ "assigned_shadow": 6,
+ "distance": 7.357988357543945,
+ "rank": 9,
+ "dist_ablated": 7.4356584548950195,
+ "rank_ablated": 9,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10865_basic.png"
+}

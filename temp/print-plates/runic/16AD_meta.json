@@ -1,0 +1,15 @@
+{
+ "cp": 5805,
+ "char": "\u16ad",
+ "name": "RUNIC LETTER SHORT-TWIG-OSS O",
+ "script": "Runic",
+ "assigned_shadow": 20,
+ "distance": 8.947690963745117,
+ "rank": 14,
+ "dist_ablated": 8.879170417785645,
+ "rank_ablated": 14,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16AD_basic.png"
+}

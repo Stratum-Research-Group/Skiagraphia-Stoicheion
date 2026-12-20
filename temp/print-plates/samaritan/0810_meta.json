@@ -1,0 +1,15 @@
+{
+ "cp": 2064,
+ "char": "\u0810",
+ "name": "SAMARITAN LETTER FI",
+ "script": "Samaritan",
+ "assigned_shadow": 9,
+ "distance": 4.576326370239258,
+ "rank": 4,
+ "dist_ablated": 4.930784702301025,
+ "rank_ablated": 7,
+ "bank_vs_panel1_agreement": 0.99908447265625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0810.png"
+}

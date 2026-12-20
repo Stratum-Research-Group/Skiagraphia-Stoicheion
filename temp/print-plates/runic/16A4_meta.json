@@ -1,0 +1,15 @@
+{
+ "cp": 5796,
+ "char": "\u16a4",
+ "name": "RUNIC LETTER Y",
+ "script": "Runic",
+ "assigned_shadow": 21,
+ "distance": 5.324735164642334,
+ "rank": 11,
+ "dist_ablated": 5.260768413543701,
+ "rank_ablated": 11,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16A4_basic.png"
+}

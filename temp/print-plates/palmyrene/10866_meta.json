@@ -1,0 +1,15 @@
+{
+ "cp": 67686,
+ "char": "\ud802\udc66",
+ "name": "PALMYRENE LETTER ZAYIN",
+ "script": "Palmyrene",
+ "assigned_shadow": 0,
+ "distance": 7.078609466552734,
+ "rank": 1,
+ "dist_ablated": 7.255357265472412,
+ "rank_ablated": 2,
+ "bank_vs_panel1_agreement": 0.99932861328125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10866_basic.png"
+}

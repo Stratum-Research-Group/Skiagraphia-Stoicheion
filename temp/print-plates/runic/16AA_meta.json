@@ -1,0 +1,15 @@
+{
+ "cp": 5802,
+ "char": "\u16aa",
+ "name": "RUNIC LETTER AC A",
+ "script": "Runic",
+ "assigned_shadow": 19,
+ "distance": 6.641445159912109,
+ "rank": 5,
+ "dist_ablated": 6.541288375854492,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.9991455078125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16AA_basic.png"
+}

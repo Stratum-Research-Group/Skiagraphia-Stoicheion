@@ -1,0 +1,15 @@
+{
+ "cp": 2068,
+ "char": "\u0814",
+ "name": "SAMARITAN LETTER SHAN",
+ "script": "Samaritan",
+ "assigned_shadow": 7,
+ "distance": 2.625079393386841,
+ "rank": 5,
+ "dist_ablated": 2.694920539855957,
+ "rank_ablated": 8,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0814.png"
+}

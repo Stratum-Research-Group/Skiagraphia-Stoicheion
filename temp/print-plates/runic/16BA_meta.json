@@ -1,0 +1,15 @@
+{
+ "cp": 5818,
+ "char": "\u16ba",
+ "name": "RUNIC LETTER HAGLAZ H",
+ "script": "Runic",
+ "assigned_shadow": 11,
+ "distance": 7.505945205688477,
+ "rank": 23,
+ "dist_ablated": 8.762493133544922,
+ "rank_ablated": 22,
+ "bank_vs_panel1_agreement": 0.999755859375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16BA_basic.png"
+}

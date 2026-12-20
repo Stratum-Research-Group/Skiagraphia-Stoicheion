@@ -1,0 +1,15 @@
+{
+ "cp": 67849,
+ "char": "\ud802\udd09",
+ "name": "PHOENICIAN LETTER YOD",
+ "script": "Phoenician",
+ "assigned_shadow": 2,
+ "distance": 3.1784188747406006,
+ "rank": 6,
+ "dist_ablated": 3.378692388534546,
+ "rank_ablated": 7,
+ "bank_vs_panel1_agreement": 0.99859619140625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10909.png"
+}

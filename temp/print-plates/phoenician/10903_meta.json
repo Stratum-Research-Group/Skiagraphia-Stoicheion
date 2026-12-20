@@ -1,0 +1,15 @@
+{
+ "cp": 67843,
+ "char": "\ud802\udd03",
+ "name": "PHOENICIAN LETTER DELT",
+ "script": "Phoenician",
+ "assigned_shadow": 10,
+ "distance": 3.1210670471191406,
+ "rank": 12,
+ "dist_ablated": 2.987489700317383,
+ "rank_ablated": 12,
+ "bank_vs_panel1_agreement": 0.99932861328125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10903.png"
+}

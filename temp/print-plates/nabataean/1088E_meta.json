@@ -1,0 +1,15 @@
+{
+ "cp": 67726,
+ "char": "\ud802\udc8e",
+ "name": "NABATAEAN LETTER FINAL KAPH",
+ "script": "Nabataean",
+ "assigned_shadow": 21,
+ "distance": 9.792755126953125,
+ "rank": 7,
+ "dist_ablated": 15.781871795654297,
+ "rank_ablated": 10,
+ "bank_vs_panel1_agreement": 0.99896240234375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/1088E_basic.png"
+}

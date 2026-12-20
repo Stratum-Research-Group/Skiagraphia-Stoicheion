@@ -1,0 +1,15 @@
+{
+ "cp": 67840,
+ "char": "\ud802\udd00",
+ "name": "PHOENICIAN LETTER ALF",
+ "script": "Phoenician",
+ "assigned_shadow": 9,
+ "distance": 2.4808099269866943,
+ "rank": 9,
+ "dist_ablated": 2.8064777851104736,
+ "rank_ablated": 12,
+ "bank_vs_panel1_agreement": 0.99859619140625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10900.png"
+}

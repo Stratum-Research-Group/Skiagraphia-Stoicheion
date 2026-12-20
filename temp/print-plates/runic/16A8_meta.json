@@ -1,0 +1,15 @@
+{
+ "cp": 5800,
+ "char": "\u16a8",
+ "name": "RUNIC LETTER ANSUZ A",
+ "script": "Runic",
+ "assigned_shadow": 23,
+ "distance": 6.8140153884887695,
+ "rank": 4,
+ "dist_ablated": 7.565861225128174,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.99847412109375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16A8_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67859,
+ "char": "\ud802\udd13",
+ "name": "PHOENICIAN LETTER ROSH",
+ "script": "Phoenician",
+ "assigned_shadow": 20,
+ "distance": 4.9130730628967285,
+ "rank": 8,
+ "dist_ablated": 5.02725887298584,
+ "rank_ablated": 8,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10913.png"
+}

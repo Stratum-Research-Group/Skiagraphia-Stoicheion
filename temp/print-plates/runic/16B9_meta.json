@@ -1,0 +1,15 @@
+{
+ "cp": 5817,
+ "char": "\u16b9",
+ "name": "RUNIC LETTER WUNJO WYNN W",
+ "script": "Runic",
+ "assigned_shadow": 4,
+ "distance": 7.13677453994751,
+ "rank": 8,
+ "dist_ablated": 9.037688255310059,
+ "rank_ablated": 9,
+ "bank_vs_panel1_agreement": 0.99908447265625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B9_basic.png"
+}

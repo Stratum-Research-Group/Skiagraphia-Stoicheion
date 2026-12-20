@@ -1,0 +1,15 @@
+{
+ "cp": 67733,
+ "char": "\ud802\udc95",
+ "name": "NABATAEAN LETTER NUN",
+ "script": "Nabataean",
+ "assigned_shadow": 9,
+ "distance": 6.015679836273193,
+ "rank": 3,
+ "dist_ablated": 6.215826511383057,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.9993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/10895_basic.png"
+}

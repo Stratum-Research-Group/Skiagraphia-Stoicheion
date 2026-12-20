@@ -1,0 +1,15 @@
+{
+ "cp": 67847,
+ "char": "\ud802\udd07",
+ "name": "PHOENICIAN LETTER HET",
+ "script": "Phoenician",
+ "assigned_shadow": 4,
+ "distance": 1.7375609874725342,
+ "rank": 5,
+ "dist_ablated": 2.0535783767700195,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.99896240234375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10907.png"
+}

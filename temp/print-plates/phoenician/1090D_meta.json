@@ -1,0 +1,15 @@
+{
+ "cp": 67853,
+ "char": "\ud802\udd0d",
+ "name": "PHOENICIAN LETTER NUN",
+ "script": "Phoenician",
+ "assigned_shadow": 0,
+ "distance": 2.4103782176971436,
+ "rank": 1,
+ "dist_ablated": 2.480172634124756,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/1090D.png"
+}

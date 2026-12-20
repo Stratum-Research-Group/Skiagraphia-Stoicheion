@@ -1,0 +1,15 @@
+{
+ "cp": 5813,
+ "char": "\u16b5",
+ "name": "RUNIC LETTER G",
+ "script": "Runic",
+ "assigned_shadow": 9,
+ "distance": 7.575201511383057,
+ "rank": 17,
+ "dist_ablated": 7.5105085372924805,
+ "rank_ablated": 19,
+ "bank_vs_panel1_agreement": 0.99993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B5_basic.png"
+}

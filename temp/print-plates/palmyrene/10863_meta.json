@@ -1,0 +1,15 @@
+{
+ "cp": 67683,
+ "char": "\ud802\udc63",
+ "name": "PALMYRENE LETTER DALETH",
+ "script": "Palmyrene",
+ "assigned_shadow": 10,
+ "distance": 8.654102325439453,
+ "rank": 15,
+ "dist_ablated": 8.622099876403809,
+ "rank_ablated": 15,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10863_basic.png"
+}

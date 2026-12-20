@@ -1,0 +1,15 @@
+{
+ "cp": 67848,
+ "char": "\ud802\udd08",
+ "name": "PHOENICIAN LETTER TET",
+ "script": "Phoenician",
+ "assigned_shadow": 18,
+ "distance": 3.102496385574341,
+ "rank": 17,
+ "dist_ablated": 3.0308361053466797,
+ "rank_ablated": 18,
+ "bank_vs_panel1_agreement": 0.9981689453125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10908.png"
+}

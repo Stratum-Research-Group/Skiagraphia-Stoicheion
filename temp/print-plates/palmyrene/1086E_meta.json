@@ -1,0 +1,15 @@
+{
+ "cp": 67694,
+ "char": "\ud802\udc6e",
+ "name": "PALMYRENE LETTER NUN",
+ "script": "Palmyrene",
+ "assigned_shadow": 26,
+ "distance": 6.002392292022705,
+ "rank": 1,
+ "dist_ablated": 6.321725368499756,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/1086E_basic.png"
+}

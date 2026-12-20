@@ -1,0 +1,15 @@
+{
+ "cp": 67712,
+ "char": "\ud802\udc80",
+ "name": "NABATAEAN LETTER FINAL ALEPH",
+ "script": "Nabataean",
+ "assigned_shadow": 10,
+ "distance": 5.18967342376709,
+ "rank": 4,
+ "dist_ablated": 5.26058292388916,
+ "rank_ablated": 4,
+ "bank_vs_panel1_agreement": 0.99957275390625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/10880_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 5816,
+ "char": "\u16b8",
+ "name": "RUNIC LETTER GAR",
+ "script": "Runic",
+ "assigned_shadow": 13,
+ "distance": 8.452875137329102,
+ "rank": 26,
+ "dist_ablated": 11.417499542236328,
+ "rank_ablated": 26,
+ "bank_vs_panel1_agreement": 0.99871826171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B8_basic.png"
+}

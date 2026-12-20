@@ -1,0 +1,15 @@
+{
+ "cp": 5812,
+ "char": "\u16b4",
+ "name": "RUNIC LETTER KAUN K",
+ "script": "Runic",
+ "assigned_shadow": 16,
+ "distance": 10.043571472167969,
+ "rank": 23,
+ "dist_ablated": 12.046785354614258,
+ "rank_ablated": 24,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B4_basic.png"
+}

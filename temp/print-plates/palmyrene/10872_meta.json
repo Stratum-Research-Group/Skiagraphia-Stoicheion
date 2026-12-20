@@ -1,0 +1,15 @@
+{
+ "cp": 67698,
+ "char": "\ud802\udc72",
+ "name": "PALMYRENE LETTER SADHE",
+ "script": "Palmyrene",
+ "assigned_shadow": 23,
+ "distance": 5.515910625457764,
+ "rank": 9,
+ "dist_ablated": 6.21904993057251,
+ "rank_ablated": 9,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10872_basic.png"
+}

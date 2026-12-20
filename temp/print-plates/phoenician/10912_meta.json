@@ -1,0 +1,15 @@
+{
+ "cp": 67858,
+ "char": "\ud802\udd12",
+ "name": "PHOENICIAN LETTER QOF",
+ "script": "Phoenician",
+ "assigned_shadow": 8,
+ "distance": 2.302720069885254,
+ "rank": 10,
+ "dist_ablated": 2.3887710571289062,
+ "rank_ablated": 10,
+ "bank_vs_panel1_agreement": 0.99884033203125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10912.png"
+}

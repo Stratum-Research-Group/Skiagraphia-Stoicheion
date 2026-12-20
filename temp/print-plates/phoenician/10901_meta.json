@@ -1,0 +1,15 @@
+{
+ "cp": 67841,
+ "char": "\ud802\udd01",
+ "name": "PHOENICIAN LETTER BET",
+ "script": "Phoenician",
+ "assigned_shadow": 24,
+ "distance": 3.558671474456787,
+ "rank": 11,
+ "dist_ablated": 3.56693696975708,
+ "rank_ablated": 11,
+ "bank_vs_panel1_agreement": 0.99920654296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10901.png"
+}

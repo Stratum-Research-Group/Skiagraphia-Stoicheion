@@ -1,0 +1,15 @@
+{
+ "cp": 2057,
+ "char": "\u0809",
+ "name": "SAMARITAN LETTER YUT",
+ "script": "Samaritan",
+ "assigned_shadow": 8,
+ "distance": 3.1031432151794434,
+ "rank": 3,
+ "dist_ablated": 3.173086166381836,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.99945068359375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0809.png"
+}

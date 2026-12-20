@@ -1,0 +1,15 @@
+{
+ "cp": 5810,
+ "char": "\u16b2",
+ "name": "RUNIC LETTER KAUNA",
+ "script": "Runic",
+ "assigned_shadow": 1,
+ "distance": 5.194535732269287,
+ "rank": 1,
+ "dist_ablated": 4.778836727142334,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B2_basic.png"
+}

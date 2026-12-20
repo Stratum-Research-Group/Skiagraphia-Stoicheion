@@ -1,0 +1,15 @@
+{
+ "cp": 67700,
+ "char": "\ud802\udc74",
+ "name": "PALMYRENE LETTER RESH",
+ "script": "Palmyrene",
+ "assigned_shadow": 24,
+ "distance": 4.626196384429932,
+ "rank": 1,
+ "dist_ablated": 5.648307800292969,
+ "rank_ablated": 1,
+ "bank_vs_panel1_agreement": 0.99969482421875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10874_basic.png"
+}

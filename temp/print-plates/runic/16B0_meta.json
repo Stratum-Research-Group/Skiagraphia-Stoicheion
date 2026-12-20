@@ -1,0 +1,15 @@
+{
+ "cp": 5808,
+ "char": "\u16b0",
+ "name": "RUNIC LETTER ON",
+ "script": "Runic",
+ "assigned_shadow": 5,
+ "distance": 5.432025909423828,
+ "rank": 2,
+ "dist_ablated": 5.463138103485107,
+ "rank_ablated": 4,
+ "bank_vs_panel1_agreement": 0.998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16B0_basic.png"
+}

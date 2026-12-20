@@ -1,0 +1,15 @@
+{
+ "cp": 67860,
+ "char": "\ud802\udd14",
+ "name": "PHOENICIAN LETTER SHIN",
+ "script": "Phoenician",
+ "assigned_shadow": 16,
+ "distance": 2.494619846343994,
+ "rank": 20,
+ "dist_ablated": 2.717064380645752,
+ "rank_ablated": 20,
+ "bank_vs_panel1_agreement": 0.999755859375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10914.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 2067,
+ "char": "\u0813",
+ "name": "SAMARITAN LETTER RISH",
+ "script": "Samaritan",
+ "assigned_shadow": 20,
+ "distance": 6.963231086730957,
+ "rank": 10,
+ "dist_ablated": 7.5619707107543945,
+ "rank_ablated": 9,
+ "bank_vs_panel1_agreement": 0.99957275390625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0813.png"
+}

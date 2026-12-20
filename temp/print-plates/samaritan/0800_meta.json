@@ -1,0 +1,15 @@
+{
+ "cp": 2048,
+ "char": "\u0800",
+ "name": "SAMARITAN LETTER ALAF",
+ "script": "Samaritan",
+ "assigned_shadow": 14,
+ "distance": 6.62749719619751,
+ "rank": 22,
+ "dist_ablated": 6.540071964263916,
+ "rank_ablated": 22,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0800.png"
+}

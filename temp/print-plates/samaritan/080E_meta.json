@@ -1,0 +1,15 @@
+{
+ "cp": 2062,
+ "char": "\u080e",
+ "name": "SAMARITAN LETTER SINGAAT",
+ "script": "Samaritan",
+ "assigned_shadow": 22,
+ "distance": 4.4809770584106445,
+ "rank": 3,
+ "dist_ablated": 4.643266677856445,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 0.99871826171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/080E.png"
+}

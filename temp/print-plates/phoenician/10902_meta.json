@@ -1,0 +1,15 @@
+{
+ "cp": 67842,
+ "char": "\ud802\udd02",
+ "name": "PHOENICIAN LETTER GAML",
+ "script": "Phoenician",
+ "assigned_shadow": 5,
+ "distance": 4.166279315948486,
+ "rank": 4,
+ "dist_ablated": 4.263077259063721,
+ "rank_ablated": 4,
+ "bank_vs_panel1_agreement": 0.9993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10902.png"
+}

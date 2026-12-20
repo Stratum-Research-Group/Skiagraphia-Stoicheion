@@ -1,0 +1,15 @@
+{
+ "cp": 5799,
+ "char": "\u16a7",
+ "name": "RUNIC LETTER ETH",
+ "script": "Runic",
+ "assigned_shadow": 18,
+ "distance": 5.8940749168396,
+ "rank": 14,
+ "dist_ablated": 5.888984203338623,
+ "rank_ablated": 12,
+ "bank_vs_panel1_agreement": 0.998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16A7_basic.png"
+}

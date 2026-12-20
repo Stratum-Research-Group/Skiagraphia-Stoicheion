@@ -1,0 +1,15 @@
+{
+ "cp": 2058,
+ "char": "\u080a",
+ "name": "SAMARITAN LETTER KAAF",
+ "script": "Samaritan",
+ "assigned_shadow": 4,
+ "distance": 4.351474761962891,
+ "rank": 3,
+ "dist_ablated": 4.734202861785889,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/080A.png"
+}

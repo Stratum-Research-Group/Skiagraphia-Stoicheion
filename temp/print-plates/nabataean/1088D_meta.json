@@ -1,0 +1,15 @@
+{
+ "cp": 67725,
+ "char": "\ud802\udc8d",
+ "name": "NABATAEAN LETTER YODH",
+ "script": "Nabataean",
+ "assigned_shadow": 18,
+ "distance": 6.477705478668213,
+ "rank": 5,
+ "dist_ablated": 6.796767234802246,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/1088D_basic.png"
+}

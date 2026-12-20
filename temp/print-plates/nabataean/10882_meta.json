@@ -1,0 +1,15 @@
+{
+ "cp": 67714,
+ "char": "\ud802\udc82",
+ "name": "NABATAEAN LETTER FINAL BETH",
+ "script": "Nabataean",
+ "assigned_shadow": 19,
+ "distance": 9.649713516235352,
+ "rank": 14,
+ "dist_ablated": 9.368033409118652,
+ "rank_ablated": 14,
+ "bank_vs_panel1_agreement": 0.9991455078125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/10882_basic.png"
+}

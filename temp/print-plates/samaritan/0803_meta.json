@@ -1,0 +1,15 @@
+{
+ "cp": 2051,
+ "char": "\u0803",
+ "name": "SAMARITAN LETTER DALAT",
+ "script": "Samaritan",
+ "assigned_shadow": 5,
+ "distance": 3.3314061164855957,
+ "rank": 1,
+ "dist_ablated": 3.596308708190918,
+ "rank_ablated": 2,
+ "bank_vs_panel1_agreement": 0.99920654296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/samaritan/letters/0803.png"
+}

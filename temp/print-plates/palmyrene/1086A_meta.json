@@ -1,0 +1,15 @@
+{
+ "cp": 67690,
+ "char": "\ud802\udc6a",
+ "name": "PALMYRENE LETTER KAPH",
+ "script": "Palmyrene",
+ "assigned_shadow": 17,
+ "distance": 6.475862979888916,
+ "rank": 13,
+ "dist_ablated": 6.720580577850342,
+ "rank_ablated": 14,
+ "bank_vs_panel1_agreement": 0.99993896484375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/1086A_basic.png"
+}

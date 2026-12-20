@@ -1,0 +1,15 @@
+{
+ "cp": 67702,
+ "char": "\ud802\udc76",
+ "name": "PALMYRENE LETTER TAW",
+ "script": "Palmyrene",
+ "assigned_shadow": 19,
+ "distance": 6.472247123718262,
+ "rank": 19,
+ "dist_ablated": 6.64262580871582,
+ "rank_ablated": 16,
+ "bank_vs_panel1_agreement": 0.9996337890625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10876_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67737,
+ "char": "\ud802\udc99",
+ "name": "NABATAEAN LETTER SADHE",
+ "script": "Nabataean",
+ "assigned_shadow": 23,
+ "distance": 4.332332611083984,
+ "rank": 2,
+ "dist_ablated": 6.772158622741699,
+ "rank_ablated": 5,
+ "bank_vs_panel1_agreement": 0.99920654296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/nabataean/letters/10899_basic.png"
+}

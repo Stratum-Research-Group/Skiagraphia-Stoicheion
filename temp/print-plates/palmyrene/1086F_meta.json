@@ -1,0 +1,15 @@
+{
+ "cp": 67695,
+ "char": "\ud802\udc6f",
+ "name": "PALMYRENE LETTER SAMEKH",
+ "script": "Palmyrene",
+ "assigned_shadow": 21,
+ "distance": 3.7655718326568604,
+ "rank": 6,
+ "dist_ablated": 4.79364538192749,
+ "rank_ablated": 8,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/1086F_basic.png"
+}

@@ -1,0 +1,15 @@
+{
+ "cp": 67852,
+ "char": "\ud802\udd0c",
+ "name": "PHOENICIAN LETTER MEM",
+ "script": "Phoenician",
+ "assigned_shadow": 6,
+ "distance": 4.253902435302734,
+ "rank": 14,
+ "dist_ablated": 4.494953155517578,
+ "rank_ablated": 15,
+ "bank_vs_panel1_agreement": 0.999755859375,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/1090C.png"
+}

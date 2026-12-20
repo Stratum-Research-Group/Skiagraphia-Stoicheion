@@ -1,0 +1,15 @@
+{
+ "cp": 67844,
+ "char": "\ud802\udd04",
+ "name": "PHOENICIAN LETTER HE",
+ "script": "Phoenician",
+ "assigned_shadow": 21,
+ "distance": 2.5008490085601807,
+ "rank": 7,
+ "dist_ablated": 2.451026201248169,
+ "rank_ablated": 6,
+ "bank_vs_panel1_agreement": 0.99859619140625,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/10904.png"
+}

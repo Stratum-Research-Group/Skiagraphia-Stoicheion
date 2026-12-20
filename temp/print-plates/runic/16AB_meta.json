@@ -1,0 +1,15 @@
+{
+ "cp": 5803,
+ "char": "\u16ab",
+ "name": "RUNIC LETTER AESC",
+ "script": "Runic",
+ "assigned_shadow": 7,
+ "distance": 6.546334266662598,
+ "rank": 13,
+ "dist_ablated": 6.850851058959961,
+ "rank_ablated": 14,
+ "bank_vs_panel1_agreement": 0.998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16AB_basic.png"
+}

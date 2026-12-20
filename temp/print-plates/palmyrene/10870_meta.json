@@ -1,0 +1,15 @@
+{
+ "cp": 67696,
+ "char": "\ud802\udc70",
+ "name": "PALMYRENE LETTER AYIN",
+ "script": "Palmyrene",
+ "assigned_shadow": 8,
+ "distance": 7.909875869750977,
+ "rank": 12,
+ "dist_ablated": 8.01197338104248,
+ "rank_ablated": 12,
+ "bank_vs_panel1_agreement": 0.9998779296875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10870_basic.png"
+}

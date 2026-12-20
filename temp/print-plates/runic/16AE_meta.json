@@ -1,0 +1,15 @@
+{
+ "cp": 5806,
+ "char": "\u16ae",
+ "name": "RUNIC LETTER O",
+ "script": "Runic",
+ "assigned_shadow": 3,
+ "distance": 7.841641426086426,
+ "rank": 12,
+ "dist_ablated": 7.534245491027832,
+ "rank_ablated": 9,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/runic/letters/16AE_basic.png"
+}

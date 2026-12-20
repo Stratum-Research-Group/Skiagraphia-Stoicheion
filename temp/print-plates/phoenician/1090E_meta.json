@@ -1,0 +1,15 @@
+{
+ "cp": 67854,
+ "char": "\ud802\udd0e",
+ "name": "PHOENICIAN LETTER SEMK",
+ "script": "Phoenician",
+ "assigned_shadow": 19,
+ "distance": 4.001403331756592,
+ "rank": 17,
+ "dist_ablated": 3.912250518798828,
+ "rank_ablated": 17,
+ "bank_vs_panel1_agreement": 0.99951171875,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "working/phoenician/letters/1090E.png"
+}

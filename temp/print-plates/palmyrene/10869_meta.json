@@ -1,0 +1,15 @@
+{
+ "cp": 67689,
+ "char": "\ud802\udc69",
+ "name": "PALMYRENE LETTER YODH",
+ "script": "Palmyrene",
+ "assigned_shadow": 15,
+ "distance": 4.280284404754639,
+ "rank": 3,
+ "dist_ablated": 4.379843235015869,
+ "rank_ablated": 3,
+ "bank_vs_panel1_agreement": 1.0,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10869_basic.png"
+}

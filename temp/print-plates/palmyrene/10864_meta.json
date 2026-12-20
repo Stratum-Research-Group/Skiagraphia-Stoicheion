@@ -1,0 +1,15 @@
+{
+ "cp": 67684,
+ "char": "\ud802\udc64",
+ "name": "PALMYRENE LETTER HE",
+ "script": "Palmyrene",
+ "assigned_shadow": 7,
+ "distance": 7.215799331665039,
+ "rank": 15,
+ "dist_ablated": 7.683786869049072,
+ "rank_ablated": 16,
+ "bank_vs_panel1_agreement": 0.999267578125,
+ "plate_width_in": 4.5,
+ "dpi": 600,
+ "source_figure": "temp/palmyrene/letters/10864_basic.png"
+}
