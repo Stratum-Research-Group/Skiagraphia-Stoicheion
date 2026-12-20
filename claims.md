@@ -151,6 +151,20 @@ the drafts; the run files are named below.
 | figure 6, the object | K = 19 at m = 3 | `figures/fig6-object.png` | measured, visual |
 | figure 6 core-curve check | residual mean -0.0018, sd 0.0121, no angular term (R2 0.020) | `runs/diag/core_check.json` | measured |
 
+
+## Independent reconstruction, not the paper's runs
+
+These come from a reconstruction built for this purpose, described in section 9, and they are
+not measurements from the runs behind the rest of this table. They are quoted in the paper as
+the reason the object-side question is left open.
+
+| claim | value | source | status |
+|---|---|---|---|
+| assigned shadow against 150 random objects of the same family, hand-built object | mean z -0.90 | reconstruction, `temp/` in the repository | measured, separate construction |
+| the same, refit against the evaluation measure | mean z -1.09 | reconstruction, `temp/` in the repository | measured, separate construction |
+| the same under a paired null drawing one shadow per comparison | -0.90 and -1.09, same sign | reconstruction | measured, separate construction |
+| the same under the turning function | same sign, larger | reconstruction | measured, separate construction |
+
 ## Superseded
 
 | claim | value | status |

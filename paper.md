@@ -23,9 +23,10 @@ glyphs, 0.183 against 0.240 over the sweep as a whole. Corner count, the first s
 tried, correlates -0.120 with the matched indicator, in the opposite direction, and does
 not separate the glyphs at all.
 
-Above that boundary the bench's matched-budget comparison is real but small. At 3000
-evaluations the object's shadow scores a top-1 match of 0.426 averaged over eight seeds
-(sd 0.100, range 0.318 to 0.636), against a matched null from the same family fitted the
+Inside that boundary the bench is runnable, and its matched-budget comparison is real but
+small. At 3000 evaluations the object's shadow scores a top-1 match of 0.426 averaged over
+eight seeds (sd 0.100, range 0.318 to 0.636), against a matched null from the same family
+fitted the
 same way, which scores 0.359 over 28 draws (sd 0.086, range 0.227 to 0.500). The gap is
 0.067, or 0.78 of the null's standard deviation, and a permutation test over 20,000
 relabellings gives p = 0.046 one-sided; six of the 28 null draws, 21 per cent, reach or
@@ -35,6 +36,14 @@ scripts most often proposed as special cases fail in the same way as the rest.
 Because a low distance between two complex letterforms is as likely to be a coincidence
 of ink as a shared form, and the score cannot tell the two apart, any argument that one
 script descends from another cannot rest on this metric alone.
+
+The object-side question is left open rather than answered. The bench as reconstructed here
+has no discriminative power: a reconstruction of the object from the published description
+does not separate from a null of its own family. The two pieces needed to test the claim
+properly, the core curve's harmonics and the letter-to-orientation table, are
+reconstructable by fitting rather than lost, and until they are fitted no measurement of
+this object can
+speak for the claim.
 
 ## 1. What this paper finds, and what it does not claim
 
@@ -49,9 +58,14 @@ to a bar, with no way to tell the two apart from the number alone. The real pair
 beat a scrambled one, on 70.9 per cent of individual glyphs, so the score carries
 information; what it does not carry is shape.
 
-The second result sits inside that boundary and is much weaker than it first looked. The
-object's shadow is identified against a letter bank better than a matched null of its own
-family, at p = 0.046 one-sided, by a margin of 0.78 of the null's standard deviation, and
+The object-side result sits inside that boundary and is weaker than it first looked, and the
+bench that produces it does not yet have the power to test the claim it was built for. A
+reconstruction of the object from the published description does not separate from a null of
+its own family, and the two pieces the test needs are missing from what is published: the
+core curve's harmonics, and the letter-to-orientation table. Both are reconstructable by
+fitting. Until they are fitted, the numbers below describe this reconstruction and not the
+claim. The object's shadow is identified against a letter bank better than a matched null of
+its own family, at p = 0.046 one-sided, by a margin of 0.78 of the null's standard deviation, and
 a fifth of null draws beat the object's mean on their own. That is a real effect and a
 small one. An earlier version of this work reported a single fit at the full budget as
 the object's performance; section 5 says why that overstated the effect and shows the
@@ -71,7 +85,8 @@ results brings it himself.
 Two things this paper cannot settle, and does not pretend to: the letterforms are taken
 from pinned Unicode fonts rather than traced independently from cited plates, and the
 correspondence between letters and positions is fitted per set rather than fixed in
-advance. Both are stated again in section 9 as the real gaps.
+advance. Both are stated again in section 9 as the real gaps, and the second is
+reconstructable by fitting rather than lost.
 
 ## 2. The object and the operation
 
@@ -408,7 +423,8 @@ advance. The 27 orientations are a geometric grid, and the letter-to-position ma
 fitted for each set at a cost of log2(27) = 4.75 bits per letter, 104.6 bits for 22
 letters. The published letter-to-position table was not recovered for this build, so the
 stricter test, in which the correspondence is fixed in advance and costs nothing, was not
-run, and nothing here reproduces or verifies that table.
+run. That table is reconstructable by fitting rather than lost, and it is the first thing
+to fit before the correspondence can be treated as fixed.
 
 Third, the readout resolution. Everything reported is at 128 by 128. Scoring at 512 is
 queued and not run. Until it is, the resolution gap is unresolved pending a
@@ -419,6 +435,17 @@ within that split only. A third fold and a second disjoint split are queued.
 
 Fifth, single draws. The alphabetic sweep is one draw per script, and between-script
 orderings are not established until per-script seed spreads exist.
+
+Sixth, and it governs everything above it: the bench as reconstructed has no discriminative
+power. A reconstruction of the object built from the published description, with the same
+parameter count, the same 27 orientations and the same normalisation, does not separate from
+a null drawn from its own family. Scored against 150 random objects of the same family, its
+assigned shadows give a mean z of -0.90 for the hand-built object and -1.09 for a refit
+against the same measure, and the sign holds under a paired null that draws one shadow per
+comparison and under a turning-function measure that removes thickness and ink mass. Those
+numbers belong to the reconstruction, not to the paper's runs. What they establish is that
+the object cannot be rebuilt from the published description alone: the core curve's harmonic
+content is missing, and it is reconstructable by fitting.
 
 ## 10. What would make this useful to someone building a script
 
