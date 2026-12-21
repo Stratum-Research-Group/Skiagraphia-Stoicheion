@@ -1,0 +1,63 @@
+SKIAGRAPHIA-STOICHEION: SECTION 6.7, THE DESCRIPTOR SPACE AND ITS RENDERER CONTROL
+
+Repo: Stratum-Research-Group/Skiagraphia-Stoicheion, main at 8a899fb.
+Files changed in the clone (nothing committed, nothing pushed):
+  paper.md      new section 6.7 with table 6.7.1 and subsection 6.7.1, plus figure 7 caption
+  claims.md     two new tables, section 6.7 and "what the recovered bank is"
+  figures/fig7-descriptor-pca.png   new plate, 300 dpi
+
+WHAT THE SECTION SAYS
+
+1. Script labels are recoverable from 36 descriptors and never form clusters.
+   Five-script recovered bank, 121 letters: PC1-4 carry 0.264, 0.153, 0.120, 0.089,
+   13 components for 90 per cent, silhouette 0.001, leave-one-out nearest-centroid
+   balanced accuracy 0.546 against a permutation null of 0.195 (z 7.7).
+   91-script font pool, 7,215 letters: 0.184 against 0.012 (z 74.9), silhouette -0.209.
+
+2. The renderer control holds the separation statistic.
+   The same 7,215 letters through a second renderer: 0.177 against 0.011 (z 66.9),
+   silhouette -0.202. Same letter found across the two renderers 75.1 per cent
+   (chance 0.07), same script 81.4 per cent (chance 1.0).
+
+3. The control is a weak one, and the paper says so with two numbers.
+   A renderer change moves a script centroid 0.868 against a mean distance of 1.597 to
+   the nearest other script, so 61 per cent of the way to its neighbour, range 0.16 to
+   2.24. Letter identity across renderers by family: aspect 0.617, Hu 0.405, stroke
+   0.336, skeleton 0.150, curvature 0.055, corners 0.013, all 36 together 0.721.
+   The families that carry the separation are the ones a renderer change destroys.
+
+4. The recovered bank is not a second typeface.
+   Rendering the five shared scripts from the pinned Noto faces and comparing letter for
+   letter against the committed recovered masks: mean IoU 0.944 over 121 letters
+   (Nabataean 0.949, Palmyrene 0.936, Phoenician 0.942, Runic 0.952, Samaritan 0.940).
+   So that comparison is cross-renderer, not cross-typeface, and it cannot be made
+   cross-typeface because one typeface covers those five scripts.
+
+5. The recovered bank's renderer is not recoverable and is not in history.
+   No font code exists in any commit except data/build_font_bank.py, which postdates the
+   bank. The committed recipe is already the best fit to the 121 recovered masks: window
+   half-width 2.2 is a sharp optimum (1.9 0.593, 2.0 0.721, 2.1 0.867, 2.2 0.934,
+   2.3 0.800, 2.4 0.681), full-connectivity boundaries win everywhere, and no draw size,
+   supersample factor, threshold, centring rule or resampling order improves it. The
+   5.6 per cent residual is glyph level, not a different renderer design.
+
+TWO CAVEATS BEHIND THE NUMBERS
+
+A. R1 is the committed builder's code path but does not reproduce every committed bank
+   glyph: IoU 1.000 on Runic (6 of 6), mean 0.956 over a 300-glyph sample across twelve
+   scripts, minimum 0.168. The committed banks therefore differ from their own builder by
+   a rasterisation difference this work did not track down, which makes the renderer
+   contrast a lower bound on renderer sensitivity rather than a measured upper one.
+
+B. The descriptors carry a little renderer signal themselves: two-class source
+   identification sits at 0.545 (recovered bank against font pool), 0.583 (against the
+   second renderer) and 0.586 (renderer one against renderer two) against a chance of
+   0.50. Small, but not zero, and it belongs in the caveat rather than the headline.
+
+REPRODUCTION
+
+Scripts live outside the repo, in the run directory: descriptors.py, renderers.py,
+build_pools.py, analyse.py, analyse2.py, r1_gap.py, r2_probe.py. The paper's section 12
+already states that the repository does not carry scoring scripts or run outputs, and the
+claims register names these as project-archive files to match. Adding them under data/
+is a one-step change if wanted, but they were not verified from a repo-relative path.

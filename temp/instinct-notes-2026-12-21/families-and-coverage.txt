@@ -1,0 +1,327 @@
+SKIAGRAPHIA-STOICHEION
+THE VERY OLD SCRIPTS: FAMILY TAXONOMY AND COVERAGE MAP
+Prepared 21 December 2026, against the repo at 2d97c85
+
+WHAT THIS ANSWERS
+
+The ask was all the very old scripts, grouped into family types, compared inside a family
+and then between families, with modern scripts left out. This file is the grouping and the
+coverage, before any comparison runs, so that a script can be moved to another family
+before the numbers are computed on it.
+
+WHERE THE NUMBERS COME FROM
+
+- Script inventory and letter counts: Unicode 18.0.0, Scripts.txt (2026-06-29) and
+  UnicodeData.txt, both fetched from unicode.org today. A letter is any assigned codepoint
+  in the script with general category Lu, Ll, Lt, Lo or Lm.
+- Font coverage: measured here with fontTools against the 1,837 installed Noto faces, not
+  copied from the repo census. The number is the best single face for that script.
+- Bank status: read from data/glyphs-font at 2d97c85. BUILT means a committed bank exists.
+- Dates are the standard first-attestation dates; they are the one column that is not
+  machine-checked, so correct any you disagree with.
+
+THE CUT
+
+Very old means first attested before c. 500 CE: 76 script groups, 28 of them already built.
+A second band, 500-1000 CE, is listed separately (15 groups) because it holds the rest of
+the same families and can be switched on or off as one decision. Anything after 1000 CE
+is left out entirely.
+
+The 76 break down as:
+  28 already built            7,215 glyphs is the whole current pool, 91 scripts
+  18 buildable now            5,296 new glyphs, 18 new banks, no new source needed
+   3 encoded, no font         97 + 26 + 21 glyphs; a source has to be drawn
+  26 with no encoded script    the only group that needs reconstruction from plates
+   1 encoded as signs only     Proto-Cuneiform, numeric signs with no letter inventory
+
+The list is complete for that cut: every script in Unicode 18.0.0 whose first attestation
+falls before 500 CE is in it, and nothing after 1000 CE is. The date column and the family
+assignment are the two judgement calls; the counts, the coverage and the bank status are
+measured.
+
+Logographic inventories (Han, Tangut, Khitan, Jurchen) are counted as script groups but
+enter as sign banks rather than letter banks. Of those, only Tangut has an installed face.
+
+One thing the count makes plain: the repo already covers the alphabetic half of the
+ancient world well. What it has none of is the sign-based half, Egyptian, cuneiform,
+Anatolian and the Aegean, which is also the half where the oldest material sits.
+
+THE FAMILIES
+
+1 Egyptian-Meroitic
+  5 in the core cut, 0 in the 500-1000 band
+  Egyptian Hieroglyphs (c. 3200 BCE); Hieratic (c. 2700 BCE); Demotic (c. 650 BCE); Meroitic Cursive (c. 200 BCE); Meroitic Hieroglyphs (c. 200 BCE)
+
+2 Cuneiform
+  4 in the core cut, 0 in the 500-1000 band
+  Proto Cuneiform (c. 3300 BCE); Cuneiform (c. 3200 BCE); Ugaritic (c. 1300 BCE); Old Persian (c. 520 BCE)
+
+3 Aegean-Anatolian
+  7 in the core cut, 0 in the 500-1000 band
+  Cretan Hieroglyphs (c. 1900 BCE); Linear A (c. 1800 BCE); Phaistos Disc (c. 1700 BCE); Cypro Minoan (c. 1550 BCE); Linear B (c. 1450 BCE); Anatolian Hieroglyphs (c. 1400 BCE); Cypriot (c. 1050 BCE)
+
+4 Levantine-Arabian
+  7 in the core cut, 0 in the 500-1000 band
+  Proto Sinaitic (c. 1800 BCE); Phoenician (c. 1050 BCE); Hebrew (c. 1000 BCE (square 3rd c. CE)); Old South Arabian (c. 900 BCE); Moabite Ammonite Edomite (c. 800 BCE); Old North Arabian (c. 600 BCE); Samaritan (c. 600 BCE)
+
+5 Aramaic-Iranian
+  14 in the core cut, 1 in the 500-1000 band
+  Imperial Aramaic (c. 700 BCE); Nabataean (c. 300 BCE); Elymaic (c. 250 BCE); Inscriptional Pahlavi (c. 250 BCE); Inscriptional Parthian (c. 250 BCE); Hatran (c. 100 BCE); Palmyrene (c. 44 BCE); Syriac (c. 1st c. CE); Chorasmian (c. 2nd c. CE); Mandaic (c. 3rd c. CE); Manichaean (c. 3rd c. CE); Avestan (c. 400 CE); Old Sogdian (c. 4th c. CE); Sogdian (c. 5th c. CE); Psalter Pahlavi (c. 7th c. CE)
+
+6 Greek and the West
+  22 in the core cut, 2 in the 500-1000 band
+  Greek (c. 800 BCE); Carian (c. 700 BCE); Latin (c. 700 BCE); Old Italic (c. 700 BCE); Picene (c. 700 BCE); Tartessian (c. 700 BCE); Lepontic (c. 600 BCE); Lycian (c. 600 BCE); Lydian (c. 600 BCE); Oscan Umbrian Faliscan (c. 600 BCE); Venetic (c. 600 BCE); Camunic (c. 500 BCE); Iberian (c. 500 BCE); Raetic (c. 500 BCE); Sidetic (c. 400 BCE); Celtiberian (c. 200 BCE); Runic (c. 150 CE); Bactrian (c. 2nd c. CE); Coptic (c. 300 CE); Gothic (c. 350 CE); Caucasian Albanian (c. 400 CE); Ogham (c. 400 CE); Glagolitic (863 CE); Cyrillic (c. 950 CE)
+
+7 South Asian
+  6 in the core cut, 5 in the 500-1000 band
+  Brahmi (c. 300 BCE); Kharoshthi (c. 300 BCE); Tamil Brahmi (c. 300 BCE); Bhattiprolu (c. 200 BCE); Cham (4th c. CE); Khotanese (c. 5th c. CE); Old Tibetan (7th c. CE); Tibetan (7th c. CE); Javanese (8th c. CE); Kawi (9th c. CE); Balinese (9th c. CE)
+
+8 North African
+  2 in the core cut, 0 in the 500-1000 band
+  Libyco Berber (c. 600 BCE); Tifinagh (c. 600 BCE)
+
+9 Caucasus
+  2 in the core cut, 0 in the 500-1000 band
+  Armenian (405 CE); Georgian (c. 430 CE)
+
+10 Horn of Africa
+  1 in the core cut, 0 in the 500-1000 band
+  Ethiopic (c. 4th c. CE)
+
+11 East-Central Asian
+  0 in the core cut, 7 in the 500-1000 band
+  Old Turkic (8th c. CE); Khitan Small Script (10th c. CE); Old Hungarian (10th c. CE); Old Uyghur (10th c. CE); Tangut (1036 CE); Jurchen (12th c. CE); Phags Pa (1269 CE)
+
+12 Undeciphered
+  6 in the core cut, 0 in the 500-1000 band
+  Proto Elamite (c. 3100 BCE); Indus (c. 2600 BCE); Linear Elamite (c. 2200 BCE); Zapotec (c. 500 BCE); Isthmian (c. 400 BCE); Maya (c. 300 BCE)
+
+
+COVERAGE MAP
+
+status: BUILT = committed bank; BUILDABLE = encoded and a font covers it, no bank yet;
+SIGN-ONLY = encoded but the codepoints are signs, not letters;
+NO FONT = encoded, nothing installed covers it; UNENCODED = no encoded script, needs a
+drawn or reconstructed source. bank/letters: glyphs in the committed bank against encoded
+letters, where a bank exists.
+
+SCRIPT                     FAMILY                 DATE                       TYPE                 LETTERS  FONT  BANK  STATUS
+-----------------------------------------------------------------------------------------------------------------------------
+Egyptian Hieroglyphs       1 Egyptian-Meroitic    c. 3200 BCE                logoconsonantal         5073  1071        BUILDABLE
+Hieratic                   1 Egyptian-Meroitic    c. 2700 BCE                cursive                    0     0        UNENCODED
+Demotic                    1 Egyptian-Meroitic    c. 650 BCE                 cursive                    0     0        UNENCODED
+Meroitic Cursive           1 Egyptian-Meroitic    c. 200 BCE                 alphasyllabic             26    26        BUILDABLE
+Meroitic Hieroglyphs       1 Egyptian-Meroitic    c. 200 BCE                 alphasyllabic             32    32        BUILDABLE
+Proto Cuneiform            2 Cuneiform            c. 3300 BCE                logographic                0     0        SIGN-ONLY
+Cuneiform                  2 Cuneiform            c. 3200 BCE                logosyllabic            1118  1118        BUILDABLE
+Ugaritic                   2 Cuneiform            c. 1300 BCE                abjad                     30    30    30  BUILT
+Old Persian                2 Cuneiform            c. 520 BCE                 semi-syllabary            44    44        BUILDABLE
+Cretan Hieroglyphs         3 Aegean-Anatolian     c. 1900 BCE                undeciphered               0     0        UNENCODED
+Linear A                   3 Aegean-Anatolian     c. 1800 BCE                syllabary+logograms      341   341        BUILDABLE
+Phaistos Disc              3 Aegean-Anatolian     c. 1700 BCE                undeciphered               0     0        UNENCODED
+Cypro Minoan               3 Aegean-Anatolian     c. 1550 BCE                undeciphered              97     0        NO FONT
+Linear B                   3 Aegean-Anatolian     c. 1450 BCE                syllabary+logograms      211   211        BUILDABLE
+Anatolian Hieroglyphs      3 Aegean-Anatolian     c. 1400 BCE                logosyllabic             583   583        BUILDABLE
+Cypriot                    3 Aegean-Anatolian     c. 1050 BCE                syllabary                 55    55    55  BUILT
+Proto Sinaitic             4 Levantine-Arabian    c. 1800 BCE                abjad                      0     0        UNENCODED
+Phoenician                 4 Levantine-Arabian    c. 1050 BCE                abjad                     22    22    22  BUILT
+Hebrew                     4 Levantine-Arabian    c. 1000 BCE (square 3rd c. CE) abjad                     75    74    37  BUILT
+Old South Arabian          4 Levantine-Arabian    c. 900 BCE                 abjad                     29    29        BUILDABLE
+Moabite Ammonite Edomite   4 Levantine-Arabian    c. 800 BCE                 abjad                      0     0        UNENCODED
+Old North Arabian          4 Levantine-Arabian    c. 600 BCE                 abjad                     29    29        BUILDABLE
+Samaritan                  4 Levantine-Arabian    c. 600 BCE                 abjad                     25    25    25  BUILT
+Imperial Aramaic           5 Aramaic-Iranian      c. 700 BCE                 abjad                     22    22        BUILDABLE
+Nabataean                  5 Aramaic-Iranian      c. 300 BCE                 abjad                     31    31    31  BUILT
+Elymaic                    5 Aramaic-Iranian      c. 250 BCE                 abjad                     23    23    22  BUILT
+Inscriptional Pahlavi      5 Aramaic-Iranian      c. 250 BCE                 abjad                     19    19        BUILDABLE
+Inscriptional Parthian     5 Aramaic-Iranian      c. 250 BCE                 abjad                     22    22        BUILDABLE
+Hatran                     5 Aramaic-Iranian      c. 100 BCE                 abjad                     21    21    21  BUILT
+Palmyrene                  5 Aramaic-Iranian      c. 44 BCE                  abjad                     23    23    23  BUILT
+Syriac                     5 Aramaic-Iranian      c. 1st c. CE               abjad                     45    34    35  BUILT
+Chorasmian                 5 Aramaic-Iranian      c. 2nd c. CE               abjad                     21     0        NO FONT
+Mandaic                    5 Aramaic-Iranian      c. 3rd c. CE               abjad                     25    25    25  BUILT
+Manichaean                 5 Aramaic-Iranian      c. 3rd c. CE               abjad                     36    36    36  BUILT
+Avestan                    5 Aramaic-Iranian      c. 400 CE                  alphabet                  54    54    54  BUILT
+Old Sogdian                5 Aramaic-Iranian      c. 4th c. CE               abjad                     30    30        BUILDABLE
+Sogdian                    5 Aramaic-Iranian      c. 5th c. CE               abjad                     22    22    21  BUILT
+Psalter Pahlavi            5 Aramaic-Iranian      c. 7th c. CE               abjad                     18    18        BUILDABLE
+Greek                      6 Greek and the West   c. 800 BCE                 alphabet                 352   350        BUILDABLE
+Carian                     6 Greek and the West   c. 700 BCE                 alphabet                  49    49    49  BUILT
+Latin                      6 Greek and the West   c. 700 BCE                 alphabet                1614  1282        BUILDABLE
+Old Italic                 6 Greek and the West   c. 700 BCE                 alphabet                  35    35        BUILDABLE
+Picene                     6 Greek and the West   c. 700 BCE                 alphabet                   0     0        UNENCODED
+Tartessian                 6 Greek and the West   c. 700 BCE                 semi-syllabary             0     0        UNENCODED
+Lepontic                   6 Greek and the West   c. 600 BCE                 alphabet                   0     0        UNENCODED
+Lycian                     6 Greek and the West   c. 600 BCE                 alphabet                  29    29    29  BUILT
+Lydian                     6 Greek and the West   c. 600 BCE                 alphabet                  26    26    26  BUILT
+Oscan Umbrian Faliscan     6 Greek and the West   c. 600 BCE                 alphabet                   0     0        UNENCODED
+Venetic                    6 Greek and the West   c. 600 BCE                 alphabet                   0     0        UNENCODED
+Camunic                    6 Greek and the West   c. 500 BCE                 alphabet                   0     0        UNENCODED
+Iberian                    6 Greek and the West   c. 500 BCE                 semi-syllabary             0     0        UNENCODED
+Raetic                     6 Greek and the West   c. 500 BCE                 alphabet                   0     0        UNENCODED
+Sidetic                    6 Greek and the West   c. 400 BCE                 alphabet                  26     0        NO FONT
+Celtiberian                6 Greek and the West   c. 200 BCE                 semi-syllabary             0     0        UNENCODED
+Runic                      6 Greek and the West   c. 150 CE                  alphabet                  83    83    83  BUILT
+Bactrian                   6 Greek and the West   c. 2nd c. CE               alphabet                   0     0        UNENCODED
+Coptic                     6 Greek and the West   c. 300 CE                  alphabet                 121   121   120  BUILT
+Gothic                     6 Greek and the West   c. 350 CE                  alphabet                  25    25    27  BUILT
+Caucasian Albanian         6 Greek and the West   c. 400 CE                  alphabet                  52    52        BUILDABLE
+Ogham                      6 Greek and the West   c. 400 CE                  alphabet                  26    26    26  BUILT
+Glagolitic                 6 Greek and the West   863 CE                     alphabet                  96    94   130  BUILT
+Cyrillic                   6 Greek and the West   c. 950 CE                  alphabet                 449   385        BUILDABLE
+Brahmi                     7 South Asian          c. 300 BCE                 abugida                   56    53    51  BUILT
+Kharoshthi                 7 South Asian          c. 300 BCE                 abugida                   37    37    37  BUILT
+Tamil Brahmi               7 South Asian          c. 300 BCE                 abugida                    0     0        UNENCODED
+Bhattiprolu                7 South Asian          c. 200 BCE                 abugida                    0     0        UNENCODED
+Cham                       7 South Asian          4th c. CE                  abugida                   52    52    52  BUILT
+Khotanese                  7 South Asian          c. 5th c. CE               abugida                    0     0        UNENCODED
+Old Tibetan                7 South Asian          7th c. CE                  abugida                    0     0        UNENCODED
+Tibetan                    7 South Asian          7th c. CE                  abugida                   50    50        BUILDABLE
+Javanese                   7 South Asian          8th c. CE                  abugida                   47    47    47  BUILT
+Kawi                       7 South Asian          9th c. CE                  abugida                   48     0        NO FONT
+Balinese                   7 South Asian          9th c. CE                  abugida                   55    54    54  BUILT
+Libyco Berber              8 North African        c. 600 BCE                 abjad                      0     0        UNENCODED
+Tifinagh                   8 North African        c. 600 BCE                 abjad                     57    57    57  BUILT
+Armenian                   9 Caucasus             405 CE                     alphabet                  88    85    78  BUILT
+Georgian                   9 Caucasus             c. 430 CE                  alphabet                 173   173   173  BUILT
+Ethiopic                   10 Horn of Africa      c. 4th c. CE               abugida                  481   453   453  BUILT
+Old Turkic                 11 East-Central Asian  8th c. CE                  alphabet                  73    73        BUILDABLE
+Khitan Small Script        11 East-Central Asian  10th c. CE                 logographic              476     0        NO FONT
+Old Hungarian              11 East-Central Asian  10th c. CE                 alphabet                 102   102        BUILDABLE
+Old Uyghur                 11 East-Central Asian  10th c. CE                 alphabet                  18     0        NO FONT
+Tangut                     11 East-Central Asian  1036 CE                    logographic              888   757        BUILDABLE
+Jurchen                    11 East-Central Asian  12th c. CE                 logographic               53     0        NO FONT
+Phags Pa                   11 East-Central Asian  1269 CE                    alphabet                  52    52        BUILDABLE
+Proto Elamite              12 Undeciphered        c. 3100 BCE                undeciphered               0     0        UNENCODED
+Indus                      12 Undeciphered        c. 2600 BCE                undeciphered               0     0        UNENCODED
+Linear Elamite             12 Undeciphered        c. 2200 BCE                undeciphered               0     0        UNENCODED
+Zapotec                    12 Undeciphered        c. 500 BCE                 undeciphered               0     0        UNENCODED
+Isthmian                   12 Undeciphered        c. 400 BCE                 undeciphered               0     0        UNENCODED
+Maya                       12 Undeciphered        c. 300 BCE                 logosyllabic               0     0        UNENCODED
+
+WHAT THE 18 BUILDABLE ONES ARE
+
+SCRIPT                   LETTERS FONT COV  NOTE
+Egyptian Hieroglyphs          5073     1071  
+Meroitic Cursive                26       26  
+Meroitic Hieroglyphs            32       32  
+Cuneiform                     1118     1118  
+Old Persian                     44       44  
+Linear A                       341      341  
+Linear B                       211      211  
+Anatolian Hieroglyphs          583      583  
+Old South Arabian               29       29  
+Old North Arabian               29       29  
+Imperial Aramaic                22       22  
+Inscriptional Pahlavi           19       19  
+Inscriptional Parthian          22       22  
+Old Sogdian                     30       30  
+Greek                          352      350  
+Latin                         1614     1282  
+Old Italic                      35       35  
+Caucasian Albanian              52       52  
+
+The 500-1000 band adds a further 7 buildable banks:
+  Psalter Pahlavi             18 letters,    18 covered, c. 7th c. CE
+  Cyrillic                   449 letters,   385 covered, c. 950 CE
+  Tibetan                     50 letters,    50 covered, 7th c. CE
+  Old Turkic                  73 letters,    73 covered, 8th c. CE
+  Old Hungarian              102 letters,   102 covered, 10th c. CE
+  Tangut                     888 letters,   757 covered, 1036 CE
+  Phags Pa                    52 letters,    52 covered, 1269 CE
+
+WHAT HAS NO FONT, AND WHAT HAS NO SCRIPT
+
+Encoded but not drawable from anything installed:
+  Cypro Minoan                97 encoded letters, 0 covered, c. 1550 BCE
+  Chorasmian                  21 encoded letters, 0 covered, c. 2nd c. CE
+  Sidetic                     26 encoded letters, 0 covered, c. 400 BCE
+  Kawi                        48 encoded letters, 0 covered, 9th c. CE   (500-1000 band)
+  Khitan Small Script        476 encoded letters, 0 covered, 10th c. CE   (500-1000 band)
+  Old Uyghur                  18 encoded letters, 0 covered, 10th c. CE   (500-1000 band)
+  Jurchen                     53 encoded letters, 0 covered, 12th c. CE   (500-1000 band)
+
+No encoded script at all. Where an encoded block carries the same letterforms, it is said
+so, because those can be swept through the block that does exist rather than reconstructed:
+  Hieratic                 c. 2700 BCE            nothing encoded
+  Demotic                  c. 650 BCE             nothing encoded
+  Cretan Hieroglyphs       c. 1900 BCE            nothing encoded
+  Phaistos Disc            c. 1700 BCE            nothing encoded
+  Proto Sinaitic           c. 1800 BCE            nothing encoded
+  Moabite Ammonite Edomite c. 800 BCE             forms in the Phoenician block
+  Picene                   c. 700 BCE             unencoded
+  Tartessian               c. 700 BCE             unencoded
+  Lepontic                 c. 600 BCE             forms in the Old Italic block
+  Oscan Umbrian Faliscan   c. 600 BCE             forms in the Old Italic block
+  Venetic                  c. 600 BCE             forms in the Old Italic block
+  Camunic                  c. 500 BCE             unencoded
+  Iberian                  c. 500 BCE             unencoded
+  Raetic                   c. 500 BCE             forms in the Old Italic block
+  Celtiberian              c. 200 BCE             unencoded
+  Bactrian                 c. 2nd c. CE           Greek script, unencoded as a script
+  Tamil Brahmi             c. 300 BCE             unencoded
+  Bhattiprolu              c. 200 BCE             unencoded
+  Khotanese                c. 5th c. CE           Brahmi-derived, unencoded
+  Old Tibetan              7th c. CE              unencoded
+  Libyco Berber            c. 600 BCE             ancient forms, unencoded
+  Proto Elamite            c. 3100 BCE            unencoded
+  Indus                    c. 2600 BCE            unencoded
+  Linear Elamite           c. 2200 BCE            unencoded
+  Zapotec                  c. 500 BCE             unencoded
+  Isthmian                 c. 400 BCE             unencoded
+  Maya                     c. 300 BCE             unencoded
+
+TWO THINGS THAT WILL BREAK A STRAIGHT RUN
+
+1. The committed builder filters by codepoint name: it keeps a codepoint only if the name
+   contains LETTER or SYLLABLE and does not contain " WITH ", and it reads the name through
+   Python's unicodedata, which does not know codepoints added after its own Unicode version.
+   Under that filter every sign-based script yields zero glyphs: Egyptian Hieroglyphs
+   (5,073 assigned letters, names are "EGYPTIAN HIEROGLYPH A001"), Cuneiform (1,118),
+   Anatolian Hieroglyphs (583), Linear A (341), Proto-Cuneiform, Cypro-Minoan (97), Tangut
+   (888), Khitan (476), Jurchen (53), Old Uyghur (18), Kawi (48), and Sidetic (26, whose
+   names do contain LETTER but are newer than the interpreter). The build needs a second
+   rule for sign inventories: every assigned codepoint in the block that renders ink.
+
+2. Section 7 says Linear A has no Unicode encoding. It does: 18.0.0 assigns 341 signs at
+   U+10600-U+10767, and Noto Sans Linear A covers all 341. Linear B (211 signs) and
+   Cypro-Minoan (97) are encoded too, Cypro-Minoan without a face. The sentence needs
+   correcting, and the coverage claim can now reach the Aegean.
+
+HOW THE COMPARISONS WOULD RUN
+
+Inside a family: descriptor PCA and Chamfer within each family, with the family null built
+from its own members, so a family of 14 Aramaic abjads is tested against itself rather
+than against the 91-script pool.
+
+Between families: the same descriptor space, with each family as a group. The pairs worth
+pre-registering, because they separate shape from structure:
+  Cuneiform against Ugaritic      same wedge medium, logosyllabic against abjad
+  Old Persian against Cuneiform   same medium, different inventory design
+  Phoenician against Greek        same letters, different ductus and direction
+  Phoenician against Old South Arabian   two independent branches of one ancestor
+  Imperial Aramaic against its six descendants   one ancestor, six cursives
+  Egyptian Hieroglyphs against Meroitic Hieroglyphs   borrowed sign stock, new values
+  Linear A against Linear B       same island, related inventories
+  Runic against Ogham             two extremes of the alphabetic range
+
+Cross-typeface control: inside the ancient set only Hebrew, Greek, Latin, Tifinagh,
+Ethiopic, Armenian, Georgian and Cyrillic have more than one installed design. Every other
+ancient family has exactly one face, so the renderer control of section 6.7 is the only
+control available to them, which is the same constraint the paper already states.
+
+COST
+
+The 18 core banks are 5,296 glyphs. Bank building is cheap; the fit sweep is the cost, at
+3.4 s per glyph per draw, so 5,296 glyphs is about 5 hours of one core per draw. The
+descriptor and Chamfer passes over a bank of that size are minutes.
+
+DECISIONS WANTED
+
+1. Any script in the wrong family. The 12 families are listed above; move any you read
+   differently, in particular Anatolian Hieroglyphs (put with the Aegean here, not with
+   the Anatolian alphabets), Ugaritic (put with cuneiform by medium, not with the abjads
+   by structure), and Cham, Javanese and Balinese (put with South Asian).
+2. Whether the 500-1000 band runs in the same pass or waits.
+3. Whether the three core no-font scripts (Cypro-Minoan, Chorasmian, Sidetic) get a source
+   drawn now or are left to the reconstruction track with the 26.
