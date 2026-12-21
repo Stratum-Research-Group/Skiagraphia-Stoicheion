@@ -181,3 +181,47 @@ Per-script seed spreads; the 106-script sweep's own seed spread; T1 scrambled-vo
 T3 object-class nulls; edge and orthographic arms; secondary shape metrics; a third fold
 and a second disjoint split; scoring at 512; per-set label permutation; the projectability
 sweep; the generated alphabet.
+
+## Section 6.7: the descriptor space and its renderer control
+
+Read from `analyse.py` and `analyse2.py` in the descriptor-PCA run of the project archive
+(the same place the other run files named below live), over the three descriptor pools
+those scripts build. Descriptors are 36 per glyph in six families;
+every pool is put in the section 3 frame before describing.
+
+| claim | value | run file | status |
+|---|---|---|---|
+| descriptors per glyph | 36, six families | `descriptors.py`, project archive | measured |
+| recovered bank described | 5 scripts, 121 letters | `build_pools.py`, project archive | measured |
+| font pool described | 91 scripts, 7,215 letters | `build_pools.py`, project archive | measured |
+| explained variance, five-script pool, PC1 to PC4 | 0.264, 0.153, 0.120, 0.089 | `analyse.py` | measured |
+| components for 90 per cent, five-script pool | 13 | `analyse.py` | measured |
+| silhouette, five-script pool | 0.001 | `analyse.py` | measured |
+| LOO balanced accuracy, five-script pool | 0.546 | `analyse.py` | measured |
+| permutation null, five-script pool, 200 relabellings | 0.195, z 7.7, p below 0.005 | `analyse.py` | measured |
+| LOO balanced accuracy, 91 scripts, renderer R1 | 0.184 | `analyse.py` | measured |
+| permutation null, 91 scripts, renderer R1 | 0.012, z 74.9 | `analyse.py` | measured |
+| silhouette, 91 scripts, renderer R1 | -0.209 | `analyse.py` | measured |
+| LOO balanced accuracy, 91 scripts, renderer R2 | 0.177 | `analyse.py` | measured |
+| permutation null, 91 scripts, renderer R2 | 0.011, z 66.9 | `analyse.py` | measured |
+| silhouette, 91 scripts, renderer R2 | -0.202 | `analyse.py` | measured |
+| same letter across R1 and R2, 1,500 letters | 0.751, chance 0.0007 | `analyse.py` | measured |
+| same script across R1 and R2 | 0.814, chance 0.010 | `analyse.py` | measured |
+| same letter, recovered bank to font pool, R1 | 0.901, chance 0.0083 | `analyse.py` | measured |
+| same letter, recovered bank to font pool, R2 | 0.818 | `analyse.py` | measured |
+| Mantel, recovered bank against font pool, R1 | r 0.915, 121 letters | `analyse.py` | measured |
+| Mantel, recovered bank against font pool, R2 | r 0.878 | `analyse.py` | measured |
+| renderer shift of a script centroid | 0.868, against 1.597 to the nearest script, ratio 0.61, range 0.16 to 2.24 | `analyse2.py` | measured |
+| letter identity across renderers by family | aspect 0.617, Hu 0.405, stroke 0.336, skeleton 0.150, curvature 0.055, corners 0.013, all 0.721 | `analyse2.py` | measured |
+| source identifiability, recovered bank against font pool | 0.545 balanced accuracy, two classes, chance 0.50 | `analyse.py` | measured |
+| source identifiability, R1 against R2 | 0.586 | `analyse.py` | measured |
+
+## Section 6.7: what the recovered bank is
+
+| claim | value | run file | status |
+|---|---|---|---|
+| recovered mask against Noto rendering, same codepoint | mean IoU 0.944 over 121 letters | `typeface_check.py`, project archive | measured |
+| per script | Nabataean 0.949, Palmyrene 0.936, Phoenician 0.942, Runic 0.952, Samaritan 0.940 | `typeface_check.py`, project archive | measured |
+| window half-width sweep against the recovered masks | 1.9 0.593, 2.0 0.721, 2.1 0.867, 2.2 0.934, 2.3 0.800, 2.4 0.681 | `typeface_check.py`, project archive | measured |
+| R1 against the committed font banks | IoU 1.000 on Runic (6 of 6), mean 0.956 over a 300-glyph sample across 12 scripts, min 0.168 | `typeface_check.py`, project archive | measured |
+| recovered renderer present in the tree or history | no; font code appears only in `data/build_font_bank.py`, committed after the bank | `git log --all`, `git grep` over every revision | measured |

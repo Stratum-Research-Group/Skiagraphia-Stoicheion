@@ -348,6 +348,112 @@ comparisons. The fitted null scores high because fitting is powerful, not becaus
 object is special; the permuted and foreign nulls show how much of the score is shape at
 all.
 
+### 6.7 The glyphs read directly: a descriptor space and its renderer control
+
+Every result above reads a letter through the projection. This section removes the
+projection and asks whether scripts share form when the glyph itself is described, and
+whether the answer survives a change of renderer. The readout is 36 shape descriptors per
+glyph in six families: corner count at two thresholds and corner density, a seven-bin
+curvature histogram from the turning angles of the outline, a five-bin stroke-width
+distribution from the distance transform, aspect ratio with two ink-fill ratios, five
+skeleton statistics from a thinned mask, and the seven Hu moments. Every glyph in every
+pool is first put in the frame the paper states in section 3, centred on the mean of its
+boundary points and scaled to unit root-mean-square boundary radius on the same 128 grid,
+so the descriptors are computed on masks that mean the same thing.
+
+Three pools are described. The recovered bank is five scripts and 121 letters. The font
+pool is 91 scripts and 7,215 letters rendered from the pinned Noto faces by the committed
+renderer, R1. The third pool is the same 7,215 letters through a second renderer, R2, which
+draws each glyph at the target scale with hinting on and no supersampling, so its masks are
+aliased and its outlines hinted where R1 draws at 1024 and resamples bilinearly. R1 is the
+committed builder's own code path. It reproduces the committed bank glyph for glyph on the
+one script checked exhaustively (Runic, six of six at IoU 1.000) but agrees at a mean IoU of
+0.956 over a 300-glyph sample across twelve scripts, so the committed banks carry a
+rasterisation difference from their own builder that this work did not track down. The
+renderer contrast below is therefore between two rasterisations of the same faces, and it
+should be read as a lower bound on how much a renderer can move these numbers.
+
+**Table 6.7.1.** Script separation in the descriptor space, by pool.
+
+| pool | scripts | letters | silhouette | LOO balanced accuracy | permutation null | z |
+|---|---|---|---|---|---|---|
+| recovered bank, R1 | 5 | 121 | 0.001 | 0.546 | 0.195 | 7.7 |
+| font pool, R1 | 91 | 7,215 | -0.209 | 0.184 | 0.012 | 74.9 |
+| font pool, R2 | 91 | 7,215 | -0.202 | 0.177 | 0.011 | 66.9 |
+
+Leave-one-out nearest-centroid balanced accuracy is the fraction of glyphs whose script is
+recovered with the glyph itself excluded from its own class centroid; the null is the same
+statistic over 200 relabellings, and z is the observed value against that null. In every
+pool the script label is recoverable far above chance. In none of them does it form
+clusters. The silhouette is 0.001 across five scripts and -0.209 across 91, and figure 7a
+shows the five-script space directly: Runic occupies one flank, Nabataean the other, and
+Palmyrene, Phoenician and Samaritan interpenetrate in between. The first three components
+carry 0.264, 0.153 and 0.120 of the variance and 13 components are needed for 90 per cent,
+so there is no small set of axes on which the scripts separate.
+
+The separation statistic is not a renderer artefact. Describing the same 7,215 letters
+through R2 moves the balanced accuracy from 0.184 to 0.177 and the silhouette from -0.209
+to -0.202, and the same letter is still found across the two renderers 75.1 per cent of the
+time against a chance of 0.07 per cent, with the same script found 81.4 per cent of the
+time against 1.0 per cent. Figure 7b draws 400 of those pairs: the two renderings of a
+letter sit close together relative to the spread of the pool, joined by short segments.
+
+That is the control, and it is a weaker control than it looks, for two reasons the numbers
+give directly. First, a renderer change moves a script's centroid. Under a shared
+standardisation the mean shift of the 91 script centroids between R1 and R2 is 0.868
+against a mean distance to the nearest other script of 1.597, so a rasterisation change
+alone moves a script 61 per cent of the way to its nearest neighbour, and for the worst
+script 2.2 times past it. Second, the descriptor families that separate scripts best are
+the ones that move most when the renderer changes. Reading a letter across R1 and R2, the
+identification rate is 0.617 from aspect ratio and the ink-fill ratios, 0.405 from the Hu
+moments, 0.336 from stroke width, 0.150 from the skeleton, 0.055 from curvature and 0.013
+from the corner counts, against 0.721 for all 36 together. Corner count and curvature are
+among the families that carry the separation in table 6.7.1, and they are the families a
+renderer change destroys. Corner count, it should be said, is the measure that failed as a
+predictor of the Chamfer match in section 6.5.4; its usefulness here is specific to this
+space and does not transfer back.
+
+One thing this settles. The recovered bank is not a second typeface. Rendering the five
+shared scripts from the pinned Noto faces and comparing letter for letter against the
+committed recovered masks gives a mean IoU of 0.944 after the paper's normalisation
+(Nabataean 0.949, Palmyrene 0.936, Phoenician 0.942, Runic 0.952, Samaritan 0.940, 121
+letters). The recovered bank is the same Noto outlines through a slightly different
+rasterisation. So the comparison between the two banks is a cross-renderer comparison, not
+a cross-typeface one, and it cannot be made a cross-typeface one: one typeface covers those
+five scripts.
+
+The renderer behind the recovered bank is not recoverable. It is not in the tree and not in
+any commit; the only font code in the repository is `data/build_font_bank.py`, added after
+the bank existed. Searching the rasterisation family against the 121 recovered masks does
+not beat the committed recipe: the window half-width of 2.2 is a sharp optimum, with 2.1
+giving 0.867 and 2.3 giving 0.800 agreement, full-connectivity boundaries beat
+cross-connectivity everywhere, and no draw size, supersample factor, threshold, centring
+rule or resampling order improves on it. The 5.6 per cent residual is glyph-level, which is
+to say a font build or a hinting difference, not a different renderer design. R2 is
+therefore a deliberately different rasterisation rather than the original one, and the
+control it supplies is a lower bound on how much a renderer can move these numbers.
+
+#### 6.7.1 What this is not
+
+First, these are descriptive statistics of a space whose descriptor list was chosen after
+looking at the glyphs, not a pre-registered test. The balanced accuracy says the script
+label is recoverable; it does not say which descriptor families would have been chosen
+blind, and it does not license a ranking of scripts by separability, because with a
+negative silhouette in the 91-script pool that ranking is mostly a statement about class
+sizes and centroids.
+
+Second, no cluster structure appears at any pool size, so nothing here says a script is a
+natural kind in this space. A high identification rate with a negative silhouette is a
+statement about class centroids being distinguishable, not about the glyphs of a script
+occupying a region of their own.
+
+Third, the two-renderer control covers one alternative rasterisation, not the recovered
+one, and the shift of 61 per cent of the nearest-script distance says the residual renderer
+sensitivity is large enough that a descriptor-space claim about scripts should be quoted
+with the renderer it was measured on. That is the same trade section 6.5 makes for the
+Chamfer score, arrived at from the other side: the structural families are where the signal
+is and also where the fragility is.
+
 ## 7. The alphabetic sweep
 
 Every script with an inventory of at least eight letters and font coverage is scored under
@@ -505,6 +611,16 @@ panel is perspective.
 **Figure 6.** The reconstructed object: a twisted, tapered tube on a planar Fourier core
 curve with m = 3, inside the tetrahedral frame, K = 19 parameters in total. Blue is the
 core curve, grey the tube surface, gold the frame.
+
+![Figure 7](figures/fig7-descriptor-pca.png)
+
+**Figure 7.** The descriptor space. (a) The five recovered scripts, 121 letters, on the
+first two principal components of 36 shape descriptors: 26.4 and 15.3 per cent of the
+variance, with a silhouette of 0.001, so the scripts are distinguishable by centroid and do
+not occupy separate regions. (b) The same 400 letters of the font pool described through two
+renderers, open circles R1 and crosses R2, joined where the pair is the same letter. The
+segments are short relative to the spread of the pool, which is what the renderer control in
+section 6.7 measures: 75.1 per cent of letters keep their identity across the two.
 
 The per-script contact sheets referred to in section 6.5.1 are the same construction as
 figure 4 extended to the best three matches for each of the 145 scripts in the boundary
