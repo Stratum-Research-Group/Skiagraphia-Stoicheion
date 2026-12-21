@@ -1,8 +1,8 @@
 # Font-built scripts: plates and their numbers
 
-22 scripts through the whole chain, 656 glyphs, 1968 plates. The PNGs are not committed: about 1.4 GB for all ninety-one is not something a repository should carry.
+22 scripts through the whole chain, 656 glyphs, 1968 plates. The PNGs are committed here, under each script's folder, 333 MB in all. They were kept out at first to avoid carrying about 1.4 GB for all ninety-one scripts, but a plate that only exists on the box that drew it is a plate that can be lost, so the drawn ones are in the tree and the rest follow as they are drawn.
 
-What is committed is what makes a plate checkable: per glyph its row in `metrics.csv`, its `_meta.json` with shadow index, distance, rank and ablation numbers, the fitted object as `_theta.npy`, and `MANIFEST.sha256` of every file written. The PNGs sit in `/downloads/skiagraphia-font-plates/<script>/` on the box that drew them.
+Alongside them is what makes a plate checkable: per glyph its row in `metrics.csv`, its `_meta.json` with shadow index, distance, rank and ablation numbers, the fitted object as `_theta.npy`, and `MANIFEST.sha256` of every file written.
 
 Rebuild any script with
 
