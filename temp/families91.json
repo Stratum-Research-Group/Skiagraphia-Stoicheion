@@ -1,0 +1,366 @@
+{
+ "Adlam": {
+  "family": "African",
+  "band": "modern"
+ },
+ "Arabic": {
+  "family": "Semitic abjad",
+  "band": "modern"
+ },
+ "Armenian": {
+  "family": "Caucasus",
+  "band": "ancient"
+ },
+ "Avestan": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Balinese": {
+  "family": "South Asian",
+  "band": "ancient"
+ },
+ "Bamum": {
+  "family": "African",
+  "band": "modern"
+ },
+ "Batak": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Bengali": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Bhaiksuki": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Brahmi": {
+  "family": "South Asian",
+  "band": "ancient"
+ },
+ "Buginese": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Buhid": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Carian": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Chakma": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Cham": {
+  "family": "South Asian",
+  "band": "ancient"
+ },
+ "Cherokee": {
+  "family": "American",
+  "band": "modern"
+ },
+ "Coptic": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Cypriot": {
+  "family": "Aegean-Anatolian",
+  "band": "ancient"
+ },
+ "Deseret": {
+  "family": "American",
+  "band": "modern"
+ },
+ "Devanagari": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Duployan": {
+  "family": "Constructed and notation",
+  "band": "modern"
+ },
+ "Elbasan": {
+  "family": "European historic",
+  "band": "modern"
+ },
+ "Elymaic": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Ethiopic": {
+  "family": "Horn of Africa",
+  "band": "ancient"
+ },
+ "Georgian": {
+  "family": "Caucasus",
+  "band": "ancient"
+ },
+ "Glagolitic": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Gothic": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Grantha": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Gujarati": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Gurmukhi": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Hanunoo": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Hatran": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Hebrew": {
+  "family": "Levantine-Arabian",
+  "band": "ancient"
+ },
+ "Javanese": {
+  "family": "South Asian",
+  "band": "ancient"
+ },
+ "Kaithi": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Kannada": {
+  "family": "Indic South",
+  "band": "modern"
+ },
+ "Kharoshthi": {
+  "family": "South Asian",
+  "band": "ancient"
+ },
+ "Khmer": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Khojki": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Khudawadi": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Lao": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Lepcha": {
+  "family": "Himalayan and Tibetan-derived",
+  "band": "modern"
+ },
+ "Limbu": {
+  "family": "Himalayan and Tibetan-derived",
+  "band": "modern"
+ },
+ "Lisu": {
+  "family": "East Asian",
+  "band": "modern"
+ },
+ "Lycian": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Lydian": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Mahajani": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Malayalam": {
+  "family": "Indic South",
+  "band": "modern"
+ },
+ "Mandaic": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Manichaean": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Marchen": {
+  "family": "Himalayan and Tibetan-derived",
+  "band": "modern"
+ },
+ "Medefaidrin": {
+  "family": "African",
+  "band": "modern"
+ },
+ "Miao": {
+  "family": "South Asian minority",
+  "band": "modern"
+ },
+ "Modi": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Mongolian": {
+  "family": "Himalayan and Tibetan-derived",
+  "band": "modern"
+ },
+ "Mro": {
+  "family": "South Asian minority",
+  "band": "modern"
+ },
+ "Multani": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Myanmar": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Nabataean": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Newa": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Nko": {
+  "family": "Semitic abjad",
+  "band": "modern"
+ },
+ "Ogham": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Oriya": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Osage": {
+  "family": "American",
+  "band": "modern"
+ },
+ "Osmanya": {
+  "family": "African",
+  "band": "modern"
+ },
+ "Palmyrene": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Phoenician": {
+  "family": "Levantine-Arabian",
+  "band": "ancient"
+ },
+ "Rejang": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Runic": {
+  "family": "Greek and the West",
+  "band": "ancient"
+ },
+ "Samaritan": {
+  "family": "Levantine-Arabian",
+  "band": "ancient"
+ },
+ "Saurashtra": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Sharada": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Shavian": {
+  "family": "Constructed and notation",
+  "band": "modern"
+ },
+ "Siddham": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Sinhala": {
+  "family": "Indic South",
+  "band": "modern"
+ },
+ "Sogdian": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Soyombo": {
+  "family": "Himalayan and Tibetan-derived",
+  "band": "modern"
+ },
+ "Sundanese": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Syriac": {
+  "family": "Aramaic-Iranian",
+  "band": "ancient"
+ },
+ "Tagalog": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Tagbanwa": {
+  "family": "Southeast Asian",
+  "band": "modern"
+ },
+ "Takri": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Tamil": {
+  "family": "Indic South",
+  "band": "modern"
+ },
+ "Telugu": {
+  "family": "Indic South",
+  "band": "modern"
+ },
+ "Thaana": {
+  "family": "Semitic abjad",
+  "band": "modern"
+ },
+ "Tifinagh": {
+  "family": "North African",
+  "band": "ancient"
+ },
+ "Tirhuta": {
+  "family": "Indic North",
+  "band": "modern"
+ },
+ "Ugaritic": {
+  "family": "Cuneiform",
+  "band": "ancient"
+ },
+ "Vai": {
+  "family": "African",
+  "band": "modern"
+ },
+ "Wancho": {
+  "family": "South Asian minority",
+  "band": "modern"
+ },
+ "Yi": {
+  "family": "East Asian",
+  "band": "modern"
+ }
+}
