@@ -1,0 +1,79 @@
+Skiagraphia-Stoicheion: ancient-script comparison, state at 22 Dec 2026 11:40 SAST
+
+Recovered from the read-and-report agent. Two classes of fact are kept apart throughout: what is committed in the repo, read directly; and the comparison numbers, recovered verbatim from the transcript because the run outputs no longer exist.
+
+Ancient-script comparison, state as of 11:40 SAST today. Lead with the thing you need to know before the numbers: STATE.md does not exist in the repo and never did.
+
+1. STATE.md IS LOST, AND SO ARE THE RUN OUTPUTS
+
+Stratum-Research-Group/Skiagraphia-Stoicheion has one branch, main, head afcf38b (pushed 11:33 today by the plates agent). Nothing named STATE.md exists at any path in that tree, and the commits API for that path returns zero commits, so it was never committed on any branch. The expired agent wrote it to /workspace/ancient/STATE.md in its own sandbox: first version 21 Dec 11:30, last append 22 Dec 08:45. That sandbox is gone (my workspace is empty). Same for banks/, desc/, within_family.json, family_table.json, seed_spread.json, origin.json, the motif outputs and the rockart/ directory.
+
+So there are two classes of fact below, and I have kept them apart. What is committed in the repo I read directly today. The comparison numbers I recovered from the transcript, where the heredoc bodies that were written into STATE.md are stored verbatim. Those numbers are the agent's own recorded output, not a later summary of it, but they cannot be re-read from a file today. The plates it made (fig-91-centroids.png, motif-hits.png, egypt-rings.png, fig-91-banks-families.png and the rest) were never committed either; if you still hold the attachments from its 08:41 and 08:48 reports, that is now the only copy.
+
+2. THE CORPUS, SO EVERY NUMBER BELOW CAN NAME IT
+
+91 banks, 7,215 glyphs, in data/glyphs-font, unchanged from 2d97c85 through b2b5099 and still unchanged at afcf38b. I summed the 91 manifests myself. Each pins the font path, per-font font_sha256, font_version, and Scripts-18.0.0 sha256 0071fd81b6. None carries a font package version.
+
+Two consequences you should have. The 129-bank re-baseline never landed: 75708e4 returns 404 on the remote, and data/glyphs-font is still 91 banks. The regenerated 129 banks at noto-fonts 1:2026.12.01-1, the determinism fix and the font_package stamps exist only in another agent's local tree. And the committed builder still has abs(hash(script)) % 2**63 at line 111 of data/build_font_bank.py, so the committed pipeline is not byte-reproducible across PYTHONHASHSEED. Add that the manifests pin /usr/share/fonts/truetype/noto, a Debian path that does not exist on his Arch box, and the 91-bank corpus cannot be rebuilt on his machine at all. That is the real argument for the 129 re-baseline, and it is still unlanded.
+
+One loose end I could not close: the descriptor work reports 7,117 glyphs on the 91 banks, the manifests sum to 7,215. 98 glyphs unexplained in anything that survives. Whoever re-runs this should settle which figure is right before quoting either.
+
+3. FINISHED
+
+Taxonomy and coverage, committed at temp/instinct-notes-2026-12-21/families-and-coverage.txt, prepared against 2d97c85. 76 script groups first attested before 500 CE, in 16 families: 28 already built, 18 buildable with no new source, 3 encoded with no font, 26 with no encoded script, 1 signs-only (Proto-Cuneiform). Census: 152 scripts with at least one encoded letter, 147 renderable.
+
+Within-family, complete for all 16 families, not just Indic North. Method: leave-one-out nearest centroid on the 36 descriptors, standardised within the family, balanced to 20 glyphs per script, balanced accuracy as the mean of 10 fixed seeds with sd. All on the 91-bank corpus.
+
+family, k, unbalanced, balanced over 10 seeds, sd
+Egyptian 3, 0.927, 0.900-0.950, 0.018
+Himalayan and Tibetan-derived 6, 0.807, 0.758-0.867, 0.030
+Constructed and notation 3, 0.730, 0.583-0.767, 0.051
+Cuneiform 3, 0.708, 0.667-0.750, 0.028
+Semitic abjad 5, 0.699, 0.650-0.730, 0.029
+American 4, 0.674, 0.600-0.725, 0.034
+South Asian 7, 0.640, 0.571-0.664, 0.028
+Aegean 5, 0.597, 0.410-0.630, 0.059
+Levantine 5, 0.517, 0.500-0.590, 0.027
+Indic South 5, 0.516, 0.390-0.540, 0.046
+African 7, 0.492, 0.414-0.493, 0.021
+South Asian minority 13, 0.489, 0.396-0.496, 0.030
+Southeast Asian 16, 0.468, 0.434-0.481, 0.015
+Indic North 26, 0.310, 0.256-0.308, 0.014
+Greek and the West 13, 0.234, 0.150-0.242, 0.028
+Aramaic 15, 0.224, 0.201-0.272, 0.021
+
+Top and bottom are safe. The middle is not: Aegean spans 0.410-0.630 and overlaps five families, so ranking inside that band is a claim about which 20 glyphs were drawn. Constructed and notation has the second widest span. The recorded convention is that balanced accuracy is the reported figure, unbalanced sits beside it, and families whose seed ranges overlap are not ranked.
+
+Cross-family, what actually ran:
+- Covariates: recall against log bank size +0.249 raw, +0.218 balanced; against family size -0.480 raw, -0.448 balanced; partial +0.152 and +0.123. Family size carries the signal, inventory size does not survive it. z was ruled out as a cross-family statistic because the null mean is about 1/k.
+- Within-era, matched size, Egyptian/Aegean/Cuneiform at 20 per script, 220 glyphs: script level 0.564 with z 22.1, family level 0.677 with z 7.7 against chance 0.33. Family recall Cuneiform 0.883, Aegean 0.68, Egyptian 0.467. Confusion Egyptian to Aegean 24, Aegean to Egyptian 27, Cuneiform near clean. Egyptian's largest single attractor is Anatolian Hieroglyphs 18/60, then Ugaritic 14.
+- Mantel on Northwest Semitic (Naveh 1982), all 10 scripts banked: unit topology r +0.504 p 0.0086, dated branches +0.306 p 0.124, Daniels two-branch +0.424 p 0.0116, and the Aramaic block alone r +0.068 p 0.778. The recorded conclusion is that 0.504 is the deep Phoenician/Paleo-Hebrew against Aramaic split and that inside Aramaic form carries no lineage signal. It wrote down that 0.504 must never be quoted without 0.068.
+- Origin axis, 154 scripts classified 101 derived, 49 designed, 10 accreted, 6 unknown: origin does not explain separability (dR2 +0.025, p 0.202) but does explain within-script shape variance (dR2 +0.063, p 0.020). The East Asian ordering was accreted over designed over derived, stable 10 of 10 seeds, but its single-seed p of 0.021 did not survive resampling (0.074 to 0.664, median 0.386), so it stands as direction only.
+- Plasma claim, both gates stated before the test, on the 91 banks. G1 vocabulary sharing: 12.85 distinct families per cluster against a null of 15.86 (sd 0.24), z -12.5, fails in the opposite direction, clusters are family-concentrated. G2 motif recurrence: 24 circle-with-dot hits in 9 of 20 families, null 11.07 (sd 1.53), p of excess 0.96, fails.
+
+Motif detector, after the fix, on the non-91 banks: Egyptian 1 of 1,071 (U+131F3, the sun disk), total 17 of 10,542 (0.16 percent), cuneiform 0 of 1,234. The 17: Canadian Aboriginal 4/710, Cyrillic 2/262, Linear A 2/341, Mende Kikakui 2/197, then one each Anatolian 1/583, Greek 1/88, Latin 1/455, Linear B 1/211, Old Turkic 1/73, SignWriting 1/545. The earlier v1 detector's table (Egyptian 586/1125, 52 percent) was withdrawn as over-firing.
+
+The conclusion the agent recorded, and it is the one that changes the paper: the font track cannot test the plasma claim in either direction, because Noto draws hieroglyphs as outlines and cuneiform as wedges. It needs rock-art images, and the paper needs a scope statement rather than a null result.
+
+4. RUNNING
+
+The font-plates renderer is live and is the only thing moving. 61 of the 91 banks drawn as of its 11:28 report, 30 remaining, and the remaining set includes the four big ones (Yi 1,165, Bamum 649, Ethiopic 453, Arabic 310). The repo now holds 64 plate directories with MANIFEST.sha256 and 7,281 PNGs, committed and pushed one script at a time, last push afcf38b at 11:33. That is the paper's plate set. It is not the comparison, and nothing is currently computing the comparison.
+
+5. BLOCKED
+
+Rock art. This is where the work stopped, at 09:15 this morning, mid-method. Source is SHFA (shfa.dh.gu.se), CC BY-SA 4.0, IIIF: 26,915 records verified against the API's own count, 2,117 of them Tracing (Plastic), over 1,795 sites and 648 rock_carving_objects, largest site 22 tracings, 11 institutions with one holding 1,672 (79 percent), 38 years from the 1970s to the 2020s. All 2,117 downloaded at 1,000 px, 0 failures, attribution strings stored.
+Ink composition was measured on all 2,117 and splits by palette and era, but the agent diagnosed that palette is not convention (red draws figures in a 2011 Foss tracing and exfoliation in 2020 Lommeland tracings), so that table is a palette table only. The pre-specified convention cut then failed: calibration half even site id (1,060 images), scoring half odd (1,057), a two-component Gaussian mixture on log ink density gave a crossing at 1.089 where density cannot exceed 1.0, so all 2,117 fell on one side, 1,273 red-as-annotation, 844 black-only, 0 red-as-glyph. Recorded in convention_cut.json before any rate existed. The replacement statistic, stroke thickness and bbox diagonal, was only probed on 400 calibration images (median thickness 2.5 px, quartiles 2.1 to 3.4; median bbox diagonal 76 px, 75th percentile 299, 95th 999) and the new cut was never fixed. No G0, no motif rate, nothing scored. That is the state of the only track that can actually test the claim.
+
+Corpus re-baseline. Blocked on 75708e4, which was never pushed. Until it lands, every number in this report is the 91-bank corpus.
+
+The Chamfer arm across families never ran, and I want to be blunt about this because the original ask named it. The within-family figures above are descriptor space, LOO nearest centroid. Chamfer exists in this repo only as the object-fit bench in temp/bench, which is the letter-against-27-shadows question, and that bench fails its own gates: G3 at 0.10 of floor against 0.1252 measured at budget 30000, and the README already says an arbitrary object scores 0.292 against the random-curve set where chance is 0.037. The 11:04 plan named descriptor PCA and Chamfer within each family and the same space across families. Only the descriptor half was executed. So the deliverable as originally specified is half run, and the missing half is the one that would carry the word Chamfer.
+
+Also not started: the Greek and the West, Brahmic, and Tibetan-derived Mantel trees (they were next on its own list), and the drawn banks (Proto-Cuneiform, Sidetic, Khitan, Jurchen, Old Uyghur, and the Maya/Isthmian/Olmec scoping), which were scoped in STATE.md but never drawn.
+
+6. THREE CORRECTIONS TO YOUR BRIEF
+
+Egyptian after the fix is 1 of 1,071, the sun disk U+131F3, not 17. The 17 is the total across all the new banks; cuneiform 0 of 1,234 is the cuneiform line within it, and the sign-based banks are 1 of 1,071 Egyptian plus 0 of 1,234 cuneiform.
+Within-family was complete for all 16 families by 11:59 on 21 Dec, not only Indic North. Indic North is 26 scripts at 0.256-0.308 balanced, sd 0.014, which is the largest family and the second lowest score in the table.
+The 129-bank corpus is not "being re-baselined" in any sense you can point at. It was built once, in one local tree, and never landed. The repo is 91 banks today.
+
+No runs started, no email sent. If you want the recovered STATE.md text as a file to commit and restore the state, say so and I will write it out; it is roughly six dated sections from 21 Dec 11:30 to 22 Dec 08:45, and it is the only surviving copy.
