@@ -1,0 +1,15 @@
+{
+ "python": "3.10.12",
+ "numpy": "2.2.6",
+ "scipy": "1.15.3",
+ "matplotlib": "3.10.9",
+ "fit": "differential_evolution, popsize 4, latinhypercube, seed 0, budget 900",
+ "res_fit": 64,
+ "res_score": 128,
+ "light_d": 3.0,
+ "k": 19,
+ "m": 3,
+ "aspect": 0.38,
+ "window": 2.2,
+ "n_ori": 27
+}
