@@ -9,7 +9,7 @@
 
 [![Corpus](https://img.shields.io/badge/Corpus-3%2C783%20Glyphs%20%7C%20145%20Scripts-2ea44f.svg)](paper.md)
 [![Claims](https://img.shields.io/badge/Claims-Falsifiable%20Audit-00599C.svg)](claims.md)
-[![License](https://img.shields.io/badge/License-See%20LICENSE-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache--2.0%20code%20%7C%20CC%20BY%204.0%20paper-blue.svg)](paper.md#13-licence)
 [![Organization](https://img.shields.io/badge/Owner-Stratum%20Research%20Group-black.svg)](https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion)
 
 ---

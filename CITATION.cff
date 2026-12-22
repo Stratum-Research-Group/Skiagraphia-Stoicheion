@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
+message: "If you use this work, please cite the paper as below. The paper is CC BY 4.0; the code is Apache-2.0."
 title: "Skiagraphia-Stoicheion: linear readouts of three-dimensional letterforms, and what they lose"
 abstract: >-
   A bench that projects a three-dimensional object onto a screen at 27 fixed orientations
@@ -18,7 +18,23 @@ authors:
     affiliation: "Stratum Research Group"
 repository-code: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion"
 url: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion"
+# This repository is mixed-licence and CFF 1.2.0 carries one licence per entry. The
+# entry above describes the software, which is Apache-2.0; the paper that ships with it
+# is CC BY 4.0 and is named in preferred-citation. See paper.md section 13.
 license: Apache-2.0
+license-url: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion/blob/main/LICENSE"
+preferred-citation:
+  type: article
+  title: "Skiagraphia-Stoicheion: linear readouts of three-dimensional letterforms, and what they lose"
+  authors:
+    - family-names: "Mynhardt"
+      given-names: "N. C."
+      alias: "akarta"
+      affiliation: "Stratum Research Group"
+  year: 2026
+  license: CC-BY-4.0
+  license-url: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion/blob/main/paper.md"
+  url: "https://github.com/Stratum-Research-Group/Skiagraphia-Stoicheion/blob/main/paper.md"
 date-released: "2026-12-19"
 keywords:
   - letterforms

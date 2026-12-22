@@ -634,3 +634,38 @@ scoring scripts or the run outputs: the claims register names, for every number 
 paper, the run file that produced it, and those files live in the project archive rather
 than here. Section 3 states the method in enough detail to reimplement, and section 6.5
 states the measure precisely enough to reimplement that.
+
+## 13. Licence
+
+Three kinds of material sit in this repository, and each carries the licence its own
+rights holder has granted. Being included here relicenses nothing.
+
+**Code.** The scripts and build files, including everything under `data/` and `working/`,
+are released under the Apache License 2.0. The full text is in `LICENSE`.
+
+**Paper text and our own figures.** `paper.md`, `claims.md` and the figures in `figures/`
+that this work produced are released under Creative Commons Attribution 4.0 International
+(CC BY 4.0). Attribute them to Stratum Research Group, Skiagraphia-Stoicheion, 2026.
+
+**Images from an archive.** An image taken from an external archive keeps that archive's
+licence. It is reproduced here under that licence, credited in place, and neither licence
+above covers it: our CC BY 4.0 does not extend to the image, and the image's licence does
+not extend to the rest of the paper. Every such figure carries a credit block in its
+caption and a row in `figures/CREDITS.md`.
+
+*Swedish Rock Art Research Archives (SHFA).* SHFA images are published under CC BY 4.0.
+A figure that reproduces an SHFA image, or is derived from one, names the photographer
+(the record's Upphovsperson), the institution, the year and the image ID, gives the
+image's page on shfa.dh.gu.se, and states CC BY 4.0. A redrawing, tracing or annotation
+we make of an SHFA image is our own work and is released under this paper's CC BY 4.0,
+with the source image credited as above. SHFA asks to be told at shfa@gu.se, with a link
+to the published work, when images from the database are published.
+
+*Himalayan Rock Art Database (HiRADa, Nakala).* HiRADa items are published under
+CC BY-NC 4.0, which withholds the commercial reuse that this paper's CC BY 4.0 grants.
+No HiRADa image is reproduced in this paper, in its figures, or anywhere in this
+repository. HiRADa contributes derived statistics only: counts and rates computed from
+the database, reported as numbers and cited to the item DOIs they rest on. No CC BY-NC
+4.0 material appears in this work.
+
+A figure with no credit block in its caption is ours, and is CC BY 4.0.
