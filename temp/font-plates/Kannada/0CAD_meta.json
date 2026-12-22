@@ -1,0 +1,12 @@
+{
+ "cp": 3245,
+ "char": "\u0cad",
+ "assigned": 25,
+ "distance": 2.426370143890381,
+ "rank": 1,
+ "dist_ablated": 2.4827051162719727,
+ "rank_ablated": 1,
+ "cover": 0.05859375,
+ "run_pts": 30,
+ "ink_removed": 0.06816868861929526
+}
