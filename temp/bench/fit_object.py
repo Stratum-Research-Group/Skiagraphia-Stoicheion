@@ -24,12 +24,32 @@ Modes
 
 Writes <out>/fit_object-<mode>-b<budget>-s<seed>.json and prints the gates.
 """
-import argparse, json, os, sys, time
+import argparse, json, os, re, sys, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bench, fit
 from scipy.ndimage import distance_transform_edt
 from scipy.optimize import linear_sum_assignment, differential_evolution
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DEFAULT_PROTOCOL = os.path.join(ROOT, 'working', 'object-fit', 'PROTOCOL.md')
+
+
+def load_protocol_thresholds(path=DEFAULT_PROTOCOL):
+    """Read G3 and G4 thresholds from PROTOCOL.md so gates cannot drift from the spec."""
+    text = open(path, encoding='utf-8').read()
+    m_g3_floor = re.search(r'\*\*G3 global recovery\*\*.*?(?:at or below|<=)\s*([0-9.]+)\s*x\s*the shadow floor', text)
+    m_g3_top1 = re.search(r'\*\*G3 global recovery\*\*.*?top-1\s*=\s*(\d+)/(\d+)', text)
+    m_g4_z = re.search(r'\*\*G4 fitted-null separation\*\*.*?z\s*<=\s*(-?[0-9.]+)', text)
+    m_g4_k = re.search(r'\*\*G4 fitted-null separation\*\*.*?K\s*>=\s*(\d+)', text)
+    if not (m_g3_floor and m_g3_top1 and m_g4_z and m_g4_k):
+        raise RuntimeError(f'Could not parse G3/G4 thresholds from {path}')
+    return dict(
+        g3_floor_frac=float(m_g3_floor.group(1)),
+        g3_top1_frac=float(m_g3_top1.group(1)) / float(m_g3_top1.group(2)),
+        g4_z_max=float(m_g4_z.group(1)),
+        g4_min_nulls=int(m_g4_k.group(1)),
+    )
 
 RES = bench.RES_SCORE
 M = bench.M
@@ -109,10 +129,13 @@ def fit_to(glyphs, budget, seed, frames):
                 dists=dists, nfev=nfev[0], seconds=round(time.time() - t0, 1))
 
 
+Z_CONVENTION = '(object - null_mean) / null_sd (negative is better; matches PROTOCOL.md G4)'
+
+
 def z_and_p(obj, nulls):
     nulls = np.asarray(nulls, float)
     sd = nulls.std(ddof=1) if len(nulls) > 1 else float('nan')
-    z = float((nulls.mean() - obj) / sd) if sd and sd > 0 else float('nan')
+    z = float((obj - nulls.mean()) / sd) if sd and sd > 0 else float('nan')
     p = float((1 + int((nulls <= obj).sum())) / (1 + len(nulls)))
     return z, p
 
@@ -127,7 +150,10 @@ def main():
     ap.add_argument('--out', default='../../working/object-fit')
     ap.add_argument('--theta-star', default=None,
                     help='synthetic mode: .npy of the true theta, else one is drawn')
+    ap.add_argument('--protocol', default=DEFAULT_PROTOCOL,
+                    help='PROTOCOL.md path from which G3/G4 thresholds are read')
     a = ap.parse_args()
+    thr = load_protocol_thresholds(a.protocol)
     os.makedirs(a.out, exist_ok=True)
     frames = bench.orientations()
 
@@ -187,26 +213,33 @@ def main():
     else:
         z, p = None, None
 
-    gates = {}
+    gates = {'protocol_thresholds': thr, 'budget': a.budget, 'nulls': a.nulls}
     if truth is not None:
         agree = float(np.mean([obj_arm['table'].get(i, -1) == truth[i] for i in truth]))
-        gates['G1_recovery_top1'] = agree
-        gates['G1_recovery_pass'] = bool(agree >= 0.95)
-        gates['G1_objective_vs_floor'] = float(obj_arm['objective'] / floor) if floor else None
-        gates['G1_floor_pass'] = bool(floor and obj_arm['objective'] < 0.5 * floor)
+        ratio = float(obj_arm['objective'] / floor) if floor else None
+        gates['G3_top1'] = agree
+        gates['G3_top1_pass'] = bool(agree >= thr['g3_top1_frac'])
+        gates['G3_objective_vs_floor'] = ratio
+        gates['G3_floor_pass'] = bool(floor and obj_arm['objective'] <= thr['g3_floor_frac'] * floor)
+        gates['G3_global_recovery_pass'] = bool(gates['G3_top1_pass'] and gates['G3_floor_pass'])
     if z is not None:
-        gates['G2_z'] = z
-        gates['G2_p'] = p
-        gates['G2_p_floor'] = round(1.0 / (1.0 + a.nulls), 3)
-        gates['G2_separation_pass'] = bool(z <= -2.0 and obj_arm['objective'] < min(null_objs))
-    gates['G3_budget'] = a.budget
-    gates['G3_nulls'] = a.nulls
+        gates['G4_z'] = z
+        gates['G4_z_convention'] = Z_CONVENTION
+        gates['G4_p'] = p
+        gates['G4_p_floor'] = round(1.0 / (1.0 + a.nulls), 3)
+        gates['G4_k_sufficient'] = bool(a.nulls >= thr['g4_min_nulls'])
+        gates['G4_separation_pass'] = bool(
+            z <= thr['g4_z_max']
+            and obj_arm['objective'] < min(null_objs)
+            and a.nulls >= thr['g4_min_nulls']
+        )
 
     out = dict(mode=a.mode, budget=a.budget, nulls=a.nulls, seed=a.seed,
                n_letters=len(letters), theta_star_source=star_src if a.mode == 'synthetic' else None,
                theta_star=None if theta_star is None else [float(x) for x in theta_star],
                shadow_floor=floor, object=obj_arm, null_objectives=null_objs,
-               null_tables=null_tables, z=z, p=p, gates=gates,
+               null_tables=null_tables, z=z, z_convention=Z_CONVENTION if z is not None else None,
+               p=p, gates=gates,
                seconds=round(time.time() - t0, 1))
     path = os.path.join(a.out, f'fit_object-{a.mode}-b{a.budget}-s{a.seed}.json')
     json.dump(out, open(path, 'w'), indent=1)
@@ -217,10 +250,11 @@ def main():
     print(f'fitted nulls     {", ".join(f"{x:.4f}" for x in null_objs)}')
     if null_objs:
         print(f'mean {np.mean(null_objs):.4f}  sd {np.std(null_objs, ddof=1) if a.nulls > 1 else float("nan"):.4f}')
-        print(f'z {z:.2f}   p {p:.3f}   p floor at {a.nulls} nulls {1.0/(1.0+a.nulls):.3f}')
+        print(f'z {z:.2f} [{Z_CONVENTION}]   p {p:.3f}   p floor at {a.nulls} nulls {1.0/(1.0+a.nulls):.3f}')
     for k, v in gates.items():
         if k.endswith('_pass'):
-            print(f'  {k}: {"PASS" if v else "FAIL"}')
+            note = f' (z convention: {Z_CONVENTION})' if k == 'G4_separation_pass' else ''
+            print(f'  {k}: {"PASS" if v else "FAIL"}{note}')
     print(f'wrote {path}')
     return 0 if all(v for k, v in gates.items() if k.endswith('_pass')) else 1
 

@@ -31,7 +31,8 @@ def longest_run(p, tol=0.02):
             q=p[idx]; a=q[0]; b=q[-1]
             ab=b-a; lab=np.linalg.norm(ab)
             if lab<1e-9: continue
-            dev=np.abs(np.cross(ab, q-a))/lab
+            d=q-a
+            dev=np.abs(ab[0]*d[:,1]-ab[1]*d[:,0])/lab
             if dev.max()<=tol:
                 if L>best[1]: best=(i,L,L)
             else:
