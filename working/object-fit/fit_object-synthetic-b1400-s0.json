@@ -116,12 +116,23 @@
  "z": null,
  "p": null,
  "gates": {
-  "G1_recovery_top1": 1.0,
-  "G1_recovery_pass": true,
-  "G1_objective_vs_floor": 0.2697501622393668,
-  "G1_floor_pass": true,
-  "G3_budget": 1400,
-  "G3_nulls": 0
+  "protocol_thresholds": {
+   "g3_floor_frac": 0.1,
+   "g3_top1_frac": 1.0,
+   "g4_z_max": -2.0,
+   "g4_min_nulls": 19
+  },
+  "budget": 1400,
+  "nulls": 0,
+  "G3_top1": 1.0,
+  "G3_top1_pass": true,
+  "G3_objective_vs_floor": 0.2697501622393668,
+  "G3_floor_pass": false,
+  "G3_global_recovery_pass": false,
+  "G4_k_sufficient": false,
+  "G4_state": "unevaluable",
+  "G4_separation_pass": null
  },
- "seconds": 102.6
+ "seconds": 102.6,
+ "z_convention": null
 }
