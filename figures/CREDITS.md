@@ -27,10 +27,14 @@ Copy the block below into the figure's caption in `paper.md`, fill every field f
 image's own record on shfa.dh.gu.se (Upphovsperson, Institution, År, image ID), and add a
 row to the table above.
 
-    **Figure N.** <what the figure shows>. Source: <photographer / Upphovsperson>,
-    <institution>, <year>, image <image ID>, Swedish Rock Art Research Archives (SHFA),
-    <https://shfa.dh.gu.se/image/ID>. Licence: CC BY 4.0. <Redrawn / traced / annotated>
-    by us from the source image; the source keeps its own licence.
+    **Figure N.** <what the figure shows>.
+    Credit: Photographer: <Upphovsperson>. Institution: <institution>. Year: <year>.
+    SHFA Rock Art Database. Image ID: <image ID>.
+    Source: https://shfa.dh.gu.se/api/iiif/manifest/<image ID>/
+    Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). This figure is a
+    redrawing or annotation of the credited image and is released under CC BY-SA 4.0. The
+    share-alike term carries: any further redrawing, annotation or reuse of this figure is
+    offered under the same licence.
 
 On publication, tell SHFA at shfa@gu.se with a link to the published work.
 

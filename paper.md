@@ -653,13 +653,17 @@ above covers it: our CC BY 4.0 does not extend to the image, and the image's lic
 not extend to the rest of the paper. Every such figure carries a credit block in its
 caption and a row in `figures/CREDITS.md`.
 
-*Swedish Rock Art Research Archives (SHFA).* SHFA images are published under CC BY 4.0.
-A figure that reproduces an SHFA image, or is derived from one, names the photographer
-(the record's Upphovsperson), the institution, the year and the image ID, gives the
-image's page on shfa.dh.gu.se, and states CC BY 4.0. A redrawing, tracing or annotation
-we make of an SHFA image is our own work and is released under this paper's CC BY 4.0,
-with the source image credited as above. SHFA asks to be told at shfa@gu.se, with a link
-to the published work, when images from the database are published.
+*Swedish Rock Art Research Archives (SHFA).* Source images are treated as CC BY-SA 4.0.
+The licence is read from the image's own IIIF manifest rather than from the archive's about
+page (which currently states CC BY 4.0); where the two disagree the manifest governs, and
+the stricter share-alike term is used pending direct verification of a manifest. A figure
+that reproduces or derives from an SHFA image names the photographer (the record's
+Upphovsperson), the institution, the year (where present) and the image ID, gives the
+IIIF manifest URL (`https://shfa.dh.gu.se/api/iiif/manifest/<image id>/`), and states
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Any redrawing, tracing or
+annotation of an SHFA image carries the share-alike term and is released under CC BY-SA 4.0.
+SHFA asks to be told at shfa@gu.se, with a link to the published work, when images from the
+database are published.
 
 *Himalayan Rock Art Database (HiRADa, Nakala).* HiRADa items are published under
 CC BY-NC 4.0, which withholds the commercial reuse that this paper's CC BY 4.0 grants.
@@ -669,3 +673,12 @@ the database, reported as numbers and cited to the item DOIs they rest on. No CC
 4.0 material appears in this work.
 
 A figure with no credit block in its caption is ours, and is CC BY 4.0.
+
+### 13.2 What this section does not settle
+
+The letter figures in `temp/` and `working/` that the glyph bank is built from, and the font
+pool behind them, are third-party material: their own terms govern and are not restated here.
+
+None of the figures currently in `figures/` derives from either archive; all seven are our own
+renders. No caption in section 11 carries a credit block today, and the SHFA block applies to
+the first figure that needs one.
