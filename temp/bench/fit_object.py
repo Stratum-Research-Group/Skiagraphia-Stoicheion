@@ -227,11 +227,12 @@ def main():
         gates['G4_z_convention'] = Z_CONVENTION
         gates['G4_p'] = p
         gates['G4_p_floor'] = round(1.0 / (1.0 + a.nulls), 3)
-        gates['G4_k_sufficient'] = bool(a.nulls >= thr['g4_min_nulls'])
-        gates['G4_separation_pass'] = bool(
-            z <= thr['g4_z_max']
-            and obj_arm['objective'] < min(null_objs)
-            and a.nulls >= thr['g4_min_nulls']
+        k_ok = bool(a.nulls >= thr['g4_min_nulls'])
+        gates['G4_k_sufficient'] = k_ok
+        gates['G4_state'] = 'evaluated' if k_ok else 'unevaluable'
+        gates['G4_separation_pass'] = (
+            bool(z <= thr['g4_z_max'] and obj_arm['objective'] < min(null_objs))
+            if k_ok else None
         )
 
     out = dict(mode=a.mode, budget=a.budget, nulls=a.nulls, seed=a.seed,
@@ -254,7 +255,8 @@ def main():
     for k, v in gates.items():
         if k.endswith('_pass'):
             note = f' (z convention: {Z_CONVENTION})' if k == 'G4_separation_pass' else ''
-            print(f'  {k}: {"PASS" if v else "FAIL"}{note}')
+            label = 'UNEVALUABLE' if v is None else ('PASS' if v else 'FAIL')
+            print(f'  {k}: {label}{note}')
     print(f'wrote {path}')
     return 0 if all(v for k, v in gates.items() if k.endswith('_pass')) else 1
 
