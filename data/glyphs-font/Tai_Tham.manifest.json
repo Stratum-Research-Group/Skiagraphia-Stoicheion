@@ -1,0 +1,18 @@
+{
+ "script": "Tai_Tham",
+ "n": 53,
+ "source": "font",
+ "selection": "letters",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansTaiTham-Regular.ttf",
+ "font_family": "Noto Sans Tai Tham Regular",
+ "font_version": "Version 2.001",
+ "font_sha256": "d3065a143eb21f13406307602940b9f7cd20e935a1e20a829f9867b152056714",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

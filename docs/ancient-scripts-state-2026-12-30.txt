@@ -1,0 +1,189 @@
+ANCIENT SCRIPTS: CORPUS BUILT AND NOT LANDED
+State at 30 December 2026, 08:50 SAST
+
+Three questions at the end. Everything above them is state you can check in a minute.
+
+1. WHERE THE REPO IS
+
+Paper repo Stratum-Research-Group/Skiagraphia-Stoicheion. One branch, main, at 12e66b1b,
+committed 23 December 2026 06:52 UTC. `git ls-remote` returns exactly two refs, HEAD and
+refs/heads/main, both on 12e66b1b. Nothing has landed in the seven days since.
+
+data/glyphs-font at that commit: 91 banks, 7,215 glyphs. paper.md is 42,399 bytes and
+claims.md 14,892 bytes, unchanged in size since 23 December, and paper.md states the pool
+itself: "font pool, R1 | 91 | 7,215", section 6.7 "the same 7,215 letters". So every
+published glyph number is the 91-bank corpus.
+
+2. WHAT EXISTS ONLY IN THE PACKAGE
+
+46 banks, 6858 glyphs, built on 25 December in a sandbox that holds the exact
+font snapshot the committed 91 were built from: all 91 manifests pin
+/usr/share/fonts/truetype/noto and all 91 fonts match their recorded sha256, 0 mismatches.
+So the 91 and the new ones are one corpus, not two, and the 91 did not have to be rebuilt.
+
+Nothing was written into data/glyphs-font. The banks are separate files, ready to copy in.
+
+| script | glyphs | rule |
+| --- | --- | --- |
+| Anatolian_Hieroglyphs | 583 | signs |
+| Bassa_Vah | 30 | letters |
+| Canadian_Aboriginal | 710 | signs |
+| Caucasian_Albanian | 52 | letters |
+| Chorasmian | 21 | letters |
+| Cuneiform | 1234 | signs |
+| Cypro_Minoan | 99 | signs |
+| Egyptian_Hieroglyphs | 1071 | signs |
+| Greek | 88 | letters |
+| Gunjala_Gondi | 40 | letters |
+| Hanifi_Rohingya | 29 | letters |
+| Imperial_Aramaic | 22 | letters |
+| Inscriptional_Pahlavi | 19 | letters |
+| Inscriptional_Parthian | 22 | letters |
+| Kayah_Li | 28 | letters |
+| Latin | 455 | letters |
+| Linear_A | 341 | signs |
+| Linear_B | 211 | signs |
+| Masaram_Gondi | 47 | letters |
+| Meetei_Mayek | 47 | letters |
+| Mende_Kikakui | 197 | letters |
+| Meroitic_Cursive | 24 | letters |
+| Meroitic_Hieroglyphs | 32 | signs |
+| New_Tai_Lue | 51 | letters |
+| Nushu | 397 | signs |
+| Ol_Chiki | 30 | letters |
+| Old_Hungarian | 102 | letters |
+| Old_Italic | 35 | letters |
+| Old_North_Arabian | 29 | letters |
+| Old_Permic | 38 | letters |
+| Old_Persian | 50 | signs |
+| Old_Sogdian | 26 | letters |
+| Old_South_Arabian | 29 | letters |
+| Old_Turkic | 73 | letters |
+| Pahawh_Hmong | 120 | signs |
+| Pau_Cin_Hau | 37 | letters |
+| Phags_Pa | 52 | letters |
+| Psalter_Pahlavi | 18 | letters |
+| Sora_Sompeng | 25 | letters |
+| Syloti_Nagri | 32 | letters |
+| Tai_Le | 35 | letters |
+| Tai_Tham | 53 | letters |
+| Tai_Viet | 48 | letters |
+| Thai | 70 | signs |
+| Warang_Citi | 64 | letters |
+| Zanabazar_Square | 42 | letters |
+
+Greek and Latin are the two the sweep could not reach: no dedicated Noto face, both drawn
+from NotoSans-Regular.ttf. Chorasmian and Cypro-Minoan have no OS face at all; their fonts
+came from notofonts.github.io, so keep those two TTFs with the banks.
+
+Ancient families that can now run a within-family test: 7 of 12, up from 4.
+Aramaic-Iranian 14, Greek and the West 12, Aegean-Anatolian 5, Levantine-Arabian 5,
+South Asian 5, Cuneiform 3, Egyptian-Meroitic 3. The five that cannot are structural, not
+missing banks: North African (Tifinagh alone), Caucasus (Armenian and Georgian), Horn of
+Africa (Ethiopic alone), East-Central Asian (nothing before 500 CE), Undeciphered (six
+scripts, none encoded). No bank build fixes those.
+
+Both arms on the 137-bank corpus (91 + 46):
+
+Chamfer within family, balanced accuracy, 10 seeds, NCM / NN:
+  South Asian            k= 5  0.569 / 0.709
+  Cuneiform              k= 3  0.540 / 0.662
+  Egyptian-Meroitic      k= 3  0.465 / 0.480
+  Levantine-Arabian      k= 5  0.394 / 0.418
+  Aegean-Anatolian       k= 5  0.263 / 0.334
+  Aramaic-Iranian        k=14  0.184 / 0.231
+  Greek and the West     k=12  0.177 / 0.235
+
+Chamfer across families, 51 scripts, n=1019: script level 0.089 NCM / 0.185 NN against 0.020 chance;
+family level 0.214 / 0.333 against a 0.274 majority-family baseline.
+
+Descriptor within family (re-derived implementation, see section 3), before -> after:
+  Egyptian-Meroitic      0.793 (k= 3)   was new
+  Cuneiform              0.785 (k= 3)   was new
+  South Asian            0.700 (k= 5)   was 0.700 (k=5)
+  Aegean-Anatolian       0.534 (k= 5)   was new
+  Levantine-Arabian      0.467 (k= 5)   was 0.627 (k=3)
+  Greek and the West     0.220 (k=12)   was 0.316 (k=8)
+  Aramaic-Iranian        0.205 (k=14)   was 0.293 (k=9)
+
+Descriptor across families: before, 31 scripts, script 0.237 against 0.032 chance, family 0.386 against 0.290 majority.
+After, 51 scripts, script 0.216 against 0.020, family 0.385 against 0.274.
+
+Pre-registered script pairs, two-class balanced accuracy, chance 0.50 (descriptor / NCM / NN):
+  Cuneiform vs Ugaritic: 0.878 / 0.628 / 0.823
+  Old_Persian vs Cuneiform: 0.860 / 0.802 / 0.807
+  Phoenician vs Greek: 0.727 / 0.635 / 0.580
+  Phoenician vs Old_South_Arabian: 0.780 / 0.735 / 0.715
+  Imperial_Aramaic vs Nabataean: 0.735 / 0.570 / 0.570
+  Egyptian_Hieroglyphs vs Meroitic_Hieroglyphs: 0.970 / 0.548 / 0.510
+  Linear_A vs Linear_B: 0.508 / 0.508 / 0.498
+  Runic vs Ogham: 0.778 / 0.723 / 0.808
+
+The pair that matters most: Egyptian Hieroglyphs against Meroitic Hieroglyphs separates at
+0.970 by descriptor and not at all by boundary distance, 0.548 and 0.510. The borrowed sign
+stock shares its outline and not its descriptor profile, so a separability claim on that
+pair has to name the arm it came from.
+
+3. WHAT IS REPRODUCIBLE AND WHAT IS NOT
+
+Chamfer: reproducible, and directly extendable to the new banks. I checked the
+implementation against the delivered table: South Asian within-family came back
+0.569 NCM / 0.709 NN against the reported 0.569 / 0.708 on the same five scripts.
+
+Descriptor: NOT extendable. The original 36-descriptor code lived in a sandbox that
+expired and was never committed, so nobody, me or the paper agent, can add banks to the
+published 0.525. Extending that arm means adopting a re-derived implementation, and that
+re-baselines the descriptor numbers themselves. Mine is in the package, run on the 31-script
+baseline and the 51-script corpus with the same code so the before/after delta is valid,
+but its absolute values are not the published ones.
+
+The hash-seeding bug in the committed builder is real: data/build_font_bank.py line 111 is
+abs(hash(script)) % 2**63. My builder writes a sha256-derived id instead. It changes only
+the id array and never a mask: rebuilding Phoenician reproduces the committed archive
+exactly, cp equal, packed masks equal, IoU 1.0000. So the fix can land without touching a
+single glyph.
+
+4. WHAT IS LEFT TO LAND
+
+  cd <repo root>
+  unzip -o skiagraphia-ancient-banks-2026-12-30.zip "banks/*" -d /tmp/newbanks
+  cp /tmp/newbanks/banks/*.npz /tmp/newbanks/banks/*.manifest.json data/glyphs-font/
+  git add data/glyphs-font && git commit -m "glyphs: 46 banks for the very old scripts"
+  git push
+
+46 new files, nothing overwritten, no existing bank touched. Then the paper re-runs its
+tables. If the target really is 129 banks rather than 137: drop Canadian_Aboriginal, Nushu,
+Pahawh_Hmong and Thai (built under the signs rule) and the two Meroitic banks, and keep
+Greek and Latin. That is the 91 + 38 arithmetic, and it reconciles exactly: 40 scripts have
+a dedicated Noto face and are not among the 91; four of those render nothing under the
+committed letter rule because their names say CHARACTER or SYLLABICS; Greek and Latin have
+no dedicated face. 40 - 4 + 2 = 38.
+
+5. THREE QUESTIONS
+
+1. Push the 46 banks into data/glyphs-font on main? Reason: the corpus is the only thing
+   blocking the paper, and it cannot be rebuilt on your box because the manifests pin
+   /usr/share/fonts/truetype/noto, a path that does not exist on Arch.
+
+2. Re-baseline the descriptor arm, or leave it at 91 banks and extend only Chamfer?
+   Reason: the original descriptor code is gone, so extending it means new numbers for the
+   whole arm, not an addition to the old ones.
+
+3. Fix paper.md line 478? It lists Linear A among scripts with no Unicode encoding. It is
+   encoded, U+10600 to U+10767, 341 signs, and the bank built from NotoSansLinearA is in
+   this package. Reason: as written the sentence is false and the coverage map flagged it
+   on 21 December.
+
+6. WHAT IS IN THE ZIP
+
+  banks/                      46 npz + 46 manifests
+  build_ancient.py            builder, letters and signs rules, sha256 script id
+  descriptors.py              re-derived 36 descriptors
+  run_arms.py                 Chamfer arm, within and across
+  run_desc.py                 descriptor arm, before and after on one code path
+  pairs.py                    the eight pre-registered pairs
+  within_chamfer_ancient.json, across_chamfer_ancient.json,
+  desc_arms.json, pairs.json  every number above
+  skiagraphia-corpus-rebuild-2026-12-25.md   the long version with the full tables
+  sign-bank-mask-check-2026-12-25.png        eight masks from each sign bank
+  ancient-scripts-state-2026-12-30.txt       this file

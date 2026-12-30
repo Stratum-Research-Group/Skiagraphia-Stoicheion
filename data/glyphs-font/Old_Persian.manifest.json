@@ -1,0 +1,18 @@
+{
+ "script": "Old_Persian",
+ "n": 50,
+ "source": "font",
+ "selection": "signs",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansOldPersian-Regular.ttf",
+ "font_family": "Noto Sans Old Persian Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "cda81a3d030784988209f9fb7cdf9b8a8ced66f3bd59239184d53e2158229893",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

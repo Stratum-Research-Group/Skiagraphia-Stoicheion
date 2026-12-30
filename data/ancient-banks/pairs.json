@@ -1,0 +1,74 @@
+[
+ {
+  "a": "Cuneiform",
+  "b": "Ugaritic",
+  "note": "same wedge medium, logosyllabic against abjad",
+  "desc": 0.8775000000000001,
+  "ncm": 0.6275000000000001,
+  "nn": 0.8225000000000001,
+  "desc_sd": 0.04250000000000002
+ },
+ {
+  "a": "Old_Persian",
+  "b": "Cuneiform",
+  "note": "same medium, different inventory design",
+  "desc": 0.8600000000000001,
+  "ncm": 0.8024999999999999,
+  "nn": 0.8074999999999999,
+  "desc_sd": 0.05147815070493498
+ },
+ {
+  "a": "Phoenician",
+  "b": "Greek",
+  "note": "same letters, different ductus and direction",
+  "desc": 0.7274999999999999,
+  "ncm": 0.635,
+  "nn": 0.5799999999999998,
+  "desc_sd": 0.03250000000000001
+ },
+ {
+  "a": "Phoenician",
+  "b": "Old_South_Arabian",
+  "note": "two independent branches of one ancestor",
+  "desc": 0.78,
+  "ncm": 0.735,
+  "nn": 0.7150000000000001,
+  "desc_sd": 0.04000000000000002
+ },
+ {
+  "a": "Imperial_Aramaic",
+  "b": "Nabataean",
+  "note": "ancestor against a cursive descendant",
+  "desc": 0.735,
+  "ncm": 0.57,
+  "nn": 0.57,
+  "desc_sd": 0.033911649915626334
+ },
+ {
+  "a": "Egyptian_Hieroglyphs",
+  "b": "Meroitic_Hieroglyphs",
+  "note": "borrowed sign stock, new values",
+  "desc": 0.97,
+  "ncm": 0.5475000000000001,
+  "nn": 0.51,
+  "desc_sd": 0.015000000000000012
+ },
+ {
+  "a": "Linear_A",
+  "b": "Linear_B",
+  "note": "same island, related inventories",
+  "desc": 0.5075000000000001,
+  "ncm": 0.5075000000000001,
+  "nn": 0.49750000000000005,
+  "desc_sd": 0.1304080135574498
+ },
+ {
+  "a": "Runic",
+  "b": "Ogham",
+  "note": "two extremes of the alphabetic range",
+  "desc": 0.7775000000000001,
+  "ncm": 0.7225,
+  "nn": 0.8075000000000001,
+  "desc_sd": 0.05297405025104272
+ }
+]

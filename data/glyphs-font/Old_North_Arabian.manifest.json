@@ -1,0 +1,18 @@
+{
+ "script": "Old_North_Arabian",
+ "n": 29,
+ "source": "font",
+ "selection": "letters",
+ "font": "/usr/share/fonts/truetype/noto/NotoSansOldNorthArabian-Regular.ttf",
+ "font_family": "Noto Sans Old North Arabian Regular",
+ "font_version": "Version 2.000",
+ "font_sha256": "9068680d32d6bc14909bd1917d0270ce83e655f5e4d76c94ac55fc9a0a16d17f",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

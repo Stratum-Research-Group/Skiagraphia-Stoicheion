@@ -1,0 +1,18 @@
+{
+ "script": "Chorasmian",
+ "n": 21,
+ "source": "font",
+ "selection": "letters",
+ "font": "data/glyphs-font/fonts/NotoSansChorasmian-Regular.ttf",
+ "font_family": "Noto Sans Chorasmian Regular",
+ "font_version": "Version 1.004",
+ "font_sha256": "9d5a0971077f541748b88fa93f8a01c21f6089aaf7fe446b6bd9f20e5300edef",
+ "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt_version": "Scripts-18.0.0.txt",
+ "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
+ "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+ "normalisation": "centred on the mean of boundary points, scaled to unit RMS radius",
+ "window": 2.2,
+ "res": 128,
+ "skipped": []
+}

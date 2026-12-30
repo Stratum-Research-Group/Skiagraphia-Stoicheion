@@ -454,6 +454,35 @@ with the renderer it was measured on. That is the same trade section 6.5 makes f
 Chamfer score, arrived at from the other side: the structural families are where the signal
 is and also where the fragility is.
 
+#### 6.7.2 Re-derived descriptor arm on the 137-bank corpus
+
+The original 36-descriptor implementation behind table 6.7.1 lived in an expired sandbox and
+is not in the repository, so it cannot be extended to the 46 added ancient-script banks or
+reproduced directly. Rather than leaving that arm on 91 banks beside a 137-bank Chamfer arm,
+the descriptor arm is re-baselined here with the committed re-derived implementation
+(`data/ancient-banks/descriptors.py`, run via `data/ancient-banks/run_desc.py`, results in
+`data/ancient-banks/desc_arms.json`). Both the 31-script baseline ("before") and the
+51-script ancient-script corpus ("after") are evaluated by the same code path so the
+before/after delta is valid; the absolute values are not the unrecoverable ones from the
+earlier sandbox.
+
+| family | before (31-script subset, re-derived) | after (51-script, 137-bank corpus) |
+| --- | ---: | ---: |
+| Egyptian-Meroitic | — (new) | 0.793 (k=3, n=60) |
+| Cuneiform | — (new) | 0.785 (k=3, n=60) |
+| South Asian | 0.700 (k=5, n=100) | 0.700 (k=5, n=100) |
+| Aegean-Anatolian | — (new) | 0.534 (k=5, n=100) |
+| Levantine-Arabian | 0.627 (k=3, n=60) | 0.467 (k=5, n=100) |
+| Greek and the West | 0.316 (k=8, n=160) | 0.220 (k=12, n=240) |
+| Aramaic-Iranian | 0.293 (k=9, n=180) | 0.205 (k=14, n=279) |
+
+Across families on the same re-derived code: before, 31 scripts (`n=620`), script balanced
+accuracy 0.237 (chance 0.032), family 0.386 (majority baseline 0.290); after, 51 scripts
+(`n=1,019`), script 0.216 (chance 0.020), family 0.385 (majority baseline 0.274). The
+companion Chamfer arm (`data/ancient-banks/within_chamfer_ancient.json`,
+`data/ancient-banks/across_chamfer_ancient.json`) and eight pre-registered script pairs
+(`data/ancient-banks/pairs.json`) sit on the same 137-bank corpus.
+
 ## 7. The alphabetic sweep
 
 Every script with an inventory of at least eight letters and font coverage is scored under
@@ -475,9 +504,10 @@ its own glyph count of 3,783. Its numbers are not pooled with the 106-script swe
 The full repertoire is larger than the sweep. A census from the Unicode character database
 finds 283,440 assigned codepoints, of which 143,679 carry a glyph under our in-out rule,
 and 139,761 are excluded as control, format, surrogate, private-use, unassigned or
-separator characters. Scripts with no Unicode encoding at all, among them Indus, Linear A,
+separator characters. Scripts with no Unicode encoding at all, among them Indus,
 Rongorongo, Voynich and proto-Elamite, cannot enter the sweep, and the coverage claim is
-limited to what is encoded.
+limited to what is encoded. (Linear A is encoded in Unicode, U+10600 to U+10767, 341 signs;
+it was listed here in error in an earlier draft.)
 
 Cost of the full repertoire at the fit pipeline: 3.4 seconds per glyph per draw, so 489,000
 seconds, or 5.7 days of one core for a single draw over all 143,679 glyphs. A reduced-grid
