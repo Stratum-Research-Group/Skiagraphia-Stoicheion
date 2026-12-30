@@ -7,7 +7,7 @@
  "font_family": "Noto Sans Meetei Mayek Regular",
  "font_version": "Version 2.001",
  "font_sha256": "1e6633879d76284a1fb2e361205341a788313afdd6b1dfb8b7bbe77e27164393",
- "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt": "data/ucd/Scripts.txt",
  "scripts_txt_version": "Scripts-18.0.0.txt",
  "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
  "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",

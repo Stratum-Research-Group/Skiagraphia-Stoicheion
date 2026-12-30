@@ -7,7 +7,7 @@
  "font_family": "Noto Sans Old Turkic Regular",
  "font_version": "Version 2.000; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D orkh -f none -a qsq -X \"\"",
  "font_sha256": "7da596306eb88cdab43bb44d45d0b5bb12614488be6e4eec31cc8413c3e18773",
- "scripts_txt": "/tmp/Scripts.txt",
+ "scripts_txt": "data/ucd/Scripts.txt",
  "scripts_txt_version": "Scripts-18.0.0.txt",
  "scripts_txt_sha256": "0071fd81b6aeae25f6e8bce8efec3066a6476a91b49bdb2f52dc76e817862a6a",
  "unicode_data_sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",

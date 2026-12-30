@@ -16,13 +16,25 @@ internally valid because both sides use this one implementation.
 import sys, os, glob, json, collections
 import numpy as np
 
-sys.path.insert(0, '/workspace/ancient')
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]      # repo root
+BANKS = ROOT / 'data' / 'glyphs-font'          # glyph banks, packed 128 px masks
+FONTS = BANKS / 'fonts'                        # fonts vendored for banks with no OS face
+OUT = ROOT / 'data' / 'ancient-banks'          # this directory: scripts and result JSONs
+BENCH = ROOT / 'temp' / 'bench'                # bench.py: points_of, chamfer_matrix
+UCD = ROOT / 'data' / 'ucd'                    # Scripts.txt and UnicodeData.txt, 18.0.0
+SCRIPTS_TXT = str(UCD / 'Scripts.txt')
+UNICODE_DATA = str(UCD / 'UnicodeData.txt')
+FAMILIES = ROOT / 'temp' / 'families91.json'   # script -> family, band
+
+sys.path.insert(0, str(OUT))
 import descriptors as D
 
 MARKS = {'Mn', 'Mc', 'Me'}
 NAMES = {}
 _p = None
-for line in open('/tmp/UnicodeData.txt', encoding='utf-8'):
+for line in open(UNICODE_DATA, encoding='utf-8'):
     f = line.rstrip('\n').split(';')
     if len(f) < 3:
         continue
@@ -48,19 +60,20 @@ NEW_FAMILY = {
     'Greek': 'Greek and the West', 'Latin': 'Greek and the West',
     'Old_Italic': 'Greek and the West', 'Caucasian_Albanian': 'Greek and the West',
 }
-CACHE = '/workspace/ancient/desc'
+CACHE = OUT / 'desc-cache'
 
 
 def scripts():
-    fam = json.load(open('/workspace/ss/temp/families91.json'))
+    fam = json.load(open(FAMILIES))
     out = {}
-    for p in sorted(glob.glob('/workspace/ss/data/glyphs-font/*.npz')):
+    paths = sorted(glob.glob(str(BANKS / '*.npz')))
+    for p in paths:      # committed ancient scripts first: the seed draws follow this order
         s = os.path.basename(p)[:-4]
         if s in fam and fam[s]['band'] == 'ancient':
             out[s] = (p, fam[s]['family'], 'committed')
-    for p in sorted(glob.glob('/workspace/ancient/banks/*.npz')):
+    for p in paths:      # then the added banks
         s = os.path.basename(p)[:-4]
-        if s in NEW_FAMILY:
+        if s not in out and s in NEW_FAMILY:
             out[s] = (p, NEW_FAMILY[s], 'new')
     return out
 
@@ -199,4 +212,4 @@ if __name__ == '__main__':
             out[tag + '_across'] = {k: dict(mean=float(np.mean(v)), sd=float(np.std(v))) for k, v in r.items()}
             print(f"\nACROSS {tag}: script {np.mean(r['script']):.3f} (chance {np.mean(r['chance']):.3f}), "
                   f"family {np.mean(r['family']):.3f} (majority {np.mean(r['majority']):.3f}), n={int(np.mean(r['n']))}")
-        json.dump(out, open('/workspace/ancient/desc_arms.json', 'w'), indent=1)
+        json.dump(out, open(OUT / 'desc_arms.json', 'w'), indent=1)

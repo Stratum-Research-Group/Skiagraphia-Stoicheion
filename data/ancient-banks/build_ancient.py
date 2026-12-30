@@ -16,12 +16,22 @@ byte-identical archives. Masks, codepoints and every other array are unchanged.
 import os, sys, json, hashlib, collections
 import numpy as np
 
-sys.path.insert(0, '/workspace/ss/data')
-sys.path.insert(0, '/workspace/ss/temp/bench')
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]      # repo root
+BANKS = ROOT / 'data' / 'glyphs-font'          # glyph banks, packed 128 px masks
+FONTS = BANKS / 'fonts'                        # fonts vendored for banks with no OS face
+OUT = ROOT / 'data' / 'ancient-banks'          # this directory: scripts and result JSONs
+BENCH = ROOT / 'temp' / 'bench'                # bench.py: points_of, chamfer_matrix
+UCD = ROOT / 'data' / 'ucd'                    # Scripts.txt and UnicodeData.txt, 18.0.0
+SCRIPTS_TXT = str(UCD / 'Scripts.txt')
+UNICODE_DATA = str(UCD / 'UnicodeData.txt')
+FAMILIES = ROOT / 'temp' / 'families91.json'   # script -> family, band
+
+sys.path.insert(0, str(ROOT / 'data'))
+sys.path.insert(0, str(BENCH))
 import build_font_bank as B          # render_mask, font_cmap, script_ranges, RES
 
-SCRIPTS_TXT = '/tmp/Scripts.txt'
-UNICODE_DATA = '/tmp/UnicodeData.txt'
 RES = B.RES
 
 # name and general category per codepoint, from UnicodeData.txt 18.0.0
@@ -49,6 +59,12 @@ MARKS = {'Mn', 'Mc', 'Me'}
 def script_id(script):
     """Deterministic replacement for abs(hash(script)) % 2**63."""
     return int.from_bytes(hashlib.sha256(script.encode()).digest()[:8], 'big') % (2 ** 63)
+
+
+def repo_path(p):
+    """Repo-relative when the file lives in the repo, absolute otherwise."""
+    ap = os.path.abspath(p)
+    return os.path.relpath(ap, ROOT) if ap.startswith(str(ROOT) + os.sep) else p
 
 
 def build(script, font_path, mode, outdir, limit=None):
@@ -94,10 +110,10 @@ def build(script, font_path, mode, outdir, limit=None):
         schema=np.array(2, dtype=np.int64),
     )
     man = dict(
-        script=script, n=n, source='font', selection=mode, font=font_path,
+        script=script, n=n, source='font', selection=mode, font=repo_path(font_path),
         font_family=fam, font_version=ver,
         font_sha256=hashlib.sha256(open(font_path, 'rb').read()).hexdigest(),
-        scripts_txt=SCRIPTS_TXT,
+        scripts_txt=repo_path(SCRIPTS_TXT),
         scripts_txt_version=open(SCRIPTS_TXT).readline().strip('# \n'),
         scripts_txt_sha256=hashlib.sha256(open(SCRIPTS_TXT, 'rb').read()).hexdigest(),
         unicode_data_sha256=hashlib.sha256(open(UNICODE_DATA, 'rb').read()).hexdigest(),
@@ -120,7 +136,7 @@ PLAN = [
     ('Linear_A', '/usr/share/fonts/truetype/noto/NotoSansLinearA-Regular.ttf', 'signs'),
     ('Linear_B', '/usr/share/fonts/truetype/noto/NotoSansLinearB-Regular.ttf', 'signs'),
     ('Anatolian_Hieroglyphs', '/usr/share/fonts/truetype/noto/NotoSansAnatolianHieroglyphs-Regular.ttf', 'signs'),
-    ('Cypro_Minoan', '/tmp/f-CyproMinoan.ttf', 'signs'),
+    ('Cypro_Minoan', str(FONTS / 'NotoSansCyproMinoan-Regular.ttf'), 'signs'),
     # Levantine-Arabian
     ('Old_South_Arabian', '/usr/share/fonts/truetype/noto/NotoSansOldSouthArabian-Regular.ttf', 'letters'),
     ('Old_North_Arabian', '/usr/share/fonts/truetype/noto/NotoSansOldNorthArabian-Regular.ttf', 'letters'),
@@ -129,7 +145,7 @@ PLAN = [
     ('Inscriptional_Pahlavi', '/usr/share/fonts/truetype/noto/NotoSansInscriptionalPahlavi-Regular.ttf', 'letters'),
     ('Inscriptional_Parthian', '/usr/share/fonts/truetype/noto/NotoSansInscriptionalParthian-Regular.ttf', 'letters'),
     ('Old_Sogdian', '/usr/share/fonts/truetype/noto/NotoSansOldSogdian-Regular.ttf', 'letters'),
-    ('Chorasmian', '/tmp/f-Chorasmian.ttf', 'letters'),
+    ('Chorasmian', str(FONTS / 'NotoSansChorasmian-Regular.ttf'), 'letters'),
     # Greek and the West
     ('Greek', '/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf', 'letters'),
     ('Latin', '/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf', 'letters'),
@@ -142,7 +158,7 @@ if __name__ == '__main__':
         print(json.dumps(build(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4])['n']))
         raise SystemExit
     import time
-    outdir = sys.argv[1] if len(sys.argv) > 1 else '/workspace/ancient/banks'
+    outdir = sys.argv[1] if len(sys.argv) > 1 else str(BANKS)
     budget = float(sys.argv[2]) if len(sys.argv) > 2 else 1e9
     os.makedirs(outdir, exist_ok=True)
     t0 = time.time()

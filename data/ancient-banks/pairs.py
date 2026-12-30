@@ -7,7 +7,19 @@ space, near 1.00 means they are. This is a statement about drawn form, not about
 import sys, os, json, glob
 import numpy as np
 from scipy.ndimage import distance_transform_edt
-sys.path.insert(0,'/workspace/ss/temp/bench'); sys.path.insert(0,'/workspace/ancient')
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]      # repo root
+BANKS = ROOT / 'data' / 'glyphs-font'          # glyph banks, packed 128 px masks
+FONTS = BANKS / 'fonts'                        # fonts vendored for banks with no OS face
+OUT = ROOT / 'data' / 'ancient-banks'          # this directory: scripts and result JSONs
+BENCH = ROOT / 'temp' / 'bench'                # bench.py: points_of, chamfer_matrix
+UCD = ROOT / 'data' / 'ucd'                    # Scripts.txt and UnicodeData.txt, 18.0.0
+SCRIPTS_TXT = str(UCD / 'Scripts.txt')
+UNICODE_DATA = str(UCD / 'UnicodeData.txt')
+FAMILIES = ROOT / 'temp' / 'families91.json'   # script -> family, band
+
+sys.path.insert(0, str(BENCH)); sys.path.insert(0, str(OUT))
 import bench, descriptors as D
 
 PAIRS=[('Cuneiform','Ugaritic','same wedge medium, logosyllabic against abjad'),
@@ -20,8 +32,7 @@ PAIRS=[('Cuneiform','Ugaritic','same wedge medium, logosyllabic against abjad'),
        ('Runic','Ogham','two extremes of the alphabetic range')]
 
 def path_of(s):
-    p=f'/workspace/ancient/banks/{s}.npz'
-    return p if os.path.exists(p) else f'/workspace/ss/data/glyphs-font/{s}.npz'
+    return str(BANKS / (s + '.npz'))
 
 def masks(s):
     z=np.load(path_of(s))
@@ -73,4 +84,4 @@ for a,b,note in PAIRS:
            nn=float(np.mean(acc['nn'])),desc_sd=float(np.std(acc['desc'])))
     rows.append(r)
     print(f"{a:22s} vs {b:22s} desc={r['desc']:.3f} ncm={r['ncm']:.3f} nn={r['nn']:.3f}", flush=True)
-json.dump(rows, open('/workspace/ancient/pairs.json','w'), indent=1)
+json.dump(rows, open(OUT / 'pairs.json','w'), indent=1)

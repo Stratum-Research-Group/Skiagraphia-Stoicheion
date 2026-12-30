@@ -1,7 +1,7 @@
 """Descriptor and Chamfer arms on the ancient-script corpus.
 
-Corpus: the 91 committed banks in data/glyphs-font plus the 20 banks built in
-/workspace/ancient/banks, restricted to scripts first attested before 500 CE.
+Corpus: the banks in data/glyphs-font, restricted to scripts first attested before
+500 CE.
 
 Design copied from temp/STATE-chamfer-2026-12-22.md so the numbers are comparable:
 per family, for each seed 0-9, each script with at least 8 glyphs contributes min(20, n)
@@ -15,13 +15,25 @@ import sys, os, json, glob, collections
 import numpy as np
 from scipy.ndimage import distance_transform_edt, binary_erosion
 
-sys.path.insert(0, '/workspace/ss/temp/bench')
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]      # repo root
+BANKS = ROOT / 'data' / 'glyphs-font'          # glyph banks, packed 128 px masks
+FONTS = BANKS / 'fonts'                        # fonts vendored for banks with no OS face
+OUT = ROOT / 'data' / 'ancient-banks'          # this directory: scripts and result JSONs
+BENCH = ROOT / 'temp' / 'bench'                # bench.py: points_of, chamfer_matrix
+UCD = ROOT / 'data' / 'ucd'                    # Scripts.txt and UnicodeData.txt, 18.0.0
+SCRIPTS_TXT = str(UCD / 'Scripts.txt')
+UNICODE_DATA = str(UCD / 'UnicodeData.txt')
+FAMILIES = ROOT / 'temp' / 'families91.json'   # script -> family, band
+
+sys.path.insert(0, str(BENCH))
 import bench
 
 MARKS = {'Mn', 'Mc', 'Me'}
 NAMES = {}
 _prev = None
-for line in open('/tmp/UnicodeData.txt', encoding='utf-8'):
+for line in open(UNICODE_DATA, encoding='utf-8'):
     f = line.rstrip('\n').split(';')
     if len(f) < 3:
         continue
@@ -51,15 +63,17 @@ NEW_FAMILY = {
 
 def load():
     """script -> (masks bool (n,128,128), cps, family) for the ancient cut."""
-    fam = json.load(open('/workspace/ss/temp/families91.json'))
+    fam = json.load(open(FAMILIES))
     banks = {}
-    for p in sorted(glob.glob('/workspace/ss/data/glyphs-font/*.npz')):
+    paths = sorted(glob.glob(str(BANKS / '*.npz')))
+    for p in paths:      # committed ancient scripts first: the seed draws follow this order
         s = os.path.basename(p)[:-4]
         if s in fam and fam[s]['band'] == 'ancient':
             banks[s] = (p, fam[s]['family'])
-    for p in sorted(glob.glob('/workspace/ancient/banks/*.npz')):
+    for p in paths:      # then the added banks
         s = os.path.basename(p)[:-4]
-        banks[s] = (p, NEW_FAMILY[s])
+        if s not in banks and s in NEW_FAMILY:
+            banks[s] = (p, NEW_FAMILY[s])
     out = {}
     for s, (p, family) in banks.items():
         z = np.load(p)
@@ -182,10 +196,10 @@ if __name__ == '__main__':
                                nn=float(np.mean(v['nn'])), nn_sd=float(np.std(v['nn'])))
             print(f"{family:28s} k={out[family]['k']:2d} n={out[family]['n']:4d} "
                   f"ncm={out[family]['ncm']:.3f} nn={out[family]['nn']:.3f}", flush=True)
-        json.dump(out, open('/workspace/ancient/within_chamfer_ancient.json', 'w'), indent=1)
+        json.dump(out, open(OUT / 'within_chamfer_ancient.json', 'w'), indent=1)
     else:
         res = chamfer_across(data)
         out = {k: dict(mean=float(np.mean(v)), sd=float(np.std(v))) for k, v in res.items()}
-        json.dump(out, open('/workspace/ancient/across_chamfer_ancient.json', 'w'), indent=1)
+        json.dump(out, open(OUT / 'across_chamfer_ancient.json', 'w'), indent=1)
         for k, v in out.items():
             print(f'{k:16s} {v["mean"]:.3f} (sd {v["sd"]:.3f})', flush=True)
